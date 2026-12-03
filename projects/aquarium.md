@@ -50,30 +50,30 @@ What I automated:
 
 ## Temperature monitoring
 
-Most tropical fish want a stable temperature, usually between 24 and 26 °C. A heater keeps the water warm, but if it breaks or gets stuck, you want to know it before your fish do.
+Most tropical fish want a stable temperature, usually between 24 and 26 °C. A heater keeps the water warm, but if it breaks, gets stuck, or gets too warm in the summer, you want to know it before your fish dies.
 
 For this I use a water-resistant Zigbee temperature sensor with a probe, which you put in the water.
-It runs on a battery and reports to Home Assistant via Zigbee, so no cloud, no extra wires and no ESP to build.
+It runs on a battery and reports to MQTT via Zigbee, no extra power wires and no ESP to build.
 
 <div class="hp-tiles hp-options">
 <div class="hp-card hp-tile hp-tile-stretch">
 <a href="/buy/zigbee_temperature_sensor#water-resistant-option" target="_blank"><img src="/buy/images_zigbee/zigbee_water_temp.webp" alt="Zigbee water-resistant temperature sensor with a probe for an aquarium" loading="lazy"></a>
-<div class="hp-tile-body"><span class="hp-chip">Sensor</span><strong>Zigbee water-resistant temperature sensor</strong>
+<div class="hp-tile-body"><span class="hp-chip">Water Temperature Sensor</span><strong>Zigbee water-resistant temperature sensor</strong>
 <p>IP65 sensor with a probe and display, for aquarium, pool or bath water. I use it for my aquarium. Battery: CR2477.</p>
 <p class="hp-store-links"><img src="/buy/images/basket.png" alt=""><a class="hp-stretch-link" href="/buy/zigbee_temperature_sensor#water-resistant-option" target="_blank">Buy tips</a></p></div>
 </div>
 </div>
+<br>
 
 Place the probe in the water, away from the heater and the filter outlet, so it measures the average water temperature instead of a hot or cold spot.
-After pairing, you get a temperature entity, for example `sensor.aquarium_temperature`. I use this name in the examples below. Replace it with your own entity.
 
 ### Show the temperature on your dashboard
 
-Home Assistant keeps the history of your sensors, so a graph is only one card away.
+With the some default cards you can create graph of the temperature during the day.
 
 #### History graph card
 
-The default card. Good for the last hours or days.
+With a default graph card you can see the temperature for the last 24h.
 
 ```yaml
 # Source code by vdbrink.github.io
@@ -105,9 +105,13 @@ entities:
   - sensor.aquarium_temperature
 ```
 
-#### Mini graph card (HACS)
+#### Mini graph card
 
-A compact graph with the current value on top. Nice for a small spot on your dashboard. Install [mini-graph-card via HACS](/homeassistant/homeassistant_dashboard_hacs) first.
+A compact graph with the current value on top.
+
+This card requires the Marketplace (HACS) integration `mini-graph-card`.
+Install this integration via this button\
+[![Open your Home Assistant instance and show the app store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=kalkih&repository=mini-graph-card&category=integration)
 
 ```yaml
 # Source code by vdbrink.github.io
@@ -138,27 +142,27 @@ Want the history for months or years instead of days? Store it in InfluxDB and e
 
 A graph is nice, but you don't look at it all day. Let Home Assistant send a notification when the temperature leaves the safe range.
 
-Set the thresholds to the species you keep. The values below are an example for a tropical aquarium.
+Set the thresholds to something like below 22 or above 28.
 
 ---
 
 ## Control the lights
 
 Aquarium lights are often a normal lamp with a power plug, so a [Zigbee smart socket](/buy/zigbee_smart_socket) makes them smart without any modification.
-Plug the lamp into the socket, and plug the socket into the wall.
 
 <div class="hp-tiles hp-options">
 <div class="hp-card hp-tile hp-tile-stretch">
 <a href="/buy/zigbee_smart_socket" target="_blank"><img src="/esphome/orcon_images/blitzwolf_shp-15_zigbee_socket.jpg" alt="EU smart power socket" loading="lazy"></a>
 <div class="hp-tile-body"><span class="hp-chip">Socket</span><strong>EU smart power socket</strong>
-<p>I use the Zigbee BlitzWolf EU SHP-15, or any other WiFi / Zigbee socket for your country, to switch the aquarium lights.</p>
+<p>I use the Zigbee BlitzWolf EU SHP-15 to switch the aquarium lights.</p>
 <p class="hp-store-links"><img src="/buy/images/basket.png" alt=""><a class="hp-stretch-link" href="/buy/zigbee_smart_socket" target="_blank">Buy tips</a></p></div>
 </div>
 </div>
+<br>
 
-My automation only switches the lights **off**, for example at night or when everybody goes to bed.
-I don't switch them on automatically, because the lights on are my signal that someone has to feed the fish.
-This way everybody in the house knows that the fish still need food today. Whoever feeds the fish switches on the lights, and the automation turns them off again later.
+My automation only switches the lights **off**, for at night.
+I don't switch them on automatically, because the lights on are my signal that someone has to feed the fish first.
+This way everybody in the house knows that the fish still need food today. Whoever feeds the fish switches on the lights.
 
 ```yaml
 # Source code by vdbrink.github.io
@@ -177,8 +181,9 @@ actions:
       entity_id: switch.aquarium_lights
 mode: single
 ```
+<br>
 
-The socket still has its physical button, so everyone can still switch the lights by hand, even when Home Assistant is down.
+The socket still has its physical button, so everyone can still switch the lights by hand.
 
 ---
 
@@ -189,13 +194,12 @@ Ideas I don't use myself yet, but which are a nice extension.
 ### Feeder
 
 You can buy an automatic fish feeder, with a timer, to feed the fish when you are away for a few days.
-Some feeders are Zigbee or WiFi devices which you can control from Home Assistant, others only have a built-in timer.
 
 If you automate the feeding, you don't need the lights as a reminder anymore. Then the lights can also be switched on automatically in the morning, in the same way as the automation above, with a `switch.turn_on` action at a fixed time.
 
 ### Camera stream
 
-Add a small (WiFi) camera in front of the aquarium to see your fish from your phone or dashboard, for example when you are on holiday.
+Add a camera in front of the aquarium to see your fish from your phone or dashboard, for example when you are on holiday.
 You can also use it to check whether the fish have eaten.
 
 Show the stream with a [picture-entity or webrtc card](/homeassistant/homeassistant_dashboard_fullscreen_camera_stream) on your dashboard.
