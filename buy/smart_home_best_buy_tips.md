@@ -1,5 +1,5 @@
 ---
-title: "Zigbee Smart home - Best Buy Tips"
+title: "Smart Home - Best Buy Tips"
 description: "Useful links to buy Zigbee sensors and other devices for your smart home automation with Home Assistant."
 category: Buy tips
 tags: [best buy tips, Zigbee, DIY, Christmas, hardware,sensor, outdoor, smart home, garden]
@@ -10,10 +10,10 @@ permalink: /buy/smart_home_best_buy_tips
 
 {% capture imgZ2M %} | <img src="/zigbee/images/zigbee2mqtt.png" alt="" style="margin-right:5px;margin-top:4px;padding-right:2px;height:15px"/>{% endcapture %}
 
-# Zigbee Smart home - Best Buy Tips
+# Smart home - Best Buy Tips
 
 <a href="/buy">
-<img src="images_zigbee/zigbee_banner.png" alt="Zigbee best buy tips banner"/>
+<img src="images_zigbee/zigbee_banner.png" alt="Smart Home Best Buy Tips banner"/>
 </a>
 
 What is a smart home without digital ears and eyes? Sensors are the digital version of those.\
