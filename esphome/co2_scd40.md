@@ -380,7 +380,7 @@ With a Mini Graph Card you can create a color gradient graph line with the histo
 With a fixed `sensor.co2_value_800` sensor I defined a visual threshold line for myself.
 You can create it as described in [Dashboard Graphic with levels](#dashboard-graphic-with-levels).
 
-This card requires the HACS integration `mini-graph-card`.
+This card requires the Marketplace (HACS) integration `mini-graph-card`.
 Install this integration via this button\
 [![Open your Home Assistant instance and show the app store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=kalkih&repository=mini-graph-card&category=integration)
 

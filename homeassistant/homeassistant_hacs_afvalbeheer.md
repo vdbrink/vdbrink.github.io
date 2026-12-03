@@ -13,7 +13,7 @@ permalink: /homeassistant/homeassistant_hacs_afvalbeheer
 
 <a href="index"><img src="images/home_assistant_logo.png" style="float: right;margin-left:15px" alt="Home Assistant logo" height="100px"></a>
 
-Here you find Home Assistant (Lovelace) dashboard examples related to the custom HACS integration **Afvalbeheer** which you can easily use on your own dashboards.
+Here you find Home Assistant (Lovelace) dashboard examples related to the custom Marketplace (HACS) integration **Afvalbeheer** which you can easily use on your own dashboards.
 
 Afvalbeheer is a Dutch and Belgian integration that works for many waste collectors.
 This integration adds sensors to Home Assistant to show when a specific trash bin a.k.a. "kliko" (or for people in the east of NL who call it "otto") gets picked up.
@@ -74,7 +74,7 @@ Enjoy reading it, and hopefully you can use it for your own dashboard.
 
 ### Afvalbeheer integration
 
-The HACS integration `afvalbeheer` is available for a lot of Dutch and Belgian cities to get the collection days.
+The Marketplace (HACS) integration `afvalbeheer` is available for a lot of Dutch and Belgian cities to get the collection days.
 
 [![Open your Home Assistant instance and show the app store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=pippyn&repository=Home-Assistant-Sensor-Afvalbeheer&category=integration)
 
@@ -106,7 +106,7 @@ afvalbeheer:
 
 ### Auto-entities integration
 
-I used the HACS integration [auto-entities](homeassistant_dashboard_card_auto-entities) here; it is very useful and makes it possible to show only the (countdown) entities and sort them by date.
+I used the Marketplace (HACS) integration [auto-entities](homeassistant_dashboard_card_auto-entities) here; it is very useful and makes it possible to show only the (countdown) entities and sort them by date.
 Install this integration, via this button, into your own Home Assistant instance.\
 [![Open your Home Assistant instance and show the app store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=thomasloven&repository=lovelace-auto-entities&category=integration)
 

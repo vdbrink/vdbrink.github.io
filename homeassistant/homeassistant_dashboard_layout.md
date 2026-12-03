@@ -20,7 +20,7 @@ I only show entities that are relevant for the time of day, the season, or whate
 
 I hope you can use these examples for your own dashboard.
 
-> **_NOTE:_** Some of the examples require an extra HACS integration. If possible, I added a link which makes it possible to directly install it on your own Home Assistant instance.
+> **_NOTE:_** Some of the examples require an extra Marketplace (HACS) integration. If possible, I added a link which makes it possible to directly install it on your own Home Assistant instance.
 
 ---
 ## Table of Contents
@@ -138,7 +138,7 @@ Different types of (weather) data, with [rounded](homeassistant_dashboard_format
 
 <img src="images_layout/layout_weather.png" alt="machines" width="400px">
 
-The custom HACS integration [multiple-entity-row](homeassistant_dashboard_hacs#multiple-entity-row) is used here.
+The custom Marketplace (HACS) integration [multiple-entity-row](homeassistant_dashboard_hacs#multiple-entity-row) is used here.
 Install this integration in your own Home Assistant instance via this button.\
 [![Open your Home Assistant instance and show the app store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=benct&repository=lovelace-multiple-entity-row&category=integration)
 
@@ -260,7 +260,7 @@ Use the slider to dim the light.
 
 <img src="images_layout/layout_lamp_slider.png" alt="lamp sliders" width="400px">
 
-The custom HACS integration [slider-entity-row](homeassistant_dashboard_hacs#slider-entity-row) is also used here. 
+The custom Marketplace (HACS) integration [slider-entity-row](homeassistant_dashboard_hacs#slider-entity-row) is also used here. 
 Install this integration in your own Home Assistant instance via this button.\
 [![Open your Home Assistant instance and show the app store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=thomasloven&repository=lovelace-slider-entity-row&category=integration)
 
@@ -364,7 +364,7 @@ See the [afvalbeheer](homeassistant_hacs_afvalbeheer#days-count-down) page for h
 
 <img src="images_afvalbeheer/days_countdown.png" alt="ordered by date" width="400px">
 
-The custom HACS integration [auto-entities](homeassistant_dashboard_card_auto-entities) is used here.
+The custom Marketplace (HACS) integration [auto-entities](homeassistant_dashboard_card_auto-entities) is used here.
 Install this integration via this button in your own Home Assistant instance.\
 [![Open your Home Assistant instance and show the app store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=thomasloven&repository=lovelace-auto-entities&category=integration)
 
@@ -396,7 +396,7 @@ There are different ways to group entities by subject. One option is to create a
 
 <img src="images_layout/layout_per_room.png" alt="data per room" width="400px">
 
-This card is not available by default, but you can install it as the custom HACS integration [room-card](https://github.com/marcokreeft87/room-card?tab=readme-ov-file#room-card).
+This card is not available by default, but you can install it as the custom Marketplace (HACS) integration [room-card](https://github.com/marcokreeft87/room-card?tab=readme-ov-file#room-card).
 
 [![Open your Home Assistant instance and show the app store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=marcokreeft87&repository=room-card&category=integration)
 

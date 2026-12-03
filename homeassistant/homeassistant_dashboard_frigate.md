@@ -93,7 +93,7 @@ cameras:
 
 ## Show live RTSP streams
 
-You can add a direct livestream based on the RTSP URL with the custom HACS integration WebRTC.
+You can add a direct livestream based on the RTSP URL with the custom Marketplace (HACS) integration WebRTC.
 
 Repo: [https://github.com/AlexxIT/WebRTC](https://github.com/AlexxIT/WebRTC) \
 There are a lot of possible settings, check this site for them.
@@ -117,7 +117,7 @@ Frigate provides for each event an MP4 movie via the API.
 &nbsp;
 
 With some HTML you can include the video on your dashboard.
-This doesn't work with the default Markdown integration, but it works with the custom HACS integration `Lovelace HTML card`.
+This doesn't work with the default Markdown integration, but it works with the custom Marketplace (HACS) integration `Lovelace HTML card`.
 
 Repo: [https://github.com/PiotrMachowski/lovelace-html-card](https://github.com/PiotrMachowski/lovelace-html-card)
 

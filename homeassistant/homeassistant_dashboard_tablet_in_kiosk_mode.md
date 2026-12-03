@@ -123,7 +123,7 @@ To show the top toolbar again, add `?disable_km=` to the URL.
 
 You can still swipe left/right to go to other defined views on the same dashboard without using the extra top toolbar.
 
-This is possible with the HACS integration `Swipe Navigation`.
+This is possible with the Marketplace (HACS) integration `Swipe Navigation`.
 
 Repo: [https://github.com/zanna-37/hass-swipe-navigation](https://github.com/zanna-37/hass-swipe-navigation)
 

@@ -14,7 +14,7 @@ permalink: /homeassistant/homeassistant_hacs_kleenex
 </a>
 <a href="index"><img src="images/home_assistant_logo.png" style="float: right;margin-left:20px" alt="Home Assistant logo" height="100px"></a>
 
-Here you can find Home Assistant (Lovelace) dashboard examples related to the custom HACS integration **Kleenex Pollen Radar**, which you can easily add to your own dashboard.
+Here you can find Home Assistant (Lovelace) dashboard examples related to the custom Marketplace (HACS) integration **Kleenex Pollen Radar**, which you can easily add to your own dashboard.
 
 This integration shows pollen information for grass, trees and weeds.
 
@@ -192,7 +192,7 @@ No need to create extra helper sensors.
 <img src="images_kleenex/kleenex_mushroom_presentation.png" alt="Kleenex presentation with Mushroom card" width="400px">
 </a>
 
-This presentation requires the HACS integration [lovelace-mushroom](https://github.com/piitaya/lovelace-mushroom) to create this custom presentation.\
+This presentation requires the Marketplace (HACS) integration [lovelace-mushroom](https://github.com/piitaya/lovelace-mushroom) to create this custom presentation.\
 Install the integration via this button:
 
 [![Open your Home Assistant instance and show the app store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=piitaya&repository=lovelace-mushroom&category=integration)

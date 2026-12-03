@@ -350,7 +350,7 @@ https://smarthomepursuits.com/chore-tracking-with-point-system-in-home-assistant
 
 ## Alternatives
 
-There is also a HACS integration where you can also manage your household tasks, [Chore Helper for Home Assistant](https://github.com/bmcclure/ha-chore-helper?tab=readme-ov-file#chore-helper-for-home-assistant)
+There is also a Marketplace (HACS) integration where you can also manage your household tasks, [Chore Helper for Home Assistant](https://github.com/bmcclure/ha-chore-helper?tab=readme-ov-file#chore-helper-for-home-assistant)
 
 ---
 

@@ -14,7 +14,7 @@ image: /homeassistant/images/home_assistant_logo.png
 
 On my site I have placed all kinds of the best Home Assistant dashboard examples which you can use directly on your own dashboard:
 
-* Interesting HACS integrations
+* Interesting Marketplace (HACS) integrations
 * Templates
 * Different layouts
 * Custom formatting

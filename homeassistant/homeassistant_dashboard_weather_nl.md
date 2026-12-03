@@ -422,7 +422,7 @@ The text is also clickable to open the corresponding site with more details.
 This is another presentation, based on the [KNMI weather alarm website data](#weather-alarm).
 It shows the weather alarm text in a large size with the background card color the same as the weather alarm level, green, yellow, orange or red.
 
-For this card I used the extra HACS integrations [Mushroom card](/homeassistant/homeassistant_dashboard_card_mushroom) and [card_mod](/homeassistant/homeassistant_dashboard_hacs#card-mod-3-lovelace-card-mod) to add the custom color styling.
+For this card I used the extra Marketplace (HACS) integrations [Mushroom card](/homeassistant/homeassistant_dashboard_card_mushroom) and [card_mod](/homeassistant/homeassistant_dashboard_hacs#card-mod-3-lovelace-card-mod) to add the custom color styling.
 
 This YAML code shows the card only when the weather code is not code green (unavailable).
 To show the alarm also when there is no alarm, just remove the `type: conditional` block and only use the YAML code starting from `type: custom:mushroom-title-card`.

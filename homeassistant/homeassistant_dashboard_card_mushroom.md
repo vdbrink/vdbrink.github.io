@@ -39,7 +39,7 @@ Install the Mushroom card via this button\
 **Custom styling**
 
 For some examples, some custom CSS styling is applied which isn't possible by default.
-You need the extra HACS integration `card_mod`.
+You need the extra Marketplace (HACS) integration `card_mod`.
 You can Install this integration, via this button, into your own Home Assistant instance.\
 [![Open your Home Assistant instance and show the app store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=thomasloven&repository=lovelace-card-mod&category=integration)
 
@@ -255,7 +255,7 @@ chips:
 
 <img src="images_mushroom/mushroom_bigger_icon.png" alt="mushroom chips" width="100px" style="float:left;margin-right:10px">
 
-&nbsp; Show the mushroom icon in a much bigger size with the `card_mod` HACS integration, see <a href="https://github.com/thomasloven/lovelace-card-mod" target="_blank">https://github.com/thomasloven/lovelace-card-mod</a> for more info.
+&nbsp; Show the mushroom icon in a much bigger size with the `card_mod` Marketplace (HACS) integration, see <a href="https://github.com/thomasloven/lovelace-card-mod" target="_blank">https://github.com/thomasloven/lovelace-card-mod</a> for more info.
 
 
 Install `card_mod` via this button\
@@ -349,7 +349,7 @@ chips:
 
 <br>
 
-To override the colors, you need the extra HACS integration `card_mod`.
+To override the colors, you need the extra Marketplace (HACS) integration `card_mod`.
 You can Install this integration, via this button, into your own Home Assistant instance.\
 [![Open your Home Assistant instance and show the app store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=thomasloven&repository=lovelace-card-mod&category=integration)
 

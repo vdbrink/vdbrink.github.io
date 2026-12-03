@@ -18,7 +18,7 @@ Click on the screenshot to go to the section where this is described.
 
 I hope you can use the examples for your own dashboard!
 
-> **_NOTE:_** For some of the examples here, you need to install first an extra HACS integration.
+> **_NOTE:_** For some of the examples here, you need to install first an extra Marketplace (HACS) integration.
 
 ---
 ## Table of Contents
