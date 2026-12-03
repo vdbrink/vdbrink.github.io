@@ -157,6 +157,7 @@ image: /images/banner.jpg
 <li><a href="/zigbee/index#why-i-chose-zigbee">Why Zigbee?</a></li>
 <li><a href="/zigbee/zigbee_chair_occupancy_sensor">Chair occupancy sensor</a></li>
 <li><a href="/zigbee/smart_infrared_transmitter_receiver">Infrared devices</a></li>
+<li><a href="/buy/smart_home_best_buy_tips">Zigbee Best Buy Tips</a></li>
 </ul>
 </div>
 {%- assign n = site.pages | where_exp: "p", "p.path contains 'node-red/'" | size -%}

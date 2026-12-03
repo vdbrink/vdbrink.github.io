@@ -11,6 +11,11 @@ Here you find bigger projects I've done, like this smart mailbox.
 
 <div class="project-links">
 
+<a class="project-card" href="/projects/aquarium">
+<img src="/ideas/images/aquarium.jpg" alt="My smart aquarium">
+<span>Smart Aquarium</span>
+</a>
+
 <a class="project-card" href="smart_notification_light">
 <img src="/projects/images_noti_light/banner_noti_light.png" alt="Smart and stylish notification light">
 <span>Smart and stylish notification light</span>
