@@ -549,6 +549,11 @@ If you have any questions or comments, please post them below my social media po
 <div class="hp-tile-body"><span class="hp-chip">CR2032 to USB</span><strong>CR2032 coin cell to two AA batteries adapter</strong><p>Replace a CR2032 coin cell with two AA batteries for a much longer life span.</p><span class="hp-more">Read the article &rarr;</span></div>
 </a>
 
+<a class="hp-card hp-tile" href="/buy/zigbee_power_strip">
+<img src="/buy/images_zigbee/powerstrip.avif" alt="Zigbee power strip with 4 outlets and 2 USB ports" loading="lazy">
+<div class="hp-tile-body"><span class="hp-chip">Power strip</span><strong>Zigbee power strip with 4 outlets and 2 USB ports</strong><p>Control several decorations independently with one cheap power strip.</p><span class="hp-more">Read the article &rarr;</span></div>
+</a>
+
 <a class="hp-card hp-tile" href="/zigbee/smart_infrared_transmitter_receiver">
 <img src="/zigbee/images_infrared/hema_ir_tealights.webp" alt="HEMA infrared remote controlled tea lights" loading="lazy">
 <div class="hp-tile-body"><span class="hp-chip">Infrared controlled devices</span><strong>Automate infrared (IR) devices in Home Assistant</strong><p>Control IR tea lights and other devices with a Zigbee infrared transmitter.</p><span class="hp-more">Read the article &rarr;</span></div>
