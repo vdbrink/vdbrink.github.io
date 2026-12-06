@@ -47,6 +47,7 @@ With this behavior, you can also create a [seat occupancy sensor](/zigbee/zigbee
 </div>
 </div>
 <div class="hp-card hp-tile">
+<span class="hp-pick" tabindex="0" role="img" aria-label="I use this myself." data-tip="I use this myself.">&#10003;</span>
 <a href="https://s.click.aliexpress.com/e/_c2QboG2R" target="_blank"><img src="images_outdoor/zigbee_contact_sensor_waterproof.png" alt="Zigbee Waterproof IP65 Contact sensor 2xAAA powered - Tuya" loading="lazy"></a>
 <div class="hp-tile-body"><span class="hp-chip">IP65 waterproof option</span><strong>Zigbee Waterproof IP65 Contact sensor 2xAAA powered - Tuya</strong>
 <p class="hp-store-links"><img src="/buy/images/basket.png" alt=""><a href="https://s.click.aliexpress.com/e/_c2QboG2R" target="_blank">AliExpress</a></p>

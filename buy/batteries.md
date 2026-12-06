@@ -85,12 +85,10 @@ Cheap and easy to buy, but after use they end up as waste.
 <div class="hp-card hp-tile">
 <a href="https://s.click.aliexpress.com/e/_mr8Qxrc" target="_blank"><img src="/buy/images_batteries/yuform_aa.png" alt="Disposable AA batteries - Yuform" loading="lazy"></a>
 <div class="hp-tile-body"><span class="hp-chip">Disposable</span><strong>Disposable AA batteries - Yuform</strong>
-<p class="hp-store-links"><img src="/buy/images/basket.png" alt=""><a href="https://s.click.aliexpress.com/e/_mr8Qxrc" target="_blank">AliExpress</a></p></div>
-</div>
-<div class="hp-card hp-tile">
-<a href="https://s.click.aliexpress.com/e/_oCXqAAc" target="_blank"><img src="/buy/images_batteries/yuform_aa.png" alt="Disposable AA batteries - Yuform" loading="lazy"></a>
-<div class="hp-tile-body"><span class="hp-chip">Disposable</span><strong>Disposable AA batteries - Yuform</strong>
-<p class="hp-store-links"><img src="/buy/images/basket.png" alt=""><a href="https://s.click.aliexpress.com/e/_oCXqAAc" target="_blank">AliExpress</a></p></div>
+<p class="hp-store-links"><img src="/buy/images/basket.png" alt="">
+<a href="https://s.click.aliexpress.com/e/_mr8Qxrc" target="_blank">AliExpress 1</a> |
+<a href="https://s.click.aliexpress.com/e/_oCXqAAc" target="_blank">AliExpress 2 </a>
+</p></div>
 </div>
 </div>
 
@@ -194,6 +192,7 @@ This CR2032 is the most commonly used battery. It's small, but still has enough 
 <div class="hp-card hp-tile">
 <a href="https://s.click.aliexpress.com/e/_c3wjgKV3" target="_blank"><img src="/buy/images_batteries/cr2032.webp" alt="CR2032" loading="lazy"></a>
 <div class="hp-tile-body"><span class="hp-chip">Disposable</span><strong>CR2032</strong>
+<p>Alternative links.</p>
 <p class="hp-store-links"><img src="/buy/images/basket.png" alt=""><a href="https://s.click.aliexpress.com/e/_c3wjgKV3" target="_blank">AliExpress</a> | <a href="https://amzn.to/4i2rCAE#ad" target="_blank">Amazon</a></p></div>
 </div>
 </div>
@@ -321,11 +320,6 @@ This CR2450 battery is a bit thicker than the other ones.
 The disposable CR2450 coin cell.
 
 <div class="hp-tiles hp-options">
-<div class="hp-card hp-tile">
-<a href="https://s.click.aliexpress.com/e/_EGHDQRv" target="_blank"><img src="/buy/images_batteries/cr2450.webp" alt="CR2450 - Eoenkk" loading="lazy"></a>
-<div class="hp-tile-body"><span class="hp-chip">Disposable</span><strong>CR2450 - Eoenkk</strong>
-<p class="hp-store-links"><img src="/buy/images/basket.png" alt=""><a href="https://s.click.aliexpress.com/e/_EGHDQRv" target="_blank">AliExpress</a></p></div>
-</div>
 <div class="hp-card hp-tile">
 <a href="https://s.click.aliexpress.com/e/_EGHDQRv" target="_blank"><img src="/buy/images_batteries/cr2450.webp" alt="CR2450" loading="lazy"></a>
 <div class="hp-tile-body"><span class="hp-chip">Disposable</span><strong>CR2450</strong>

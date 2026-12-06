@@ -8,7 +8,7 @@ permalink: /projects/automate_christmas_decorations
 ---
 # Automate Christmas lights and decorations
 
-*Updated November 2026*
+*Updated December 2026*
 
 {% capture imgBasket %}<img src="/buy/images/basket.png" alt="" style="margin-right:5px;margin-top:4px;padding-right:2px;float:left"/>{% endcapture %}
 {% capture imgZ2M %} | <img src="/zigbee/images/zigbee2mqtt.png" alt="" style="margin-right:5px;margin-top:4px;padding-right:2px;height:15px"/>{% endcapture %}
@@ -105,6 +105,7 @@ For decorations that run on a CR2032 coin cell, see the [CR2032 USB battery repl
 
 Here are some other examples of how to accomplish this:
 
+<hr>
 <p id="example-1"><span class="hp-chip">Example 1</span> <strong>AA or AAA battery-to-USB + smart USB adapter/switch + 5V-adapter</strong></p>
 
 An example of a battery powered light is a garland with lights above the door.\
@@ -134,16 +135,22 @@ This smart USB-adapter can be remote controlled and each port can be activated i
 
 <br>
 
-<a href="images_christmas_decorations/usb_smart_adapter_connect.jpg"><img src="images_christmas_decorations/usb_smart_adapter_connect.jpg" alt="battery powered decoration"></a>
+<a href="images_christmas_decorations/usb_smart_adapter_connect.jpg">
+<img src="images_christmas_decorations/usb_smart_adapter_connect.jpg" alt="battery powered decoration" height="300px">
+</a>
 
 This original battery-powered garland is now powered via the main power and controlled automatically.
 
-<a href="images_christmas_decorations/door_deco_lights.jpg"><img src="images_christmas_decorations/door_deco_lights.jpg" alt="door deco light string"></a>
+<a href="images_christmas_decorations/door_deco_lights.jpg">
+<img src="images_christmas_decorations/door_deco_lights.jpg" alt="door deco light string" height="300px">
+</a>
 
 This battery-powered light string is now powered via the main power and controlled automatically.
 
 <a href="images_christmas_decorations/christmas_lights.jpg">
-<img src="images_christmas_decorations/christmas_lights.jpg" alt="Christmas light balls string" height="450px"></a>
+<img src="images_christmas_decorations/christmas_lights.jpg" alt="Christmas light balls string" height="300px"></a>
+
+<hr>
 
 <p id="example-2"><span class="hp-chip">Example 2</span> <strong>battery-to-plug + smart socket</strong></p>
 
@@ -170,10 +177,12 @@ Place the dummy batteries in the original battery case and connect the power ada
 <br>
 
 <a href="images_christmas_decorations/lights_in_a_bottle.jpg">
-<img src="images_christmas_decorations/lights_in_a_bottle.jpg" alt="bottle with lights" height="450px"></a>
-
+<img src="images_christmas_decorations/lights_in_a_bottle.jpg" alt="bottle with lights" height="300px" style="float:left"></a>
+&nbsp;
 <a href="images_christmas_decorations/battery_powered_deco.jpg">
-<img src="images_christmas_decorations/battery_powered_deco.jpg" alt="battery powered decoration"></a>
+<img src="images_christmas_decorations/battery_powered_deco.jpg" alt="battery powered decoration" height="300px"></a>
+
+<hr>
 
 <p id="example-3"><span class="hp-chip">Example 3</span> <strong>battery-to-USB + USB hub + smart socket</strong></p>
 
@@ -197,7 +206,7 @@ This hub can be powered with a smart socket to control all the connected devices
 
 <br>
 
-<a href="images_christmas_decorations/battery_powered_decorations.jpg"><img src="images_christmas_decorations/battery_powered_decorations.jpg" alt="battery powered deco with USB hub"></a>
+<a href="images_christmas_decorations/battery_powered_decorations.jpg"><img src="images_christmas_decorations/battery_powered_decorations.jpg" alt="battery powered deco with USB hub" height="300px"></a>
 
 ---
 
@@ -224,7 +233,7 @@ I have it at a distance of five meters, and still it works great as long as the 
 In this video, you see my programmable infrared remote replacement device in action.
 I can control the lights via the original remote and also from my Home Assistant dashboard.
 
-<video controls height="400px">
+<video controls height="300px">
     <source src="/zigbee/images_infrared/ir_reel_720p.mp4" type="video/mp4">
     Your browser does not support the video tag.
 </video>
@@ -297,7 +306,7 @@ With this project, all these lights can now be automated as well!
 My Christmas tree has a specific EU outlet plug with the output of 31V and 3.6W. But when I was looking at AliExpress, I found this exact same plug but without a power button and without switching the disco modes, just always on.
 
 <a href="images_christmas_decorations/christmas_tree.jpg">
-<img src="images_christmas_decorations/christmas_tree.jpg" alt="Christmas tree" height="200px" />
+<img src="images_christmas_decorations/christmas_tree.jpg" alt="Christmas tree" height="300px" />
 </a>
 
 <div class="hp-tiles hp-options">
@@ -329,7 +338,8 @@ Or if you're familiar with soldering and electronics, you can modify the current
 ### Decorations powered with a power plug
 
 Decorations that already have a power plug, like a lamp or a light string with a plug that is always on, are the easiest to automate.
-Plug them into a smart socket and control the socket with an automation, a schedule or a button on your dashboard.
+Plug them into a smart socket or a power strip and control it with an automation, a schedule or a button on your dashboard.
+Do you have several decorations close together? Then a smart power strip is cheaper and compacter than several single smart sockets, and each outlet can be controlled independently.
 
 <div class="hp-tiles hp-options">
 <div class="hp-card hp-tile hp-tile-stretch">
@@ -337,6 +347,13 @@ Plug them into a smart socket and control the socket with an automation, a sched
 <div class="hp-tile-body"><span class="hp-chip">Socket</span><strong>Smart power socket</strong>
 <p>I use the Zigbee BlitzWolf SHP-15, or look for a smart socket that fits your country.</p>
 <p class="hp-store-links"><img src="/buy/images/basket.png" alt=""><a class="hp-stretch-link" href="../buy/zigbee_smart_socket" target="_blank">Buy tips</a></p></div>
+</div>
+
+<div class="hp-card hp-tile hp-tile-stretch">
+<a href="../buy/zigbee_power_strip" target="_blank"><img src="/buy/images_zigbee/powerstrip.avif" alt="Zigbee power strip with 4 outlets and 2 USB ports" loading="lazy"></a>
+<div class="hp-tile-body"><span class="hp-chip">Power strip</span><strong>Zigbee power strip</strong>
+<p>4 outlets and 2 USB ports, each controlled independently. Handy for several decorations in one spot.</p>
+<p class="hp-store-links"><img src="/buy/images/basket.png" alt=""><a class="hp-stretch-link" href="../buy/zigbee_power_strip" target="_blank">Buy tips</a></p></div>
 </div>
 </div>
 
@@ -348,11 +365,11 @@ I have in my garden several waterproof power sockets. Here I use outdoor water-r
 In the front yard I put the light string wire through the mailbox to plug it inside.
 
 <a href="images_christmas_decorations/outside_tree_light.jpg">
-<img src="images_christmas_decorations/outside_tree_light.jpg" alt="outside tree lights" height="200px" />
+<img src="images_christmas_decorations/outside_tree_light.jpg" alt="outside tree lights" height="300px" />
 </a>
 &nbsp;
 <a href="images_christmas_decorations/front_door_light.jpg">
-<img src="images_christmas_decorations/front_door_light.jpg" alt="Front door lights" height="200px" />
+<img src="images_christmas_decorations/front_door_light.jpg" alt="Front door lights" height="300px" />
 </a>
 
 <br>
@@ -386,7 +403,7 @@ Normally everything works by automations, but it can also be controlled from my 
 
 <i>Click to see a video of this dashboard in action.</i>\
 <a href="https://www.facebook.com/reel/841128491664565">
-<img src="images_christmas_decorations/screenshot_ha_control_christmas.jpg" alt="control deco via Home Assistant dashboard" width="200px" />
+<img src="images_christmas_decorations/screenshot_ha_control_christmas.jpg" alt="control deco via Home Assistant dashboard" height="300px" />
 </a>
 
 ---

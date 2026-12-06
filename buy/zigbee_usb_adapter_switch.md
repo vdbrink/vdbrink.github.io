@@ -43,10 +43,6 @@ The first port can also be used to switch USB data access on and off, while the 
 <img src="/projects/images_christmas_decorations/banner_christmas.png" alt="Automate Christmas decorations" loading="lazy">
 <div class="hp-tile-body"><span class="hp-chip">Project</span><strong>Automate Christmas decorations</strong><p>How I automated all my Christmas lights and other powered decorations.</p></div>
 </a>
-<a class="hp-card hp-tile" href="/zigbee/usb_adapter_switch">
-<img src="/zigbee/images_usb_switch/zigbee_usb_switch_three_ports.png" alt="Zigbee USB adapter switch" loading="lazy">
-<div class="hp-tile-body"><span class="hp-chip">Zigbee</span><strong>Zigbee USB adapter switch</strong><p>A Zigbee USB adapter switch to have power control of USB devices.</p></div>
-</a>
 <a class="hp-card hp-tile" href="/ideas/home_automation_ideas">
 <img src="/ideas/images/idea.png" alt="Home Automation Ideas" loading="lazy">
 <div class="hp-tile-body"><span class="hp-chip">Ideas</span><strong>Home Automation Ideas</strong><p>Home automation ideas to make your home smart.</p></div>
