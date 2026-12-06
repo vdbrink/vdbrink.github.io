@@ -79,7 +79,6 @@ These are the list I use:
 * https://github.com/justdomains/blocklists/raw/master/lists/adguarddns-justdomains.txt
 * https://raw.githubusercontent.com/chadmayfield/my-pihole-blocklists/master/lists/pi_blocklist_porn_top1m.list
 * https://phishing.army/download/phishing_army_blocklist.txt
-* https://urlhaus.abuse.ch/downloads/hostfile/
 * https://www.github.developerdan.com/hosts/lists/ads-and-tracking-extended.txt
 * https://raw.githubusercontent.com/badmojr/1Hosts/master/Xtra/domains.txt
 
