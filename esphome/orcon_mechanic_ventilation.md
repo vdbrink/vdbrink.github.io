@@ -78,7 +78,7 @@ These are the hardware components I use for this project:
 <div class="hp-card hp-tile hp-tile-stretch">
 <img src="/esphome/orcon_images/orcon_15rf_remote.jpg" alt="Original Orcon 15RF remote control" loading="lazy">
 <div class="hp-tile-body"><span class="hp-chip">Remote</span><strong>Original Orcon 15RF remote control</strong>
-<p>The original RF remote that is connected to the ESP.</p>
+<p>The original RF remote that is connected to the ESP. Optional, because you can also use your orginal remote for it.</p>
 <p class="hp-store-links"><img src="/buy/images/basket.png" alt=""><a class="hp-stretch-link" href="https://www.ventilatieshop.com/orcon-afstandbediening-rf-voor-mvs-woonhuisventilatoren/" target="_blank">Ventilatieshop</a></p></div>
 </div>
 <div class="hp-card hp-tile">
