@@ -111,16 +111,24 @@ This project only requires two devices: A boolean sensor to detect true or false
 
 > I have a Zigbee network, so I use a Zigbee contact sensor, but any other protocol sensor can also do the trick.
 
-The pressure sensor is always the same. The choice is the sensor that reports the state, and whether you want to solder:
+The pressure sensor is always the same. The choice is the sensor that reports the state, and whether you want to solder.
+Pick your sensor to jump straight to its wiring instructions:
 
-* **No soldering:** the Aqara water leak sensor (my preferred, the easiest option) or the alternative leak sensor with cable clips.
-* **Soldering required:** the contact sensor, mostly cheaper than the water leak sensor.
+* **No soldering**
+  * [Aqara water leak sensor](#wire-aqara-leak) (my preferred, the easiest option)
+  * [Alternative leak sensor with cable clips](#wire-leak-clips)
+* **Soldering required**
+  * [Contact sensor](#wire-contact) (mostly cheaper than the water leak sensor)
 
+<br>
 Any protocol will do; the pressure sensor only closes a circuit.
 
 <hr class="hp-divider">
 
 ## Required hardware
+
+You only need two sensors to make this one.
+A Boolean (true/false) sensor and a car seat sensor.
 
 ### 1. Boolean sensor
 
@@ -139,6 +147,7 @@ Both work with a boolean (true or false) state.
 <p class="hp-store-links"><img src="/buy/images/basket.png" alt=""><a href="https://s.click.aliexpress.com/e/_c3QCb0sj" target="_blank">AliExpress</a> | <a href="https://amzn.to/4AkIkVn#ads" target="_blank">Amazon</a></p></div>
 </div>
 <div class="hp-card hp-tile" id="hw-contact">
+<span class="hp-pick" tabindex="0" role="img" aria-label="Preferred: the easiest option, no soldering required." data-tip="Preferred: the easiest option, no soldering required.">&#10003;</span>
 <a href="https://s.click.aliexpress.com/e/_c3udT3zH" target="_blank"><img src="/buy/images_zigbee/zigbee_contact_sensor_aqara.webp" alt="contact sensor" loading="lazy"></a>
 <div class="hp-tile-body"><span class="hp-chip">1b. Soldering required</span><strong>Zigbee (or WiFi) contact sensor</strong>
 <p>Mostly cheaper than the water leak sensor, but it requires soldering. On this page I describe how it works with this sensor.</p>
@@ -258,8 +267,9 @@ Leak sensor users can skip the contact sensor description.
 </div>
 </div>
 
+<br>
+
 When you now sit on the pressure sensor, the state of the sensor will change. Now you can create automations based on it!
-Continue with the [Home Assistant](#home-assistant) section.
 
 <hr class="hp-divider">
 
@@ -269,6 +279,33 @@ Continue with the [Home Assistant](#home-assistant) section.
 
 Once the sensor is paired with your Zigbee network, it shows up in Home Assistant as a regular contact or leak sensor.
 In this chapter I turn it into a usable chair sensor: first fix the inverted state, then track how long the chair is occupied each day, and finally show the results on a dashboard.
+
+<div style="display:flex; justify-content:center; gap:10px; flex-wrap:wrap;">
+<div>
+<a href="#create-a-new-custom-chair-sensor">
+<img src="images_chair/chair_occupancy.png" alt="Chair occupancy sensor" style="max-width:250px; height:auto;">
+</a>
+<em style="display:block; text-align:center">chair sensor state</em>
+</div>
+<div>
+<a href="#total-time-as-text">
+<img src="images_chair/sum_hours_occupancy.png" alt="Entities card in Home Assistant" style="max-width:250px; height:auto;">
+</a>
+<em style="display:block; text-align:center">total time as text</em>
+</div>
+<div>
+<a href="#occupied-in-time-as-graph">
+<img src="images_chair/graph_hours_occupancy.jpg" alt="History graph card in Home Assistant" style="max-width:250px; height:auto;">
+</a>
+<em style="display:block; text-align:center">occupied time as graph</em>
+</div>
+<div>
+<a href="#total-time-in-a-bar">
+<img src="images_chair/bar_motion_chair_occupancy.jpg" alt="History graph bar card in Home Assistant" style="max-width:250px; height:auto;">
+</a>
+<em style="display:block; text-align:center">chair sensor vs motion sensor in a bar</em>
+</div>
+</div>
 
 ### Create a new custom chair sensor
 
