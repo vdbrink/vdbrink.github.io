@@ -39,6 +39,11 @@ I created some detailed pages about specific Zigbee devices:
 
 <div class="project-links">
 
+<a class="project-card" href="/zigbee/shelly_ecowitt_ws90_weather_station">
+<img src="/zigbee/images_weather_station/shelly_ecowitt_ws90_weather_station.avif" alt="Shelly Ecowitt WS90 Zigbee weather station">
+<span>Shelly Ecowitt WS90 weather station<br><br><em>to measure temperature, wind, rain, light and UV</em></span>
+</a>
+
 <a class="project-card" href="smart_infrared_transmitter_receiver">
 <img src="/projects/images_christmas_decorations/tea_lights_with_ir_remote.avif" alt="Infrared control via Zigbee and Home Assistant">
 <span>Automate infrared devices in Home Assistant</span>

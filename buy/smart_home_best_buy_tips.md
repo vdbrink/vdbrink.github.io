@@ -218,7 +218,7 @@ There are also outdoor sensors and actuators available, like water-resistant soc
 <div class="hp-tile-body"><strong>Waterproof temperature sensor</strong><p>Measure the outdoor temperature and humidity.</p></div>
 </a>
 <a class="hp-card hp-tile" href="zigbee_weather_station">
-<img src="/buy/images_weather/ecowitt.jpg" alt="Weather stations" loading="lazy">
+<img src="/zigbee/images_weather_station/shelly_ecowitt_ws90_weather_station.avif" alt="Weather stations" loading="lazy">
 <div class="hp-tile-body"><strong>Weather stations</strong><p>Full-blown weather stations with Home Assistant integration.</p></div>
 </a>
 
