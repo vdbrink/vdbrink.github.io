@@ -2,7 +2,7 @@
 title: "Weather stations - Best Buy Tips"
 description: "Full-blown weather stations with Home Assistant integration that measure temperature, humidity, rain and wind. Best buy tips, including the Ecowitt Wittboy."
 category: Buy tips
-tags: [best buy tips, weather, temperature, Home Assistant, humidity, Zigbee, garden, waterproof]
+tags: [best buy tips, weather, temperature, Home Assistant, humidity, Zigbee, garden, waterproof, local]
 image: /buy/images_weather/ecowitt.jpg
 permalink: /buy/zigbee_weather_station
 ---
@@ -14,7 +14,7 @@ permalink: /buy/zigbee_weather_station
 
 [<< Best Buy Tips overview](smart_home_best_buy_tips#outdoor-sensors)
 
-Full-blown weather stations to detect outside temperature, humidity, rain, wind direction/speed etc.
+Full-blown weather stations to detect outside temperature, humidity, rain, wind direction/speed and much more.
 
 ## Ecowitt Wittboy 7-in-1
 
@@ -42,16 +42,7 @@ It isn't a Zigbee device (these devices don't exist with Zigbee) but a WiFi weat
 </div>
 </div>
 
-<br>
-
-Video with the Ecowitt Wittboy functionalities:
-
-[![Ecowitt Weather Station](https://img.youtube.com/vi/1zMqGfrySnc/0.jpg)](https://www.youtube.com/watch?v=1zMqGfrySnc "Ecowitt Weather Station")
-
-Video with the Ecowitt Wittboy review:
-
-[![Ecowitt Weather Station](https://img.youtube.com/vi/lz2TipTphbc/0.jpg)](https://www.youtube.com/watch?v=lz2TipTphbc&t=201s "Ecowitt Weather Station")
-
+---
 ## Related articles
 
 <div class="hp-tiles hp-options hp-full">
