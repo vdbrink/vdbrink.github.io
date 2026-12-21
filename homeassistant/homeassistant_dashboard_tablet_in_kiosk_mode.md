@@ -580,6 +580,10 @@ If you want to show a fullscreen overlay popup when a person is detected by a ca
 <img src="/elgato_stream_deck/home_assistant/images/home-assistant_stream_deck_integration.png" alt="Elgato Stream Deck - Home Assistant integration" loading="lazy">
 <div class="hp-tile-body"><span class="hp-chip">Stream Deck</span><strong>Elgato Stream Deck - Home Assistant integration</strong><p>Want physical buttons next to your dashboard? Control Home Assistant with a Stream Deck.</p></div>
 </a>
+<a class="hp-card hp-tile" href="/zigbee/shelly_ecowitt_ws90_weather_station">
+<img src="/zigbee/images_weather_station/shelly_ecowitt_ws90_weather_station.jpg" alt="Shelly Ecowitt WS90 Zigbee weather station" loading="lazy">
+<div class="hp-tile-body"><span class="hp-chip">Zigbee</span><strong>Shelly Ecowitt WS90 weather station</strong><p>Weather station with wind, rain, temperature and UV for your dashboard, locally over Zigbee.</p></div>
+</a>
 </div>
 
 ---

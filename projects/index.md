@@ -12,7 +12,7 @@ Here you find bigger projects I've done, like this smart mailbox.
 <div class="project-links">
 
 <a class="project-card" href="/zigbee/shelly_ecowitt_ws90_weather_station">
-<img src="/zigbee/images_weather_station/shelly_ecowitt_ws90_weather_station.avif" alt="Shelly Ecowitt WS90 weather station">
+<img src="/zigbee/images_weather_station/shelly_ecowitt_ws90_weather_station.jpg" alt="Shelly Ecowitt WS90 weather station">
 <span>Shelly Ecowitt WS90 weather station</span>
 </a>
 

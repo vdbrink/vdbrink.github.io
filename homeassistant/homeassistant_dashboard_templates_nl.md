@@ -24,7 +24,7 @@ Hier vind je Nederlandse Home Assistant template voorbeelden om op je dashboard 
   * [Het weer voor vandaag](#het-weer-voor-vandaag)
   * [De huidige temperatuur met kleding advies](#de-huidige-temperatuur-met-kleding-advies)
   * [De duur dat de wasmachine aan is](#de-duur-dat-de-wasmachine-aan-is)
-  * [Datum en tijd weergaves](#datum-en-tijd-weergaves)
+  * [Gerelateerde artikelen](#gerelateerde-artikelen)
 <!-- TOC -->
 
 ---
@@ -177,13 +177,23 @@ De template:
 ```
 
 ---
+## Gerelateerde artikelen
 
-## Datum en tijd weergaves
-
-Zie de [Date and time](homeassistant_dashboard_date_time#time-and-date) pagina met meerdere voorbeelden.
-
----
-
-[<< See also my other Home Assistant tips and tricks](index)
-
-[Templates >>](homeassistant_templates)
+<div class="hp-tiles hp-options">
+<a class="hp-card hp-tile" href="/homeassistant/homeassistant_dashboard_date_time#time-and-date">
+<img src="/homeassistant/images_date_time/days_countdown.png" alt="Home Assistant dashboard: Date and time" loading="lazy">
+<div class="hp-tile-body"><span class="hp-chip">Dashboard</span><strong>Datum en tijd weergaves</strong><p>Meerdere voorbeelden met datum en tijd, zoals aftellen, tijdsduur en Nederlandse notaties (Engelstalig).</p></div>
+</a>
+<a class="hp-card hp-tile" href="/homeassistant/homeassistant_templates">
+<img src="/homeassistant/images_templates/ha_templates_banner.png" alt="Home Assistant: Templates" loading="lazy">
+<div class="hp-tile-body"><span class="hp-chip">Templates</span><strong>Templates</strong><p>Meer Home Assistant template voorbeelden en hoe je ze maakt (Engelstalig).</p></div>
+</a>
+<a class="hp-card hp-tile" href="/homeassistant/index">
+<img src="/homeassistant/images/home_assistant_logo.png" alt="Home Assistant logo" loading="lazy">
+<div class="hp-tile-body"><span class="hp-chip">Home Assistant</span><strong>Home Assistant tips en tricks</strong><p>Al mijn andere Home Assistant pagina's, zoals dashboard voorbeelden met code om te kopiëren (Engelstalig).</p></div>
+</a>
+<a class="hp-card hp-tile" href="/zigbee/shelly_ecowitt_ws90_weather_station">
+<img src="/zigbee/images_weather_station/shelly_ecowitt_ws90_weather_station.jpg" alt="Shelly Ecowitt WS90 Zigbee weather station" loading="lazy">
+<div class="hp-tile-body"><span class="hp-chip">Zigbee</span><strong>Shelly Ecowitt WS90 weather station</strong><p>Weerstation met wind, regen, temperatuur, UV en meer, lokaal via Zigbee in Home Assistant (Engelstalig).</p></div>
+</a>
+</div>

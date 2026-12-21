@@ -204,5 +204,15 @@ Show only the pickup days within the upcoming 5 days.
 Mushroom icon with matching color indicating which trash can must be handled today or tomorrow.
 
 ---
+## Related articles
 
-[Dashboard: Layout >>](homeassistant_dashboard_layout)
+<div class="hp-tiles hp-options">
+<a class="hp-card hp-tile" href="/homeassistant/homeassistant_dashboard_layout">
+<img src="/homeassistant/images_layout/layout_horizontal-stack.png" alt="Home Assistant dashboard: Layout" loading="lazy">
+<div class="hp-tile-body"><span class="hp-chip">Dashboard</span><strong>Layout</strong><p>Layout tips to group many entities in a compact, readable way.</p></div>
+</a>
+<a class="hp-card hp-tile" href="/zigbee/shelly_ecowitt_ws90_weather_station">
+<img src="/zigbee/images_weather_station/shelly_ecowitt_ws90_weather_station.jpg" alt="Shelly Ecowitt WS90 Zigbee weather station" loading="lazy">
+<div class="hp-tile-body"><span class="hp-chip">Zigbee</span><strong>Shelly Ecowitt WS90 weather station</strong><p>Use cases, power, mounting, Zigbee2MQTT, pairing, firmware updates and more details and tips & tricks.</p></div>
+</a>
+</div>

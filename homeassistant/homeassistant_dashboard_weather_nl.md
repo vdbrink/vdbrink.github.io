@@ -669,7 +669,16 @@ show_attributes: false
 {% endraw %}
 ```
 
-
 ---
+## Related articles
 
-[<< See also my other Home Assistant tips and tricks](index)
+<div class="hp-tiles hp-options">
+<a class="hp-card hp-tile" href="/homeassistant/index">
+<img src="/homeassistant/images/home_assistant_logo.png" alt="Home Assistant logo" loading="lazy">
+<div class="hp-tile-body"><span class="hp-chip">Home Assistant</span><strong>Home Assistant tips and tricks</strong><p>All my other Home Assistant pages, such as dashboard examples with copy-paste code.</p></div>
+</a>
+<a class="hp-card hp-tile" href="/zigbee/shelly_ecowitt_ws90_weather_station">
+<img src="/zigbee/images_weather_station/shelly_ecowitt_ws90_weather_station.jpg" alt="Shelly Ecowitt WS90 Zigbee weather station" loading="lazy">
+<div class="hp-tile-body"><span class="hp-chip">Zigbee</span><strong>Shelly Ecowitt WS90 weather station</strong><p>Use cases, power, mounting, Zigbee2MQTT, pairing, firmware updates and more details and tips & tricks.</p></div>
+</a>
+</div>

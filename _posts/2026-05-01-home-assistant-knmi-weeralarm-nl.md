@@ -33,12 +33,18 @@ Ga naar de pagina (Engelse uitleg) **Home Assistant dashboard: Weather in The Ne
 Hier staan meerdere voorbeelden hoe je deze data kunt presenteren.
 
 Ik zie graag screenshots tegemoet hoe het weeralarm er bij jullie nu uit ziet!
-<br>
-<br>
-<hr>
 
-Voor meer weer integraties, zoals de twee andere uit mijn screenshot, bekijk ook eens [deze post](/home-assistant-dashboard-weer-in-nederland), met o.a. live onweer data en meer weer integraties.
+---
+## Gerelateerde artikelen
 
-<a href="/home-assistant-dashboard-weer-in-nederland">
-    <img width="450px" src="/homeassistant/images_weather/thunderstorm.jpg" alt="onweer" />
+<div class="hp-tiles hp-options">
+<a class="hp-card hp-tile" href="/home-assistant-dashboard-weer-in-nederland">
+<img src="/homeassistant/images_weather/thunderstorm.jpg" alt="Live onweer data op het Home Assistant dashboard" loading="lazy">
+<div class="hp-tile-body"><span class="hp-chip">Dashboard</span><strong>Weer in Nederland</strong><p>Meer weer integraties, zoals de twee andere uit mijn screenshot, met o.a. live onweer data, regen en pollen.</p></div>
 </a>
+<a class="hp-card hp-tile" href="/zigbee/shelly_ecowitt_ws90_weather_station">
+<img src="/zigbee/images_weather_station/shelly_ecowitt_ws90_weather_station.jpg" alt="Shelly Ecowitt WS90 Zigbee weather station" loading="lazy">
+<div class="hp-tile-body"><span class="hp-chip">Zigbee</span><strong>Shelly Ecowitt WS90 weather station</strong><p>Weerstation met wind, regen, temperatuur, UV en meer, lokaal via Zigbee in Home Assistant (Engelstalig).</p></div>
+</a>
+</div>
+

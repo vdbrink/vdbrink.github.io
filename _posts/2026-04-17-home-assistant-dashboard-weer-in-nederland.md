@@ -142,7 +142,21 @@ HACS: `Kleenex Pollen Radar`
     <img src="/homeassistant/images_kleenex/attribute_tree_data_tile.jpg" alt="Kleenex pollen per boom" width="450px">
 </a>
 
-Voor meer Nederlandse dashboard elementen kijk ook eens hier:
-* [Voorbeeld templates NL](/homeassistant/homeassistant_dashboard_templates_nl)
-* [Afvalbeheer](/homeassistant/homeassistant_hacs_afvalbeheer)
+---
+## Gerelateerde artikelen
+
+<div class="hp-tiles hp-options">
+<a class="hp-card hp-tile" href="/homeassistant/homeassistant_dashboard_templates_nl">
+<img src="/homeassistant/images/home_assistant_logo.png" alt="Home Assistant dashboard: Voorbeeld templates NL" loading="lazy">
+<div class="hp-tile-body"><span class="hp-chip">Dashboard</span><strong>Voorbeeld templates NL</strong><p>Nederlandse templates voor je dashboard, zoals een welkomstboodschap, het weer voor vandaag en kledingadvies.</p></div>
+</a>
+<a class="hp-card hp-tile" href="/homeassistant/homeassistant_hacs_afvalbeheer">
+<img src="/homeassistant/images_afvalbeheer/pres_list_icon_date.png" alt="Home Assistant - HACS Afvalbeheer" loading="lazy">
+<div class="hp-tile-body"><span class="hp-chip">Integratie</span><strong>HACS Afvalbeheer</strong><p>Stel de Afvalbeheer integratie in en toon de ophaaldagen van je afval.</p></div>
+</a>
+<a class="hp-card hp-tile" href="/zigbee/shelly_ecowitt_ws90_weather_station">
+<img src="/zigbee/images_weather_station/shelly_ecowitt_ws90_weather_station.jpg" alt="Shelly Ecowitt WS90 Zigbee weather station" loading="lazy">
+<div class="hp-tile-body"><span class="hp-chip">Zigbee</span><strong>Shelly Ecowitt WS90 weather station</strong><p>Weerstation met wind, regen, temperatuur, UV en meer, lokaal via Zigbee in Home Assistant (Engelstalig).</p></div>
+</a>
+</div>
 
