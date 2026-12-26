@@ -1,6 +1,6 @@
 ---
 title: "Weather stations - Best Buy Tips"
-description: "Full-blown weather stations with Home Assistant integration that measure temperature, humidity, rain and wind. Best buy tips, including the Ecowitt Wittboy."
+description: "Full-blown weather stations with Home Assistant integration that measure temperature, humidity, rain and wind. Best buy tips, including the Ecowitt Wittboy and the Shelly Zigbee WS90."
 category: Buy tips
 tags: [best buy tips, weather, temperature, Home Assistant, humidity, Zigbee, garden, waterproof, local]
 image: /zigbee/images_weather_station/ecowitt_ws90_weather_station.jpg
@@ -61,7 +61,7 @@ Read all about the Zigbee Ecowitt Shelly WS90 on my own page:
 <div class="hp-tiles hp-options hp-full">
 <a class="hp-card hp-tile" href="/zigbee/shelly_ecowitt_ws90_weather_station">
 <img src="/zigbee/images_weather_station/shelly_ecowitt_ws90_weather_station.avif" alt="Shelly Ecowitt WS90 Zigbee weather station" loading="lazy">
-<div class="hp-tile-body"><span class="hp-chip">Zigbee</span><strong>Shelly Ecowitt WS90 weather station</strong><p>Use cases, power, mounting, Zigbee2MQTT, pairing, firmware updates and more details and tips & tricks.</p></div>
+<div class="hp-tile-body"><span class="hp-chip">Zigbee</span><strong>Shelly Ecowitt WS90 weather station</strong><p>This Zigbee 7-in-1 weather station is a solar powered weather station which measures temperature, humidity, wind, rain, light, UV and air pressure.</p></div>
 </a>
 </div>
 
