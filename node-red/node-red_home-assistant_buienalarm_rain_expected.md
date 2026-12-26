@@ -63,5 +63,13 @@ levels:
   moderate: 1
   heavy: 2.5
 ```
+
 ---
-[<< See also my other Node-RED <-> Home Assistant pages](node-red_home-assistant)
+## Related articles
+
+<div class="hp-tiles hp-options hp-full">
+<a class="hp-card hp-tile" href="/node-red/node-red_home-assistant">
+<img src="/node-red/images/node-red_logo.png" alt="Node-RED logo" loading="lazy">
+<div class="hp-tile-body"><span class="hp-chip">Node-RED</span><strong>Node-RED and Home Assistant</strong><p>Combine Node-RED and Home Assistant: required nodes and examples to let both work together.</p></div>
+</a>
+</div>

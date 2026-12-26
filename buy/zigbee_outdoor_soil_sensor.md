@@ -58,6 +58,10 @@ Make sure you select the Zigbee version:\
 <img src="/zigbee/images_soil_sensor/NAS-STH02B2.png" alt="Zigbee soil sensor" loading="lazy">
 <div class="hp-tile-body"><span class="hp-chip">Zigbee</span><strong>Zigbee soil sensor</strong><p>A Zigbee soil sensor which measure humidity and temperature</p></div>
 </a>
+<a class="hp-card hp-tile" href="/zigbee/shelly_ecowitt_ws90_weather_station">
+<img src="/zigbee/images_weather_station/shelly_ecowitt_ws90_weather_station.jpg" alt="Shelly Ecowitt WS90 Zigbee weather station" loading="lazy">
+<div class="hp-tile-body"><span class="hp-chip">Zigbee</span><strong>Shelly Ecowitt WS90 weather station</strong><p>Outdoor weather station with rain, wind, temperature, humidity, light and UV, locally over Zigbee. Combine it with a soil sensor for smart garden watering.</p></div>
+</a>
 </div>
 
 <hr class="hp-divider">

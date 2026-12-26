@@ -2,7 +2,7 @@
 title: "Rain sensor - Best Buy Tips"
 description: "Zigbee rain sensor that detects raindrops, already triggered by a single drop, to close windows or awnings in Home Assistant. Best buy tips."
 category: Buy tips
-tags: [best buy tips, rain sensor, sensor, Zigbee, Home Assistant]
+tags: [best buy tips, rain, sensor, Zigbee, Home Assistant]
 image: /buy/images_outdoor/rain_sensor.avif
 permalink: /buy/zigbee_rain_sensor
 ---

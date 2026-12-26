@@ -28,11 +28,11 @@ There are two types, which differ in how the data reaches Home Assistant:
 <div class="hp-tiles hp-options">
 <div class="hp-card hp-tile hp-tile-stretch">
 <span class="hp-pick" tabindex="0" role="img" aria-label="I use this myself." data-tip="I use this myself.">&#10003;</span>
-<a href="https://www.amazon.nl/dp/B0GLXPWLS9" target="_blank"><img src="/zigbee/images_weather_station/shelly_ecowitt_ws90_weather_station.avif" alt="Shelly Ecowitt WS90 Zigbee weather station" loading="lazy"></a>
+<a href="https://link.amazon/B09utNgSY" target="_blank"><img src="/zigbee/images_weather_station/shelly_ecowitt_ws90_weather_station.avif" alt="Shelly Ecowitt WS90 Zigbee weather station" loading="lazy"></a>
 <div class="hp-tile-body"><span class="hp-chip">Zigbee</span><strong>Shelly Ecowitt WS90</strong>
 <p>Zigbee sensor only, no Ecowitt gateway needed.</p>
 <p class="hp-store-links"><img src="/buy/images/basket.png" alt="">
-<a class="hp-stretch-link" href="https://www.amazon.nl/dp/B0GLXPWLS9" target="_blank">Amazon</a>
+<a class="hp-stretch-link" href="https://link.amazon/B09utNgSY" target="_blank">Amazon</a>
 </p>
 </div>
 </div>

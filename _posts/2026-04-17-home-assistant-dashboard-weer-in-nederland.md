@@ -4,7 +4,7 @@ title: "Feed: Home Assistant dashboard - Weer in Nederland"
 description: "Home Assistant dashboard voor het weer in Nederland: Buienradar, KNMI weeralarm, pollen en voorspellingen, met kant-en-klare YAML voorbeelden."
 date: 2026-04-17
 locale: nl
-tags: [Home Assistant, weather, dashboard, Dutch, HACS, HA Marketplace]
+tags: [Home Assistant, weather, dashboard, Dutch, HACS, HA Marketplace, weer]
 permalink: /home-assistant-dashboard-weer-in-nederland
 image: /homeassistant/images_weather/buienradar.png
 ---
@@ -150,13 +150,13 @@ HACS: `Kleenex Pollen Radar`
 <img src="/homeassistant/images/home_assistant_logo.png" alt="Home Assistant dashboard: Voorbeeld templates NL" loading="lazy">
 <div class="hp-tile-body"><span class="hp-chip">Dashboard</span><strong>Voorbeeld templates NL</strong><p>Nederlandse templates voor je dashboard, zoals een welkomstboodschap, het weer voor vandaag en kledingadvies.</p></div>
 </a>
-<a class="hp-card hp-tile" href="/homeassistant/homeassistant_hacs_afvalbeheer">
-<img src="/homeassistant/images_afvalbeheer/pres_list_icon_date.png" alt="Home Assistant - HACS Afvalbeheer" loading="lazy">
-<div class="hp-tile-body"><span class="hp-chip">Integratie</span><strong>HACS Afvalbeheer</strong><p>Stel de Afvalbeheer integratie in en toon de ophaaldagen van je afval.</p></div>
-</a>
 <a class="hp-card hp-tile" href="/zigbee/shelly_ecowitt_ws90_weather_station">
 <img src="/zigbee/images_weather_station/shelly_ecowitt_ws90_weather_station.jpg" alt="Shelly Ecowitt WS90 Zigbee weather station" loading="lazy">
 <div class="hp-tile-body"><span class="hp-chip">Zigbee</span><strong>Shelly Ecowitt WS90 weather station</strong><p>Weerstation met wind, regen, temperatuur, UV en meer, lokaal via Zigbee in Home Assistant (Engelstalig).</p></div>
+</a>
+<a class="hp-card hp-tile" href="/homeassistant/homeassistant_hacs_afvalbeheer">
+<img src="/homeassistant/images_afvalbeheer/pres_list_icon_date.png" alt="Home Assistant - HACS Afvalbeheer" loading="lazy">
+<div class="hp-tile-body"><span class="hp-chip">Integratie</span><strong>HACS Afvalbeheer</strong><p>Stel de Afvalbeheer integratie in en toon de ophaaldagen van je afval (Engelstalig).</p></div>
 </a>
 </div>
 

@@ -25,19 +25,29 @@ It's powered by two AAA batteries.
 <p class="hp-store-links"><img src="/buy/images/basket.png" alt=""><a href="https://s.click.aliexpress.com/e/_c2QboG2R" target="_blank">AliExpress</a></p>
 </div>
 </div>
+
+<div class="hp-card hp-tile">
+<a href="https://s.click.aliexpress.com/e/_bMciWAao" target="_blank"><img src="images_outdoor/zigbee_contact_sensor_waterproof_2.jpg" alt="Zigbee Waterproof IP65 Contact sensor 2xAAA powered - Tuya" loading="lazy"></a>
+<div class="hp-tile-body"><strong>Alternative Zigbee Waterproof IP65 Contact sensor 2xAAA powered - Tuya</strong>
+<p class="hp-store-links"><img src="/buy/images/basket.png" alt=""><a href="https://s.click.aliexpress.com/e/_bMciWAao" target="_blank">AliExpress</a></p>
+</div>
+</div>
 </div>
 
 ## Related articles
 
 <div class="hp-tiles hp-options">
-<a class="hp-card hp-tile" href="/ideas/home_automation_ideas">
-<img src="/ideas/images/idea.png" alt="Home Automation Ideas" loading="lazy">
-<div class="hp-tile-body"><span class="hp-chip">Ideas</span><strong>Home Automation Ideas</strong><p>Home automation ideas to make your home smart</p></div>
-</a>
+
 <a class="hp-card hp-tile" href="/garden-gate-waterproof-contact-sensor">
 <img src="/zigbee/images_waterproof_contact/contact_sensor_closeup.jpg" alt="Garden gate with waterproof contact sensor" loading="lazy">
 <div class="hp-tile-body"><span class="hp-chip">Blog post</span><strong>Garden gate with waterproof contact sensor</strong><p>I installed an IP65 waterproof contact sensor on my garden gate to track when it opens and closes.</p></div>
 </a>
+
+<a class="hp-card hp-tile" href="/ideas/home_automation_ideas">
+<img src="/ideas/images/idea.png" alt="Home Automation Ideas" loading="lazy">
+<div class="hp-tile-body"><span class="hp-chip">Ideas</span><strong>Home Automation Ideas</strong><p>Home automation ideas to make your home smart</p></div>
+</a>
+
 </div>
 
 <hr class="hp-divider">
