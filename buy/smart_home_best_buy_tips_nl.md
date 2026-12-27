@@ -429,6 +429,15 @@ Je smart home met de hand bedienen, zonder telefoon.
 </div>
 </div>
 
+<div class="hp-card hp-tile">
+<a href="https://link.amazon/B0aCIhnWb" target="_blank"><img src="/buy/images_zigbee/shelly_dimmer_gen4.jpg" alt="Shelly Dimmer Gen4, Zigbee, wifi en Matter (2 stuks)" loading="lazy"></a>
+<div class="hp-tile-body"><span class="hp-chip">Inbouwdimmer</span><strong>Shelly Dimmer Gen4, Zigbee, wifi en Matter (2 stuks)</strong>
+<p>Past achter je bestaande schakelaar, voor dimbare leds tot 150 W. Werkt ook zonder nuldraad, maar onder 20 W is dan een Shelly Bypass nodig.</p>
+<p class="hp-store-links"><img src="/buy/images/basket.png" alt=""><a href="https://link.amazon/B0aCIhnWb" target="_blank">Amazon</a></p>
+<p class="hp-store-links"><img src="/zigbee/images/zigbee2mqtt.png" alt="Zigbee2MQTT"><a href="https://www.zigbee2mqtt.io/devices/S4DM-0A101WWL.html" target="_blank">S4DM-0A101WWL</a></p>
+</div>
+</div>
+
 <div class="hp-card hp-tile hp-tile-stretch">
 <a href="https://amzn.to/4108Zri#ad" target="_blank"><img src="/buy/images_zigbee/ecodim07.webp" alt="ECO-DIM.01 leddimmer, druk/draai, 0-300 W - EcoDim" loading="lazy"></a>
 <div class="hp-tile-body"><span class="hp-chip">Wanddimmer</span><strong>ECO-DIM.01 leddimmer, druk/draai, 0-300 W - EcoDim</strong>
@@ -440,7 +449,7 @@ Je smart home met de hand bedienen, zonder telefoon.
 <div class="hp-card hp-tile hp-tile-stretch">
 <a href="https://www.ecodim.nl/nl/smart-led-dimmers-en-schakelaars/zigbee/" target="_blank"><img src="/buy/images_zigbee/ecodim07.webp" alt="Andere Zigbee apparaten van EcoDim" loading="lazy"></a>
 <div class="hp-tile-body"><span class="hp-chip">Wanddimmer</span><strong>Andere Zigbee apparaten van EcoDim</strong>
-<p>Overzicht van alle slimme Zigbee dimmers en -schakelaars van EcoDim.</p>
+<p>Overzicht van alle slimme Zigbee dimmers en schakelaars van EcoDim.</p>
 <p class="hp-store-links"><img src="/buy/images/basket.png" alt=""><a class="hp-stretch-link" href="https://www.ecodim.nl/nl/smart-led-dimmers-en-schakelaars/zigbee/" target="_blank">EcoDim-site (met links naar winkels)</a></p>
 </div>
 </div>

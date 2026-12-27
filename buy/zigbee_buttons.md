@@ -52,6 +52,14 @@ An easy way to make a dimmable group of GU10 lights smart.
 </div>
 </div>
 <div class="hp-card hp-tile">
+<a href="https://link.amazon/B0aCIhnWb" target="_blank"><img src="/buy/images_zigbee/shelly_dimmer_gen4.jpg" alt="Shelly Dimmer Gen4, Zigbee, WiFi and Matter (2-pack)" loading="lazy"></a>
+<div class="hp-tile-body"><span class="hp-chip">Behind the switch</span><strong>Shelly Dimmer Gen4, Zigbee, WiFi and Matter (2-pack)</strong>
+<p>Fits behind your existing switch, for dimmable LEDs up to 150 W. Also works without a neutral wire, but then needs a Shelly Bypass for loads below 20 W.</p>
+<p class="hp-store-links"><img src="/buy/images/basket.png" alt=""><a href="https://link.amazon/B0aCIhnWb" target="_blank">Amazon</a></p>
+<p class="hp-store-links"><img src="/zigbee/images/zigbee2mqtt.png" alt="Zigbee2MQTT"><a href="https://www.zigbee2mqtt.io/devices/S4DM-0A101WWL.html" target="_blank">S4DM-0A101WWL</a></p>
+</div>
+</div>
+<div class="hp-card hp-tile">
 <a href="https://amzn.to/4108Zri#ad" target="_blank"><img src="/buy/images_zigbee/ecodim07.webp" alt="ECO-DIM.01 LED dimmer press/turn 0-300W - EcoDim" loading="lazy"></a>
 <div class="hp-tile-body"><strong>ECO-DIM.01 LED dimmer press/turn 0-300W - EcoDim</strong>
 <p class="hp-store-links"><img src="/buy/images/basket.png" alt=""><a href="https://amzn.to/4108Zri#ad" target="_blank">Amazon</a></p>
