@@ -248,4 +248,8 @@ The number `11` at the end of the link is the zoom level. A lower number shows a
 <img src="/homeassistant/images_templates/ha_templates_banner.png" alt="Home Assistant: Templates" loading="lazy">
 <div class="hp-tile-body"><span class="hp-chip">Home Assistant</span><strong>Templates</strong><p>Template examples and how to create, debug and use your own helper templates and sensors.</p></div>
 </a>
+<a class="hp-card hp-tile" href="homeassistant_automations_without_devices">
+<img src="/homeassistant/images_weather/overview_weather_elements.png" alt="Home Assistant automations without devices" loading="lazy">
+<div class="hp-tile-body"><span class="hp-chip">Home Assistant</span><strong>Automations without devices</strong><p>Use online data like weather, bin days, pollen and flights, no smart devices needed.</p></div>
+</a>
 </div>

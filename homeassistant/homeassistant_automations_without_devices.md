@@ -2,7 +2,7 @@
 title: "Home Assistant automations without devices"
 description: "Home Assistant automations without devices: use weather, rain, pollen, bin days, flights and website data as triggers, with copy-paste YAML examples."
 category: Home Assistant
-tags: [Home Assistant]
+tags: [Home Assistant, dashboard]
 image: /homeassistant/images/ha_banner.png
 permalink: /homeassistant/homeassistant_automations_without_devices
 ---
@@ -30,6 +30,7 @@ The only things you need are a running Home Assistant.
   * [Weather pages](#weather-pages)
   * [Online data pages](#online-data-pages)
   * [Date, time and household pages](#date-time-and-household-pages)
+  * [Related articles](#related-articles)
 <!-- TOC -->
 
 ---
@@ -122,5 +123,23 @@ These pages work with the clock, templates, helpers or other software. Some of t
 <a class="hp-card hp-tile" href="/homeassistant/homeassistant_dashboard_templates_nl">
 <img src="/homeassistant/images_templates/what_to_wear.png" alt="Clothing advice based on the temperature" loading="lazy">
 <div class="hp-tile-body"><span class="hp-chip">Templates</span><strong>Dutch templates</strong><p>Welcome text, today's weather and clothing advice in Dutch.</p></div>
+</a>
+</div>
+
+---
+## Related articles
+
+<div class="hp-tiles hp-options hp-full">
+<a class="hp-card hp-tile" href="/homeassistant/index">
+<img src="/homeassistant/images/ha_banner.png" alt="Home Assistant dashboards" loading="lazy">
+<div class="hp-tile-body"><span class="hp-chip">Home Assistant</span><strong>Home Assistant dashboards</strong><p>See also my other Home Assistant tips and tricks.</p></div>
+</a>
+<a class="hp-card hp-tile" href="/homeassistant/homeassistant_dashboard_examples_overview">
+<img src="/homeassistant/images_layout/ha_layout_banner.png" alt="Home Assistant dashboard examples overview" loading="lazy">
+<div class="hp-tile-body"><span class="hp-chip">Dashboard</span><strong>Examples overview</strong><p>A visual overview of all kinds of dashboard elements.</p></div>
+</a>
+<a class="hp-card hp-tile" href="/homeassistant/homeassistant_dashboard_tablet_in_kiosk_mode">
+<img src="/homeassistant/images_tablet_in_kiosk_mode/ha_on_tablet_in_kiosk_mode1.png" alt="Home Assistant dashboard on a tablet in kiosk mode" loading="lazy">
+<div class="hp-tile-body"><span class="hp-chip">Dashboard</span><strong>Tablet in kiosk mode</strong><p>Show your dashboard with all this data on a wall tablet.</p></div>
 </a>
 </div>
