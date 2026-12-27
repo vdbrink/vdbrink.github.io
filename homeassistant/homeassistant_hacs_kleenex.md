@@ -1,5 +1,5 @@
 ---
-title: "Home Assistant - HACS Kleenex Pollen Radar"
+title: "Home Assistant - Kleenex Pollen Radar"
 description: "Set up the HACS Kleenex Pollen Radar integration in Home Assistant and build dashboard cards showing the pollen levels for grass, trees and weeds."
 category: Home Assistant
 tags: [HACS, Home Assistant, air quality, dashboard, Mushroom, pollen, allergies, HA Marketplace]

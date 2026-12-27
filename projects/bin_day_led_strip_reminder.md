@@ -170,5 +170,5 @@ Or if you present the [days countdown](../homeassistant/homeassistant_hacs_afval
 <br>
 I hope you like this project and get inspiration for your own home automation projects!
 
-Related link: [Home Assistant - HACS Afvalbeheer](../homeassistant/homeassistant_hacs_afvalbeheer)
+Related link: [Home Assistant - Afvalbeheer](../homeassistant/homeassistant_hacs_afvalbeheer)
 

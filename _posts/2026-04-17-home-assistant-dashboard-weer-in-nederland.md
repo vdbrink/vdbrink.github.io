@@ -155,7 +155,7 @@ HACS: `Kleenex Pollen Radar`
 <div class="hp-tile-body"><span class="hp-chip">Zigbee</span><strong>Shelly Ecowitt WS90 weather station</strong><p>Weerstation met wind, regen, temperatuur, UV en meer, lokaal via Zigbee in Home Assistant (Engelstalig).</p></div>
 </a>
 <a class="hp-card hp-tile" href="/homeassistant/homeassistant_hacs_afvalbeheer">
-<img src="/homeassistant/images_afvalbeheer/pres_list_icon_date.png" alt="Home Assistant - HACS Afvalbeheer" loading="lazy">
+<img src="/homeassistant/images_afvalbeheer/pres_list_icon_date.png" alt="Home Assistant - Afvalbeheer" loading="lazy">
 <div class="hp-tile-body"><span class="hp-chip">Integratie</span><strong>HACS Afvalbeheer</strong><p>Stel de Afvalbeheer integratie in en toon de ophaaldagen van je afval (Engelstalig).</p></div>
 </a>
 </div>

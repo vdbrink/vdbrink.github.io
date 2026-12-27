@@ -27,6 +27,11 @@ I created dashboards with all kinds of elements on them:
 <span>HACS custom elements<br><br><em>Overview of some very useful custom HACS elements</em></span>
 </a>
 
+<a class="project-card" href="homeassistant_automations_without_devices">
+<img src="images_weather/overview_weather_elements.png" alt="Automations without devices">
+<span>Automations without devices<br><br><em>Weather, bin day, pollen, flights</em></span>
+</a>
+
 <a class="project-card" href="homeassistant_dashboard_floorplan">
 <img src="images_floorplan/banner2.png" alt="Interactive floor plan">
 <span>Interactive floor plan</span>
@@ -161,6 +166,11 @@ I created dashboards with all kinds of elements on them:
 <a class="project-card" href="homeassistant_aurora">
 <img src="images_aurora/northernlight.jpg" alt="Aurora integration">
 <span>Weather: Aurora integration<br>Aurora Borealis alert</span>
+</a>
+
+<a class="project-card" href="homeassistant_hacs_flightradar24">
+<img src="images_flightradar24/flightradar24_card.png" alt="Flightradar24 flights card">
+<span>HACS: Flightradar24<br><br><em>Show the airplanes above your location</em></span>
 </a>
 
 </div>

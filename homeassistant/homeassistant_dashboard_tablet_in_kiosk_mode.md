@@ -573,7 +573,7 @@ If you want to show a fullscreen overlay popup when a person is detected by a ca
 <div class="hp-tile-body"><span class="hp-chip">Dashboard</span><strong>Mealie Recipe Manager</strong><p>Install and integrate the recipe and meal planner Mealie into Home Assistant.</p></div>
 </a>
 <a class="hp-card hp-tile" href="/homeassistant/homeassistant_hacs_afvalbeheer">
-<img src="/homeassistant/images_afvalbeheer/pres_list_icon_date.png" alt="Home Assistant - HACS Afvalbeheer" loading="lazy">
+<img src="/homeassistant/images_afvalbeheer/pres_list_icon_date.png" alt="Home Assistant - Afvalbeheer" loading="lazy">
 <div class="hp-tile-body"><span class="hp-chip">Integration</span><strong>HACS Afvalbeheer</strong><p>Set up the Afvalbeheer integration and show the waste pickup days.</p></div>
 </a>
 <a class="hp-card hp-tile" href="/elgato_stream_deck/stream_deck_home_assistant">

@@ -1,5 +1,5 @@
 ---
-title: "Home Assistant - HACS Afvalbeheer"
+title: "Home Assistant - Afvalbeheer"
 description: "Show your waste collection calendar in Home Assistant with the HACS Afvalbeheer integration: dashboard card examples for the Dutch and Belgian bin days."
 category: Home Assistant
 tags: [HACS, Home Assistant, bin day, auto-entities, Mushroom, dashboard, Dutch, HA Marketplace]
@@ -7,7 +7,7 @@ image: /homeassistant/images_afvalbeheer/pres_list_icon_date.png
 permalink: /homeassistant/homeassistant_hacs_afvalbeheer
 ---
 
-# Home Assistant - HACS Afvalbeheer
+# Home Assistant - Afvalbeheer
 
 <img style="float: right;margin-left:20px" src="images_afvalbeheer/kliko.jpg" height="250px" alt="Kliko">
 
