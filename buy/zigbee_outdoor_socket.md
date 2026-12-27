@@ -18,6 +18,13 @@ An outdoor Zigbee power socket makes it possible to automate everything you plug
 These sockets are water-resistant (IP44), so they can handle the weather.
 
 <div class="hp-tiles hp-options">
+<div class="hp-card hp-tile hp-tile-stretch">
+<a href="https://link.amazon/B09IdszIT" target="_blank"><img src="/buy/images_zigbee/osram_outdoor_plug.jpg" alt="Zigbee outdoor power socket SMART+ Compact Outdoor - OSRAM" loading="lazy"></a>
+<div class="hp-tile-body"><strong>Zigbee outdoor power socket SMART+ Compact Outdoor - OSRAM</strong>
+<p>Compact plug, can handle 3680 W and 16 A, has an IP44 rating, power measurement and an on/off button.</p>
+<p class="hp-store-links"><img src="/buy/images/basket.png" alt=""><a class="hp-stretch-link" href="https://link.amazon/B09IdszIT" target="_blank">Amazon</a></p>
+</div>
+</div>
 <div class="hp-card hp-tile">
 <a href="https://amzn.to/4gBFjop#ad" target="_blank"><img src="/buy/images_zigbee/ledvance_outdoor_plug.jpg" alt="Zigbee outdoor power socket - LEDVANCE" loading="lazy"></a>
 <div class="hp-tile-body"><strong>Zigbee outdoor power socket - LEDVANCE</strong>
