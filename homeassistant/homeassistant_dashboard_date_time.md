@@ -1,17 +1,17 @@
 ---
-title: "Home Assistant dashboard: Date & Time"
+title: "Home Assistant date and time cards: countdown examples"
 description: "Home Assistant dashboard examples for date and time: countdowns, durations, last-changed indications and Dutch formats."
 date: 2022-06-29
 category: Home Assistant
 tags: [HACS, Home Assistant, Dutch, dashboard, HA Marketplace]
 image: /homeassistant/images/home_assistant_logo.png
 permalink: /homeassistant/homeassistant_dashboard_date_time
-last_modified_at: 2026-07-14
+last_modified_at: 2026-12-29
 ---
 
 # Home Assistant dashboard: Date & Time
 
-<a href="index"><img src="images/home_assistant_logo.png" style="float: right;" alt="Home Assistant logo" height="100px"></a>
+<a href="/homeassistant/"><img src="images/home_assistant_logo.png" style="float: right;" alt="Home Assistant logo" height="100px"></a>
 
 Here you find Home Assistant (lovelace) dashboard examples related to date and time which you can easily add to your own dashboards.
 
@@ -401,4 +401,4 @@ As an alternative, you can use the advanced [HACS scheduler integration](https:/
 
 ---
 
-[<< See also my other Home Assistant tips and tricks](index)
+[<< See also my other Home Assistant dashboard examples](/homeassistant/)

@@ -5,7 +5,7 @@ category: Buy tips
 tags: [best buy tips, Zigbee, lamps, Home Assistant, outdoor]
 image: /buy/images_zigbee/ledvance_outdoor_plug.jpg
 permalink: /buy/zigbee_outdoor_socket
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 {% capture imgBasket %}<img src="/buy/images/basket.png" alt="" style="margin-right:5px;margin-top:4px;padding-right:2px;float:left"/>{% endcapture %}
 
@@ -73,6 +73,10 @@ This outdoor Silvercrest/Lidl Zigbee power socket can handle 3680 W and has an I
 <a class="hp-card hp-tile" href="/projects/automate_christmas_decorations">
 <img src="/projects/images_christmas_decorations/banner_christmas.png" alt="Automate Christmas decorations" loading="lazy">
 <div class="hp-tile-body"><span class="hp-chip">Project</span><strong>Automate Christmas decorations</strong><p>How I automated all my Christmas lights and other powered decorations.</p></div>
+</a>
+<a class="hp-card hp-tile" href="/ideas/home_automation_ideas">
+<img src="/ideas/images/idea.png" alt="Home automation ideas" loading="lazy">
+<div class="hp-tile-body"><span class="hp-chip">Ideas</span><strong>Home automation ideas</strong><p>Ideas for every room, the garden and the front yard.</p></div>
 </a>
 </div>
 

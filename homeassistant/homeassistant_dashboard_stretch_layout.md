@@ -5,14 +5,14 @@ category: Home Assistant
 tags: [HACS, Home Assistant, dashboard, temperature, CO2, tablet, theme, stretch display, HA Marketplace]
 #image: /homeassistant/images_layout_stretch/ha_layout_stretch_banner.png
 permalink: /homeassistant/homeassistant_dashboard_stretch_layout
-last_modified_at: 2026-10-24
+last_modified_at: 2026-12-29
 ---
 
 # Home Assistant dashboard:<br>Stretch Display Layout
 
 <br>
 
-<a href="index"><img src="images/home_assistant_logo.png" style="margin-left:20px;float: right" alt="Home Assistant logo" height="100px"></a>
+<a href="/homeassistant/"><img src="images/home_assistant_logo.png" style="margin-left:20px;float: right" alt="Home Assistant logo" height="100px"></a>
 I bought a long-stretched small 8.8" display to directly show my room and important house status on it.
 
 The default Home Assistant dashboard elements show text that is not big enough when you look at it from a distance.
@@ -621,4 +621,4 @@ I also have a page with more details about how to set up [kiosk mode](/homeassis
 
 ---
 
-[<< See also my other Home Assistant tips and tricks](index)
+[<< See also my other Home Assistant dashboard examples](/homeassistant/)

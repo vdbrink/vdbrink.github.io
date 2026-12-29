@@ -1,16 +1,16 @@
 ---
-title: "Home Assistant dashboard: Weather"
+title: "Home Assistant weather dashboard: forecast cards with YAML"
 description: "Weather forecast cards for your Home Assistant dashboard, with copy-paste YAML for chart, animated and hourly cards."
 category: Home Assistant
 tags: [HACS, Home Assistant, weather, dashboard, HA Marketplace]
 image: /homeassistant/images_hacs/hacs_weather-chart-card.png
 permalink: /homeassistant/homeassistant_dashboard_weather
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-29
 ---
 
 # Home Assistant dashboard: Weather
 
-<a href="index"><img src="images/home_assistant_logo.png" style="float: right;" alt="Home Assistant logo" height="100px"></a>
+<a href="/homeassistant/"><img src="images/home_assistant_logo.png" style="float: right;" alt="Home Assistant logo" height="100px"></a>
 
 Here you can find different examples of weather forecast dashboard cards with copy-paste YAML code.
 
@@ -264,7 +264,7 @@ template:
 <img src="/homeassistant/images_weather/rain_radar_animated.png" alt="Home Assistant dashboard: Weather in The Netherlands" loading="lazy">
 <div class="hp-tile-body"><span class="hp-chip">Dashboard</span><strong>Weather in The Netherlands</strong><p>Dutch focused weather cards: rain radar, Buienradar, Weeronline, expected rain and weather alarms.</p></div>
 </a>
-<a class="hp-card hp-tile" href="/homeassistant/index">
+<a class="hp-card hp-tile" href="/homeassistant/">
 <img src="/homeassistant/images/home_assistant_logo.png" alt="Home Assistant logo" loading="lazy">
 <div class="hp-tile-body"><span class="hp-chip">Home Assistant</span><strong>Home Assistant tips and tricks</strong><p>All my other Home Assistant pages, such as dashboard examples with copy-paste code.</p></div>
 </a>

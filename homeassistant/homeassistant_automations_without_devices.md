@@ -5,12 +5,12 @@ category: Home Assistant
 tags: [Home Assistant, dashboard]
 image: /homeassistant/images/ha_banner.png
 permalink: /homeassistant/homeassistant_automations_without_devices
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Home Assistant automations without devices
 
-<a href="index"><img src="images/home_assistant_logo.png" style="float: right;margin-left:20px" alt="Home Assistant logo" height="100px"></a>
+<a href="/homeassistant/"><img src="images/home_assistant_logo.png" style="float: right;margin-left:20px" alt="Home Assistant logo" height="100px"></a>
 
 Even without smart devices you can use Home Assistant dashboard.
 
@@ -131,16 +131,20 @@ These pages work with the clock, templates, helpers or other software. Some of t
 ## Related articles
 
 <div class="hp-tiles hp-options hp-full">
-<a class="hp-card hp-tile" href="/homeassistant/index">
+<a class="hp-card hp-tile" href="/homeassistant/">
 <img src="/homeassistant/images/ha_banner.png" alt="Home Assistant dashboards" loading="lazy">
-<div class="hp-tile-body"><span class="hp-chip">Home Assistant</span><strong>Home Assistant dashboards</strong><p>See also my other Home Assistant tips and tricks.</p></div>
+<div class="hp-tile-body"><span class="hp-chip">Home Assistant</span><strong>Home Assistant dashboard examples</strong><p>See also my other Home Assistant tips and tricks.</p></div>
 </a>
 <a class="hp-card hp-tile" href="/homeassistant/homeassistant_dashboard_examples_overview">
 <img src="/homeassistant/images_layout/ha_layout_banner.png" alt="Home Assistant dashboard examples overview" loading="lazy">
-<div class="hp-tile-body"><span class="hp-chip">Dashboard</span><strong>Examples overview</strong><p>A visual overview of all kinds of dashboard elements.</p></div>
+<div class="hp-tile-body"><span class="hp-chip">Dashboard</span><strong>Visual overview of dashboard cards</strong><p>A visual overview of all kinds of dashboard elements.</p></div>
 </a>
 <a class="hp-card hp-tile" href="/homeassistant/homeassistant_dashboard_tablet_in_kiosk_mode">
 <img src="/homeassistant/images_tablet_in_kiosk_mode/ha_on_tablet_in_kiosk_mode1.png" alt="Home Assistant dashboard on a tablet in kiosk mode" loading="lazy">
 <div class="hp-tile-body"><span class="hp-chip">Dashboard</span><strong>Tablet in kiosk mode</strong><p>Show your dashboard with all this data on a wall tablet.</p></div>
+</a>
+<a class="hp-card hp-tile" href="/ideas/home_automation_ideas">
+<img src="/ideas/images/idea.png" alt="Home automation ideas" loading="lazy">
+<div class="hp-tile-body"><span class="hp-chip">Ideas</span><strong>Home automation ideas</strong><p>More ideas, based on the rooms and devices in and around your house.</p></div>
 </a>
 </div>

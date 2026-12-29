@@ -5,7 +5,7 @@ category: Ideas
 tags: [automation, contact sensor, humidity, ideas]
 image: /ideas/images/idea.png
 permalink: /ideas/home_automation_ideas
-last_modified_at: 2026-10-25
+last_modified_at: 2026-12-29
 ---
 
 # Home Automation Ideas
@@ -127,7 +127,7 @@ See my [dedicated](/projects/smart_mailbox) page about how I made my mailboxes s
 ### Living room
 * Close the curtains in the evening. (smart curtains, [lux sensor](../buy/zigbee_light_sensor))
 * Open the curtains in the morning. (smart curtains, [lux sensor](../buy/zigbee_light_sensor))
-  * See my [dedicated](/projects/slide_smart_curtains) page about the Slide Pro curtains.
+  * See my [Slide smart curtains](/projects/slide_smart_curtains) page about the Slide Pro curtains.
 * Lights fading in and out, according to twilight. ([smart lights](../buy/zigbee_lights) + [lux sensor](../buy/zigbee_light_sensor) to detect brightness from inside and outside)
 * Lights automatically turning off at bedtime. ([smart lights](../buy/zigbee_lights) + [button](../buy/zigbee_buttons#portable-button) near the bed)
 * Lights are automatically turned off when no one is in the living room anymore. ([presence detection with mmWave sensor](../buy/zigbee_presence_sensor))
@@ -183,7 +183,7 @@ I have a [dedicated page](/esphome/orcon_mechanic_ventilation) about how I autom
 * Notification if windows can be opened in summer when it's cooler outside than inside. (indoor + outdoor [temperature sensor](../buy/zigbee_temperature_sensor))
 * Notification to open a window if the CO2 level is too high ([ESP CO2 sensor](../esphome/co2_senseair_s8_sensor))
 * Notification to open a window if the inside humidity is too high compared to the outside humidity. ([humidity sensor](../buy/zigbee_temperature_sensor) + [contact sensor](../buy/zigbee_contact_sensor) on the window)
-* Notification to close a window if heavy rain is expected within 10 minutes. (API weather forecast + [contact sensor](../buy/zigbee_contact_sensor) on the window)
+* Notification to close a window if heavy rain is expected within 10 minutes. ([rain forecast](/node-red/node-red_home-assistant_buienalarm_rain_expected) + [contact sensor](../buy/zigbee_contact_sensor) on the window)
 
 ---
 
@@ -255,6 +255,9 @@ See also my dedicated page about [smart kitchen appliances](/projects/retrofit_k
 ---
 
 ### Home office
+
+See my [dedicated page](/zigbee/zigbee_chair_occupancy_sensor) about how I made my office chair smart.
+
 * Computer screen + lights + phone charger on when you sit in the office chair. ([car seat pressure sensor in the chair](/zigbee/zigbee_chair_occupancy_sensor))
 * Computer screen + lights + phone charger on when you enter the office. ([contact sensor](../buy/zigbee_contact_sensor) at the door)
 * Office lights only on when it's dark and someone is in the room. ([smart light](../buy/zigbee_lights), [lux sensor](../buy/zigbee_light_sensor), [mmWave sensor](../buy/zigbee_presence_sensor) to detect a person who sits still)
@@ -278,6 +281,9 @@ See also my dedicated page about [smart kitchen appliances](/projects/retrofit_k
 ---
 
 ### Aquarium
+
+I have a [dedicated page](/projects/aquarium) about my smart aquarium.
+
 * Automatically turn the lights on and off. ([smart plug](../buy/zigbee_smart_socket))
 * Turn the lights on when they are fed. ([contact sensor](../buy/zigbee_contact_sensor) at the lid of the aquarium)
 * Automatic feeder.
@@ -297,10 +303,10 @@ See also my dedicated page about [smart kitchen appliances](/projects/retrofit_k
 ---
 
 ### Outside
-* Notification when it's nice weather to sit outside. (based on temperature, [humidity](../buy/zigbee_temperature_sensor), [lux sensor](../buy/zigbee_light_sensor), sun strength from a weather station)
-* Notification to close the skylight or another window if it's open and rain is expected within 15 minutes. (skylight/window [contact sensor](../buy/zigbee_contact_sensor) + API weather forecast/weather station)
-* Notification to retract parasols if it's too windy. (outdoor temperature and wind speed from a weather station)
-* Close the sunscreen if it's too windy. (outdoor temperature and wind speed from a weather station)
+* Notification when it's nice weather to sit outside. (based on temperature, [humidity](../buy/zigbee_temperature_sensor), [lux sensor](../buy/zigbee_light_sensor), sun strength from a [weather station](/zigbee/shelly_ecowitt_ws90_weather_station))
+* Notification to close the skylight or another window if it's open and rain is expected within 15 minutes. (skylight/window [contact sensor](../buy/zigbee_contact_sensor) + [rain forecast](/node-red/node-red_home-assistant_buienalarm_rain_expected) or [weather station](/zigbee/shelly_ecowitt_ws90_weather_station))
+* Notification to retract parasols if it's too windy. (outdoor temperature and wind speed from a [weather station](/zigbee/shelly_ecowitt_ws90_weather_station))
+* Close the sunscreen if it's too windy. (outdoor temperature and wind speed from a [weather station](/zigbee/shelly_ecowitt_ws90_weather_station))
 * Frost warning for the plants, so you can cover them or move them inside. ([waterproof temperature and humidity sensor](../buy/zigbee_outdoor_temperature_sensor))
 * Notification when it's cooler outside than inside, so you can open the windows to cool down the house. ([waterproof temperature and humidity sensor](../buy/zigbee_outdoor_temperature_sensor) + [inside temperature sensor](../buy/zigbee_temperature_sensor))
 * Log the outside garden temperature and humidity instead of relying on a weather API from a station kilometers away. ([waterproof temperature and humidity sensor](../buy/zigbee_outdoor_temperature_sensor))
@@ -330,7 +336,7 @@ I have a [dedicated page](/projects/automate_christmas_decorations#outdoor-light
 <em style="display:block; text-align:center">person detected at the front door</em>
 
 #### Car
-* Notification to cover the car if the dew point is below -1 in the evening. This increases the chance of not having to scrape in the morning! (weather station)
+* Notification to cover the car if the dew point is below -1 in the evening. This increases the chance of not having to scrape in the morning! ([weather station](/zigbee/shelly_ecowitt_ws90_weather_station))
 * Notification to family when I leave work. (location positioning)
 * Activate the driveway lights when you arrive home. (When you enter the home zone, or you connect to your local WiFi network AND the phone's Bluetooth is connected to the car)
 * Activate the front door lights. (see previous flow)
@@ -338,7 +344,7 @@ I have a [dedicated page](/projects/automate_christmas_decorations#outdoor-light
 #### Putting out the bin
 I have a [dedicated page](/projects/bin_day_led_strip_reminder) about how I automated my bin day reminders.
 
-* Notification when paper/green/plastic/residual waste bin needs to be put on the street to be emptied tomorrow. (waste calendar integration)
+* Notification when paper/green/plastic/residual waste bin needs to be put on the street to be emptied tomorrow. ([waste calendar integration](/homeassistant/homeassistant_hacs_afvalbeheer))
 * [Light up an LED strip](../projects/bin_day_led_strip_reminder) in the color of the waste bin which must be put on the street the next day. (waste calendar integration + [LED strip](../buy/zigbee_lights#led-strip))
 
 #### Battery powered devices powered by an outlet

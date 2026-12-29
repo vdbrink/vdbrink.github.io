@@ -5,14 +5,14 @@ category: Home Assistant
 tags: [HACS, Home Assistant, templates, sensor, lamps, HA Marketplace]
 image: /homeassistant/images_templates/ha_templates_banner.png
 permalink: /homeassistant/homeassistant_templates
-last_modified_at: 2026-11-14
+last_modified_at: 2026-12-29
 ---
 
 # Home Assistant: Templates
 
 <img src="images_templates/ha_templates_banner.png" alt="Home Assistant templates banner" width="100%">
 <br><br>
-<a href="index"><img src="images/home_assistant_logo.png" style="float: right;" alt="Home Assistant logo" height="100px"></a>
+<a href="/homeassistant/"><img src="images/home_assistant_logo.png" style="float: right;" alt="Home Assistant logo" height="100px"></a>
 
 Here you will find some Home Assistant helper template examples.\
 With these helper templates, you can create new custom sensors (conditions) based on other sensor values to use on the dashboard or in automations.
@@ -1176,9 +1176,9 @@ Let me know which cool templates you use!
 ## Related articles
 
 <div class="hp-tiles hp-options hp-full">
-<a class="hp-card hp-tile" href="index">
+<a class="hp-card hp-tile" href="/homeassistant/">
 <img src="/homeassistant/images/ha_banner.png" alt="Home Assistant dashboards" loading="lazy">
-<div class="hp-tile-body"><span class="hp-chip">Home Assistant</span><strong>Home Assistant dashboards</strong><p>See also my other Home Assistant tips and tricks.</p></div>
+<div class="hp-tile-body"><span class="hp-chip">Home Assistant</span><strong>Home Assistant dashboard examples</strong><p>See also my other Home Assistant tips and tricks.</p></div>
 </a>
 <a class="hp-card hp-tile" href="homeassistant_dashboard_layout">
 <img src="/homeassistant/images_layout/ha_layout_banner.png" alt="Home Assistant dashboard: Layout" loading="lazy">
@@ -1187,5 +1187,9 @@ Let me know which cool templates you use!
 <a class="hp-card hp-tile" href="/buy/smart_home_best_buy_tips">
 <img src="/buy/images_zigbee/zigbee_banner.png" alt="Smart home - Best Buy Tips" loading="lazy">
 <div class="hp-tile-body"><span class="hp-chip">Buy tips</span><strong>Smart home - Best Buy Tips</strong><p>Useful links to buy sensors and other devices for your smart home automation with Home Assistant.</p></div>
+</a>
+<a class="hp-card hp-tile" href="/ideas/home_automation_ideas">
+<img src="/ideas/images/idea.png" alt="Home automation ideas" loading="lazy">
+<div class="hp-tile-body"><span class="hp-chip">Ideas</span><strong>Home automation ideas</strong><p>Ideas for automations where you can use these templates.</p></div>
 </a>
 </div>

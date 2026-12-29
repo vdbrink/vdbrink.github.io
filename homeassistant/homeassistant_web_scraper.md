@@ -5,12 +5,12 @@ category: Home Assistant
 tags: [Home Assistant, sensor, DIY, dashboard]
 image: /homeassistant/images_web_scraper/ha_webscraper.png
 permalink: /homeassistant/homeassistant_web_scraper
-last_modified_at: 2026-09-19
+last_modified_at: 2026-12-29
 ---
 
 # Home Assistant: Web Scraper
 
-<a href="index"><img src="images/home_assistant_logo.png" style="float: right;margin-left:20px" alt="Home Assistant logo" height="100px"></a>
+<a href="/homeassistant/"><img src="images/home_assistant_logo.png" style="float: right;margin-left:20px" alt="Home Assistant logo" height="100px"></a>
 
 Here you find how you can scrape (text) elements from a webpage and create a Home Assistant sensor which contains this text.
 It also works with data from API calls. For each scraper you can define the update time to always get the most up-to-date data.
@@ -216,6 +216,6 @@ Let me know via a comment if you have some useful scraped data!
 
 ---
 
-[<< See also my other Home Assistant tips and tricks](index)
+[<< See also my other Home Assistant dashboard examples](/homeassistant/)
 
 [Dashboard: Layout examples >>](homeassistant_dashboard_layout)

@@ -5,7 +5,7 @@ category: Buy tips
 tags: [best buy tips, soil sensor, sensor, Zigbee]
 image: /buy/images_zigbee/TS0601_soil_3.png
 permalink: /buy/zigbee_plant_soil_sensor
-last_modified_at: 2026-10-04
+last_modified_at: 2026-12-29
 ---
 {% capture imgBasket %}<img src="/buy/images/basket.png" alt="" style="margin-right:5px;margin-top:4px;padding-right:2px;float:left"/>{% endcapture %}
 
@@ -41,6 +41,10 @@ Make sure you select the Zigbee version:
 <a class="hp-card hp-tile" href="/zigbee/zigbee_soil_sensor">
 <img src="/zigbee/images_soil_sensor/NAS-STH02B2.png" alt="Zigbee soil sensor" loading="lazy">
 <div class="hp-tile-body"><span class="hp-chip">Zigbee</span><strong>Zigbee soil sensor</strong><p>A Zigbee soil sensor which measure humidity and temperature</p></div>
+</a>
+<a class="hp-card hp-tile" href="/ideas/home_automation_ideas">
+<img src="/ideas/images/idea.png" alt="Home automation ideas" loading="lazy">
+<div class="hp-tile-body"><span class="hp-chip">Ideas</span><strong>Home automation ideas</strong><p>Ideas for every room in and around your house.</p></div>
 </a>
 </div>
 

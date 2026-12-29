@@ -5,7 +5,7 @@ category: Buy tips
 tags: [best buy tips, air quality, sensor, Zigbee, CO2, temperature, humidity]
 image: /buy/images_zigbee/zigbee_air_quality_sensor.webp
 permalink: /buy/zigbee_air_quality_sensor
-last_modified_at: 2026-11-11
+last_modified_at: 2026-12-29
 ---
 {% capture imgBasket %}<img src="/buy/images/basket.png" alt="" style="margin-right:5px;margin-top:4px;padding-right:2px;float:left"/>{% endcapture %}
 
@@ -46,6 +46,10 @@ For the other parameters, it is a good overall air quality sensor to show whethe
 <a class="hp-card hp-tile" href="/esphome/orcon_mechanic_ventilation">
 <img src="/esphome/orcon_images/wires_connected.jpg" alt="Control an Orcon mechanic ventilation system from Home Assistant" loading="lazy">
 <div class="hp-tile-body"><span class="hp-chip">ESPHome</span><strong>Control an Orcon mechanic ventilation system from Home Assistant</strong><p>Control an Orcon mechanic ventilation system from Home Assistant</p></div>
+</a>
+<a class="hp-card hp-tile" href="/ideas/home_automation_ideas">
+<img src="/ideas/images/idea.png" alt="Home automation ideas" loading="lazy">
+<div class="hp-tile-body"><span class="hp-chip">Ideas</span><strong>Home automation ideas</strong><p>Ideas for every room, like a notification to open a window when the CO2 level is too high.</p></div>
 </a>
 </div>
 

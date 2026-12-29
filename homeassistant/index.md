@@ -4,14 +4,15 @@ description: "Home Assistant dashboard examples with copy-paste code: templates,
 tags: [Home Assistant, dashboard, HACS, templates, HA Marketplace]
 category: Home Assistant
 image: /homeassistant/images/ha_banner.png
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
-# Home Assistant
+# Home Assistant dashboard examples
 
 ![Banner](images/ha_banner.png)
 
 <img style="float:right;height:100px" src="images/home_assistant_logo.png" alt="Home Assistant logo" >
 
+On this page you find all my Home Assistant dashboard examples, with copy-paste code and screenshots.
 I created so many different dashboards that I want to document and share them with you.
 One by one, I will add them here.
 
@@ -75,8 +76,8 @@ I created dashboards with all kinds of elements on them:
 </a>
 
 <a class="project-card" href="homeassistant_dashboard_examples_overview">
-<img src="images_layout/ha_layout_banner.png" alt="Element examples overview">
-<span>Element examples overview<br><br><em>Visual element examples overview page</em></span>
+<img src="images_layout/ha_layout_banner.png" alt="Visual overview of dashboard cards">
+<span>Visual overview of dashboard cards<br><br><em>Screenshots of weather, date and bin day cards</em></span>
 </a>
 
 <a class="project-card" href="homeassistant_dashboard_wake-up-alarm-light">
@@ -197,6 +198,11 @@ like a NUC mini PC, N100, Raspberry Pi or a refurbished thin client, desktop or 
 ## Other Home Assistant integrations
 
 <div class="project-links">
+
+<a class="project-card" href="/ideas/home_automation_ideas">
+<img src="/ideas/images/idea.png" alt="Home automation ideas">
+<span>Home automation ideas<br><br><em>For every room in and around your house</em></span>
+</a>
 
 <a class="project-card" href="../zigbee/smart_infrared_transmitter_receiver">
 <img src="/zigbee/images_infrared/ceiling_fan_remote.webp" alt="Automate infrared devices in Home Assistant">

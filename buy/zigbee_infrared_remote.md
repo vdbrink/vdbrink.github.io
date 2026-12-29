@@ -5,7 +5,7 @@ category: Buy tips
 tags: [best buy tips, infrared, Zigbee, Christmas, AC]
 image: /buy/images_zigbee/zigbee_ir_remote.webp
 permalink: /buy/zigbee_infrared_remote
-last_modified_at: 2026-11-19
+last_modified_at: 2026-12-29
 ---
 {% capture imgBasket %}<img src="/buy/images/basket.png" alt="" style="margin-right:5px;margin-top:4px;padding-right:2px;float:left"/>{% endcapture %}
 
@@ -74,6 +74,10 @@ This way you can create automations for air conditioners, fans, lights, etc.
 <a class="hp-card hp-tile" href="/elgato_stream_deck/stream_deck_home_assistant#ac-control-via-ir">
 <img src="/elgato_stream_deck/home_assistant/actions/ha_ac_ir.png" alt="Stream Deck Control via Infrared" loading="lazy">
 <div class="hp-tile-body"><span class="hp-chip">Stream Deck</span><strong>AC infrared control via Stream Deck</strong><p>Control your air conditioner with a hardware button keypad (Stream Deck) via an infrared transmitter.</p></div>
+</a>
+<a class="hp-card hp-tile" href="/ideas/home_automation_ideas">
+<img src="/ideas/images/idea.png" alt="Home automation ideas" loading="lazy">
+<div class="hp-tile-body"><span class="hp-chip">Ideas</span><strong>Home automation ideas</strong><p>Ideas to automate the devices in every room of your house.</p></div>
 </a>
 </div>
 

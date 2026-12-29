@@ -5,7 +5,7 @@ category: Projects
 tags: [mailbox, sensor, contact sensor, Mushroom, Home Assistant, Zigbee, automation, DIY]
 image: /projects/images_mailbox/sensor_in_mailbox.jpg
 permalink: /projects/smart_mailbox
-last_modified_at: 2026-04-29
+last_modified_at: 2026-12-29
 ---
 
 # Smart traditional mailbox
@@ -370,4 +370,4 @@ I hope you can use this for your own smart mailbox!
 
 ---
 
-See also my other [Home Automation - Ideas](ideas/home_automation_ideas) page.
+See also my other [home automation ideas](/ideas/home_automation_ideas) page.

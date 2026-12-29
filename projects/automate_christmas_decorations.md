@@ -5,7 +5,7 @@ category: Projects
 tags: [hardware, lamps, Christmas, automation, Home Assistant, Zigbee, smart socket, battery, garden, outdoor]
 image: /projects/images_christmas_decorations/banner_christmas.png
 permalink: /projects/automate_christmas_decorations
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-29
 ---
 # Automate Christmas lights and decorations
 
@@ -587,4 +587,8 @@ If you have any questions or comments, please post them below my social media po
 <div class="hp-tile-body"><span class="hp-chip">Home Assistant</span><strong>Home Assistant dashboard examples</strong><p>Dashboard examples with copy-paste code.</p><span class="hp-more">Read the article &rarr;</span></div>
 </a>
 
+<a class="hp-card hp-tile" href="/ideas/home_automation_ideas">
+<img src="/ideas/images/idea.png" alt="Home automation ideas" loading="lazy">
+<div class="hp-tile-body"><span class="hp-chip">Ideas</span><strong>Home automation ideas</strong><p>Ideas for the rest of the year, for every room in and around your house.</p></div>
+</a>
 </div>

@@ -1,23 +1,23 @@
 ---
-title: "Home Assistant dashboard: Weather in The Netherlands"
+title: "Buienradar in Home Assistant: Dutch weather dashboard"
 description: "Dutch weather on your Home Assistant dashboard: rain radar, Buienradar, Weeronline, expected rain and weather alarms."
 category: Home Assistant
 tags: [HACS, Home Assistant, weather, dashboard, Dutch, rain, HA Marketplace]
 image: /homeassistant/images/rain_radar_animated.png
 permalink: /homeassistant/homeassistant_dashboard_weather_nl
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-29
 ---
 # Home Assistant dashboard: Weather in The Netherlands
 
 
-<a href="index"><img src="images/home_assistant_logo.png" style="float: right;" alt="Home Assistant logo" height="100px"></a>
+<a href="/homeassistant/"><img src="images/home_assistant_logo.png" style="float: right;" alt="Home Assistant logo" height="100px"></a>
 
 Here you can find dashboards related to the weather in the Netherlands.
 
 There are a lot of weather sites that provide weather data on the web or in apps.
 We can also use that data to show directly on our Home Assistant dashboards.
 
-<a href="index"><img src="images_weather/overview_weather_elements.png" alt="weather elements" height="1200px"></a>
+<a href="/homeassistant/"><img src="images_weather/overview_weather_elements.png" alt="weather elements" height="1200px"></a>
 
 ---
 ## Table of Contents
@@ -674,7 +674,7 @@ show_attributes: false
 ## Related articles
 
 <div class="hp-tiles hp-options">
-<a class="hp-card hp-tile" href="/homeassistant/index">
+<a class="hp-card hp-tile" href="/homeassistant/">
 <img src="/homeassistant/images/home_assistant_logo.png" alt="Home Assistant logo" loading="lazy">
 <div class="hp-tile-body"><span class="hp-chip">Home Assistant</span><strong>Home Assistant tips and tricks</strong><p>All my other Home Assistant pages, such as dashboard examples with copy-paste code.</p></div>
 </a>

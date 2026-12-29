@@ -5,14 +5,14 @@ category: Home Assistant
 tags: [Home Assistant, weather, sensor]
 image: /homeassistant/images_aurora/northernlight.jpg
 permalink: /homeassistant/homeassistant_aurora
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-29
 ---
 
 # Home Assistant: Aurora Borealis integration
 
 ## Introduction
 
-<a href="index"><img src="images/home_assistant_logo.png" style="float: right;" alt="Home Assistant logo" height="100px"></a>
+<a href="/homeassistant/"><img src="images/home_assistant_logo.png" style="float: right;" alt="Home Assistant logo" height="100px"></a>
 Since I caught my first northern light (Aurora Borealis) on camera, here in the Netherlands, I was looking for a way to build my own automation which informs me when the chance is available to catch it again! I already had an app for that, but I want to integrate it to my own home server and send my own alert messages. Then I can remove that app again.
 
 After a post on a forum, I was informed about a Home Assistant integration, called: `NOAA Aurora Sensor`. 

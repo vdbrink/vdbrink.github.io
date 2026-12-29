@@ -5,7 +5,7 @@ category: Home Assistant
 tags: [Home Assistant, hardware, server, Beelink, Raspberry Pi, desk]
 image: /homeassistant/images_hardware/ha_hardware_banner.png
 permalink: /homeassistant/homeassistant_hardware
-last_modified_at: 2026-11-09
+last_modified_at: 2026-12-29
 ---
 
 {% capture style_img_right %}style="float:right;margin-left:15px"{% endcapture %}
@@ -18,7 +18,7 @@ last_modified_at: 2026-11-09
 
 ## Introduction
 
-<a href="index"><img src="images/home_assistant_logo.png" style="float: right;margin-left:15px" alt="Home Assistant logo" height="100px"></a>
+<a href="/homeassistant/"><img src="images/home_assistant_logo.png" style="float: right;margin-left:15px" alt="Home Assistant logo" height="100px"></a>
 
 Maybe you have one or more vendor-locked hubs with their own smart sensors, and each hub has its own app.
 And ALL your data is stored in the big guys' cloud.

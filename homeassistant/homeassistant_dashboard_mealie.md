@@ -1,16 +1,16 @@
 ---
-title: "Home Assistant dashboard: Mealie Recipe Manager"
+title: "Mealie in Home Assistant: recipes on your dashboard"
 description: "How to install and integrate the recipe and meal planner Mealie into Home Assistant"
 category: Home Assistant
 date: 28-09-2025
 tags: [HACS, Home Assistant, Mealie, kitchen, dashboard, Docker, Node-RED, HA Marketplace]
 image: /homeassistant/images_mealie/mealie1_ha_integration.png
 permalink: /homeassistant/homeassistant_dashboard_mealie
-last_modified_at: 2026-11-15
+last_modified_at: 2026-12-29
 ---
 # Home Assistant dashboard: Mealie Recipe Manager
 
-<a href="index"><img src="images/home_assistant_logo.png" style="float: right;" alt="Home Assistant logo" height="100px"></a>
+<a href="/homeassistant/"><img src="images/home_assistant_logo.png" style="float: right;" alt="Home Assistant logo" height="100px"></a>
 <img style="float: right;margin-left:10px" src="images_mealie/mealie.svg" height="100px" alt="Mealie logo">
 
 Here you can find how I seamlessly integrated the recipe manager [**Mealie**](https://docs.mealie.io/) into my HA dashboard to organize my **recipes** and show a meal **day-** and **weekplanning**.
@@ -627,4 +627,4 @@ A: Check out the [website](https://hay-kot.github.io/mealie/) or [Discord](https
 
 ---
 
-[<< See also my other Home Assistant tips and tricks](index)
+[<< See also my other Home Assistant dashboard examples](/homeassistant/)

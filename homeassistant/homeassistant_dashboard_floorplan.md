@@ -5,14 +5,14 @@ category: Home Assistant
 tags: [HACS, Home Assistant, dashboard, floor plan, HA Marketplace]
 image: /homeassistant/images_floorplan/banner2.png
 permalink: /homeassistant/homeassistant_dashboard_floorplan
-last_modified_at: 2026-03-15
+last_modified_at: 2026-12-29
 ---
 
 # Home Assistant dashboard: Floor plan
 
 <img src="images_floorplan/banner.png" alt="floor plan banner" height="100%">
 
-<a href="index"><img src="images/home_assistant_logo.png" style="float: right;" alt="Home Assistant logo" height="100px"></a>
+<a href="/homeassistant/"><img src="images/home_assistant_logo.png" style="float: right;" alt="Home Assistant logo" height="100px"></a>
 
 This page explains how to create your own interactive floor plan for Home Assistant.
 
@@ -432,8 +432,8 @@ I hope this information is useful and inspires you to create your own interactiv
 ## Related articles
 
 <div class="hp-tiles hp-options hp-full">
-<a class="hp-card hp-tile" href="index">
+<a class="hp-card hp-tile" href="/homeassistant/">
 <img src="/homeassistant/images/ha_banner.png" alt="Home Assistant dashboards" loading="lazy">
-<div class="hp-tile-body"><span class="hp-chip">Home Assistant</span><strong>Home Assistant dashboards</strong><p>See also my other Home Assistant tips and tricks.</p></div>
+<div class="hp-tile-body"><span class="hp-chip">Home Assistant</span><strong>Home Assistant dashboard examples</strong><p>See also my other Home Assistant tips and tricks.</p></div>
 </a>
 </div>

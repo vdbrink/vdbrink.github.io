@@ -12,7 +12,7 @@ last_modified_at: 2026-12-29
 
 <img style="float: right;margin-left:20px" src="images_afvalbeheer/kliko.jpg" height="250px" alt="Kliko">
 
-<a href="index"><img src="images/home_assistant_logo.png" style="float: right;margin-left:15px" alt="Home Assistant logo" height="100px"></a>
+<a href="/homeassistant/"><img src="images/home_assistant_logo.png" style="float: right;margin-left:15px" alt="Home Assistant logo" height="100px"></a>
 
 Here you find Home Assistant (Lovelace) dashboard examples related to the custom Marketplace (HACS) integration **Afvalbeheer** which you can easily use on your own dashboards.
 
@@ -483,7 +483,7 @@ I created a [separate page](../projects/bin_day_led_strip_reminder) showing how 
 
 ---
 
-[<< See also my other Home Assistant tips and tricks](index)
+[<< See also my other Home Assistant dashboard examples](/homeassistant/)
 
 [Home Assistant: Templates >>](homeassistant_templates)
 

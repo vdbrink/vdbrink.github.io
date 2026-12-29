@@ -4,12 +4,12 @@ description: "Home Assistant dashboard formatting tips: round temperatures and o
 category: Home Assistant
 tags: [Home Assistant, dashboard, temperature]
 permalink: /homeassistant/homeassistant_dashboard_formatting
-last_modified_at: 2024-03-19
+last_modified_at: 2026-12-29
 ---
 
 # Home Assistant dashboard: Formatting
 
-<a href="index"><img src="images/home_assistant_logo.png" style="float:right;padding-left:20px" alt="Home Assistant logo" height="100px"></a>
+<a href="/homeassistant/"><img src="images/home_assistant_logo.png" style="float:right;padding-left:20px" alt="Home Assistant logo" height="100px"></a>
 
 Here you find Home Assistant (lovelace) dashboard examples which you can easily add to your own dashboards.
 <br/><br/><br/>
@@ -48,4 +48,4 @@ template:
 
 ---
 
-[<< See also my other Home Assistant tips and tricks](index)
+[<< See also my other Home Assistant dashboard examples](/homeassistant/)

@@ -5,12 +5,12 @@ category: Home Assistant
 tags: [HACS, Home Assistant, dashboard, HA Marketplace]
 image: /homeassistant/images_flightradar24/flightradar24_card.png
 permalink: /homeassistant/homeassistant_hacs_flightradar24
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Home Assistant - Flightradar24
 
-<a href="index"><img src="images/home_assistant_logo.png" style="float: right;margin-left:15px" alt="Home Assistant logo" height="100px"></a>
+<a href="/homeassistant/"><img src="images/home_assistant_logo.png" style="float: right;margin-left:15px" alt="Home Assistant logo" height="100px"></a>
 
 Here you find a Home Assistant dashboard example for the custom Marketplace (HACS) integration **Flightradar24**, which you can easily use on your own dashboard.
 
@@ -237,9 +237,9 @@ The number `11` at the end of the link is the zoom level. A lower number shows a
 ## Related articles
 
 <div class="hp-tiles hp-options hp-full">
-<a class="hp-card hp-tile" href="index">
+<a class="hp-card hp-tile" href="/homeassistant/">
 <img src="/homeassistant/images/ha_banner.png" alt="Home Assistant dashboards" loading="lazy">
-<div class="hp-tile-body"><span class="hp-chip">Home Assistant</span><strong>Home Assistant dashboards</strong><p>See also my other Home Assistant tips and tricks.</p></div>
+<div class="hp-tile-body"><span class="hp-chip">Home Assistant</span><strong>Home Assistant dashboard examples</strong><p>See also my other Home Assistant tips and tricks.</p></div>
 </a>
 <a class="hp-card hp-tile" href="homeassistant_dashboard_styling">
 <img src="/homeassistant/images_styling/colored_background.png" alt="Home Assistant dashboard styling" loading="lazy">

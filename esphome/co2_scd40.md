@@ -1,12 +1,12 @@
 ---
-title: ESPHome SCD40 CO2 sensor
+title: "SCD40 CO2 sensor with ESPHome: wiring and YAML"
 description: "Build an ESPHome SCD40 CO2 sensor for Home Assistant: wiring, ESPHome YAML configuration."
 date: 2022-06-24
 category: ESPHome
 tags: [ESP, ESPHome, HACS, hardware, DIY, sensor, CO2, SCD40, HA Marketplace, desk]
 image: /esphome/images_scd40/hardware.jpg
 permalink: /esphome/co2_scd40
-last_modified_at: 2026-11-08
+last_modified_at: 2026-12-29
 ---
 {% capture imgBasket %}<img src="/buy/images/basket.png" alt="" style="margin-right:5px;margin-top:4px;padding-right:2px;float:left"/>{% endcapture %}
 
@@ -587,5 +587,9 @@ Keep your home healthy, measuring is knowing!
 <a class="hp-card hp-tile" href="/esphome/index#articles">
 <img src="/esphome/images/esphome.png" alt="ESPHome custom sensors and actuators" loading="lazy">
 <div class="hp-tile-body"><span class="hp-chip">ESPHome</span><strong>ESPHome projects</strong><p>Check my other ESPHome projects.</p></div>
+</a>
+<a class="hp-card hp-tile" href="/ideas/home_automation_ideas">
+<img src="/ideas/images/idea.png" alt="Home automation ideas" loading="lazy">
+<div class="hp-tile-body"><span class="hp-chip">Ideas</span><strong>Home automation ideas</strong><p>Ideas for every room, like a notification to open a window when the CO2 level is too high.</p></div>
 </a>
 </div>

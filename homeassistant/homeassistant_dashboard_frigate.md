@@ -4,13 +4,13 @@ description: "Show Frigate camera snapshots and video clips of detected people a
 categories: [Home Assistant, Frigate]
 tags: [HACS, Home Assistant, Frigate, camera, dashboard, MQTT, HA Marketplace]
 permalink: /homeassistant/homeassistant_dashboard_frigate
-last_modified_at: 2026-10-24
+last_modified_at: 2026-12-29
 ---
 
 # Home Assistant dashboard: Frigate
 
-<a href="index"><img src="images/home_assistant_logo.png" style="float: right;" alt="Home Assistant logo" height="100px"></a>
-<a href="index"><img src="/images/frigate_logo.svg" style="float: right;" alt="Frigate logo" height="100px"></a>
+<a href="/homeassistant/"><img src="images/home_assistant_logo.png" style="float: right;" alt="Home Assistant logo" height="100px"></a>
+<a href="/homeassistant/"><img src="/images/frigate_logo.svg" style="float: right;" alt="Frigate logo" height="100px"></a>
 Frigate is a tool to analyze your video camera streams.
 
 It can detect and store a snapshot and a video clip when it detects presence.
@@ -201,4 +201,4 @@ Data: `{"state":"on"}`
 
 ---
 
-[<< See also my other Home Assistant tips and tricks](index)
+[<< See also my other Home Assistant dashboard examples](/homeassistant/)

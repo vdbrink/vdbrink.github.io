@@ -5,12 +5,12 @@ category: Home Assistant
 tags: [HACS, Home Assistant, auto-entities, dashboard, HA Marketplace]
 image: /homeassistant/images_autoentities/temp_round_sorted_color-autoentities.png
 permalink: /homeassistant/homeassistant_dashboard_card_auto-entities
-last_modified_at: 2026-11-03
+last_modified_at: 2026-12-29
 ---
 
 # Home Assistant dashboard custom element: Auto-entities
 
-<a href="index"><img src="images/home_assistant_logo.png" style="float: right;" alt="Home Assistant logo" height="100px"></a>
+<a href="/homeassistant/"><img src="images/home_assistant_logo.png" style="float: right;" alt="Home Assistant logo" height="100px"></a>
 
 Here you find Home Assistant (Lovelace) dashboard examples from the custom HACS card element **auto-entities** which you can add to your own dashboards.
 
@@ -444,4 +444,4 @@ I created a [separate page](homeassistant_dashboard_chores) about this subject w
 
 ---
 
-[<< See also my other Home Assistant pages](index)
+[<< See also my other Home Assistant dashboard examples](/homeassistant/)

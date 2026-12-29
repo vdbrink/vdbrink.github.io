@@ -4,11 +4,11 @@ description: "Home Assistant dashboard styling examples: change icon, status and
 category: Home Assistant
 tags: [HACS, Home Assistant, dashboard, HA Marketplace]
 permalink: /homeassistant/homeassistant_dashboard_styling
-last_modified_at: 2026-11-01
+last_modified_at: 2026-12-29
 ---
 # Home Assistant dashboard: Styling
 
-<a href="index"><img src="images/home_assistant_logo.png" style="float:right;" alt="Home Assistant logo" height="100px"></a>
+<a href="/homeassistant/"><img src="images/home_assistant_logo.png" style="float:right;" alt="Home Assistant logo" height="100px"></a>
 
 Here you can find Home Assistant (lovelace) dashboard styling examples which you can easily add to your own dashboards.
 <br/><br/><br/>
@@ -192,4 +192,4 @@ entities:
 
 ---
 
-[<< See also my other Home Assistant tips and tricks](index)
+[<< See also my other Home Assistant dashboard examples](/homeassistant/)

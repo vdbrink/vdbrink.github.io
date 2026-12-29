@@ -5,14 +5,14 @@ category: Home Assistant
 tags: [HACS, Home Assistant, dashboard, auto-entities, HA Marketplace]
 image: /homeassistant/images_chores/chores_banner.png
 permalink: /homeassistant/homeassistant_dashboard_chores
-last_modified_at: 2026-03-19
+last_modified_at: 2026-12-29
 ---
 
 # Home Assistant dashboard: Chores
 
 <img src="images_chores/chores_banner.png" alt="Chores banner" height="175px">
 
-<a href="index"><img src="images/home_assistant_logo.png" style="float: right" alt="Home Assistant logo" height="100px"></a>
+<a href="/homeassistant/"><img src="images/home_assistant_logo.png" style="float: right" alt="Home Assistant logo" height="100px"></a>
 
 Here you find a Home Assistant (Lovelace) dashboard that I've created\
 for managing my weekend chores.
@@ -355,4 +355,4 @@ There is also a Marketplace (HACS) integration where you can also manage your ho
 
 ---
 
-[<< See also my other Home Assistant tips and tricks](index)
+[<< See also my other Home Assistant dashboard examples](/homeassistant/)

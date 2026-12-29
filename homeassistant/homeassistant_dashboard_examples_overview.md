@@ -1,23 +1,25 @@
 ---
-title: "Home Assistant dashboard: Examples overview"
-description: "Visual overview of Home Assistant dashboard examples, from weather and pollen to date and time."
+title: "Home Assistant dashboard cards: visual overview"
+description: "Screenshots of Home Assistant dashboard cards, from weather and pollen to date and bin day. Click a card to go to the code."
 category: Home Assistant
 tags: [Home Assistant, weather, dashboard, air quality, Dutch, bin day, security]
 image: /homeassistant/images_layout/ha_layout_banner.png
 permalink: /homeassistant/homeassistant_dashboard_examples_overview
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-29
 ---
-# Home Assistant dashboard: Examples overview
+# Home Assistant dashboard cards: visual overview
 
 ![Banner](images_layout/ha_layout_banner.png)
 
-<a href="index"><img src="images/home_assistant_logo.png" style="margin-left:20px;float: right" alt="Home Assistant logo" height="100px"></a>
+<a href="/homeassistant/"><img src="images/home_assistant_logo.png" style="margin-left:20px;float: right" alt="Home Assistant logo" height="100px"></a>
 
 Here you find a visual elements overview of Home Assistant dashboard elements on this site.
 
 Click on the screenshot to go to the section where this is described.
 
 I hope you can use the examples for your own dashboard!
+
+For all pages about dashboards, see my [Home Assistant dashboard examples](/homeassistant/).
 
 > **_NOTE:_** For some of the examples here, you need to install first an extra Marketplace (HACS) integration.
 

@@ -5,7 +5,7 @@ category: Buy tips
 tags: [best buy tips, weather, temperature, Home Assistant, humidity, Zigbee, garden, waterproof, local]
 image: /zigbee/images_weather_station/ecowitt_ws90_weather_station.jpg
 permalink: /buy/zigbee_weather_station
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-29
 ---
 {% capture imgBasket %}<img src="/buy/images/basket.png" alt="" style="margin-right:5px;margin-top:4px;padding-right:2px;float:left"/>{% endcapture %}
 
@@ -170,6 +170,10 @@ Video with the Ecowitt Wittboy review:
 <a class="hp-card hp-tile" href="/homeassistant/homeassistant_dashboard_tablet_in_kiosk_mode">
 <img src="/homeassistant/images_tablet_in_kiosk_mode/ha_on_tablet_in_kiosk_mode1.png" alt="Home Assistant dashboard: on a tablet in Kiosk mode" loading="lazy">
 <div class="hp-tile-body"><span class="hp-chip">Home Assistant</span><strong>Home Assistant dashboard: on a tablet in Kiosk mode</strong><p>Guide on how to show your Home Assistant dashboard on a tablet in kiosk mode with Fully Kiosk Browser</p></div>
+</a>
+<a class="hp-card hp-tile" href="/ideas/home_automation_ideas">
+<img src="/ideas/images/idea.png" alt="Home automation ideas" loading="lazy">
+<div class="hp-tile-body"><span class="hp-chip">Ideas</span><strong>Home automation ideas</strong><p>Ideas for outside, like closing the sunscreen when it is too windy.</p></div>
 </a>
 </div>
 

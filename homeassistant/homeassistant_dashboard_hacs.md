@@ -5,11 +5,11 @@ category: Home Assistant
 tags: [HACS, Home Assistant, dashboard, Mushroom, auto-entities, templates, HA Marketplace]
 image: /homeassistant/images/home_assistant_logo.png
 permalink: /homeassistant/homeassistant_dashboard_hacs
-last_modified_at: 2026-11-14
+last_modified_at: 2026-12-29
 ---
 # Home Assistant dashboard: Awesome Marketplace custom elements
 
-<a href="index"><img src="images/home_assistant_logo.png" style="float: right;" alt="Home Assistant logo" height="100px"></a>
+<a href="/homeassistant/"><img src="images/home_assistant_logo.png" style="float: right;" alt="Home Assistant logo" height="100px"></a>
 
 Here you find Home Assistant (Lovelace) dashboard custom elements that are not available by default, 
 but that you can add nice extra features to your dashboard.
@@ -454,9 +454,9 @@ entities:
 ## Related articles
 
 <div class="hp-tiles hp-options hp-full">
-<a class="hp-card hp-tile" href="index">
+<a class="hp-card hp-tile" href="/homeassistant/">
 <img src="/homeassistant/images/ha_banner.png" alt="Home Assistant dashboards" loading="lazy">
-<div class="hp-tile-body"><span class="hp-chip">Home Assistant</span><strong>Home Assistant dashboards</strong><p>See also my other Home Assistant tips and tricks.</p></div>
+<div class="hp-tile-body"><span class="hp-chip">Home Assistant</span><strong>Home Assistant dashboard examples</strong><p>See also my other Home Assistant tips and tricks.</p></div>
 </a>
 <a class="hp-card hp-tile" href="homeassistant_dashboard_card_auto-entities">
 <img src="/homeassistant/images_autoentities/temp_round_sorted_color-autoentities.png" alt="Home Assistant dashboard custom element: Auto-entities" loading="lazy">

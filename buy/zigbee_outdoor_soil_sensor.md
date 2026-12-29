@@ -5,7 +5,7 @@ category: Buy tips
 tags: [best buy tips, soil sensor, sensor, Zigbee, outdoor]
 image: /zigbee/images_soil_sensor/NAS-STH02B2.png
 permalink: /buy/zigbee_outdoor_soil_sensor
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-29
 ---
 {% capture imgBasket %}<img src="/buy/images/basket.png" alt="" style="margin-right:5px;margin-top:4px;padding-right:2px;float:left"/>{% endcapture %}
 
@@ -62,6 +62,10 @@ Make sure you select the Zigbee version:\
 <a class="hp-card hp-tile" href="/zigbee/shelly_ecowitt_ws90_weather_station">
 <img src="/zigbee/images_weather_station/shelly_ecowitt_ws90_weather_station.jpg" alt="Shelly Ecowitt WS90 Zigbee weather station" loading="lazy">
 <div class="hp-tile-body"><span class="hp-chip">Zigbee</span><strong>Shelly Ecowitt WS90 weather station</strong><p>Outdoor weather station with rain, wind, temperature, humidity, light and UV, locally over Zigbee. Combine it with a soil sensor for smart garden watering.</p></div>
+</a>
+<a class="hp-card hp-tile" href="/ideas/home_automation_ideas">
+<img src="/ideas/images/idea.png" alt="Home automation ideas" loading="lazy">
+<div class="hp-tile-body"><span class="hp-chip">Ideas</span><strong>Home automation ideas</strong><p>Ideas for in and around your house, like a frost warning for your plants.</p></div>
 </a>
 </div>
 

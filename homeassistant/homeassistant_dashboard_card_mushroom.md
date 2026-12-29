@@ -5,12 +5,12 @@ category: Home Assistant
 tags: [HACS, Home Assistant, Mushroom, dashboard, HA Marketplace]
 image: /homeassistant/images_mushroom/mushroom_examples.png
 permalink: /homeassistant/homeassistant_dashboard_card_mushroom
-last_modified_at: 2026-03-31
+last_modified_at: 2026-12-29
 ---
 
 # Home Assistant dashboard card: Mushroom
 
-<a href="index"><img src="images/home_assistant_logo.png" style="float: right;" alt="Home Assistant logo" height="100px"></a>
+<a href="/homeassistant/"><img src="images/home_assistant_logo.png" style="float: right;" alt="Home Assistant logo" height="100px"></a>
 
 Here you find Home Assistant (lovelace) dashboard examples related to the **mushroom** cards which you can easily add to your own dashboards.
 
@@ -477,4 +477,4 @@ Looking for more examples? Check this link:
 
 ---
 
-[<< See also my other Home Assistant pages](index)
+[<< See also my other Home Assistant dashboard examples](/homeassistant/)

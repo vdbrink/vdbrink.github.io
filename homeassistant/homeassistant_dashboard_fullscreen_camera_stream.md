@@ -4,13 +4,13 @@ description: "Guide how to show your camera stream, when a person is detected, a
 category: Home Assistant
 tags: [HACS, Home Assistant, camera, dashboard, automation, tablet, HA Marketplace]
 permalink: /homeassistant/homeassistant_dashboard_fullscreen_camera_stream
-last_modified_at: 2026-10-24
+last_modified_at: 2026-12-29
 ---
 
 # Home Assistant dashboard:<br>Fullscreen camera stream
 *when a person is detected*
 
-<a href="index"><img src="images/home_assistant_logo.png" style="float: right;" alt="Home Assistant logo" height="100px"></a>
+<a href="/homeassistant/"><img src="images/home_assistant_logo.png" style="float: right;" alt="Home Assistant logo" height="100px"></a>
 I have a [tablet dashboard](/homeassistant/homeassistant_dashboard_tablet_in_kiosk_mode) in my living room where I show weather, news and current home data.
 
 I wanted to show a fullscreen live stream of my front door when someone is detected entering my front door.

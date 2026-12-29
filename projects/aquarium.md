@@ -5,7 +5,7 @@ category: "Projects"
 tags: [aquarium, hardware, temperature, Home Assistant, Zigbee, automation, smart socket, dashboard]
 image: /ideas/images/aquarium.jpg
 permalink: /projects/aquarium
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-29
 ---
 
 # Smart Aquarium
@@ -231,4 +231,8 @@ Show the stream with a [picture-entity or webrtc card](/homeassistant/homeassist
 <div class="hp-tile-body"><span class="hp-chip">Home Assistant</span><strong>Home Assistant dashboard: Grafana integration</strong><p>Show long-term graphs from InfluxDB and Grafana in your Home Assistant dashboard.</p></div>
 </a>
 
+<a class="hp-card hp-tile" href="/ideas/home_automation_ideas">
+<img src="/ideas/images/idea.png" alt="Home automation ideas" loading="lazy">
+<div class="hp-tile-body"><span class="hp-chip">Ideas</span><strong>Home automation ideas</strong><p>Ideas for the aquarium and every room in and around your house.</p></div>
+</a>
 </div>

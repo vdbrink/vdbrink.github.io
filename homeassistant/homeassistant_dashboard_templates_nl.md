@@ -6,12 +6,12 @@ tags: [Home Assistant, templates, weather, dashboard, Dutch, weer]
 lang: nl
 locale: nl_NL
 permalink: /homeassistant/homeassistant_dashboard_templates_nl
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-29
 ---
 
 # Home Assistant dashboard: Voorbeeld templates NL
 
- <a href="index"><img src="images/home_assistant_logo.png" style="float: right;margin-left:20px" alt="Home Assistant logo" height="100px"></a>
+ <a href="/homeassistant/"><img src="images/home_assistant_logo.png" style="float: right;margin-left:20px" alt="Home Assistant logo" height="100px"></a>
 
 Hier vind je Nederlandse Home Assistant template voorbeelden om op je dashboard te plaatsen.
 
@@ -189,7 +189,7 @@ De template:
 <img src="/homeassistant/images_templates/ha_templates_banner.png" alt="Home Assistant: Templates" loading="lazy">
 <div class="hp-tile-body"><span class="hp-chip">Templates</span><strong>Templates</strong><p>Meer Home Assistant template voorbeelden en hoe je ze maakt (Engelstalig).</p></div>
 </a>
-<a class="hp-card hp-tile" href="/homeassistant/index">
+<a class="hp-card hp-tile" href="/homeassistant/">
 <img src="/homeassistant/images/home_assistant_logo.png" alt="Home Assistant logo" loading="lazy">
 <div class="hp-tile-body"><span class="hp-chip">Home Assistant</span><strong>Home Assistant tips en tricks</strong><p>Al mijn andere Home Assistant pagina's, zoals dashboard voorbeelden met code om te kopiëren (Engelstalig).</p></div>
 </a>

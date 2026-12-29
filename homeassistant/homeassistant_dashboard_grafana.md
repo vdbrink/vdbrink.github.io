@@ -5,12 +5,12 @@ category: Home Assistant
 tags: [Home Assistant, Grafana, dashboard, sensor]
 image: /homeassistant/images_grafana/grafana_integration_dashboard.png
 permalink: /homeassistant/homeassistant_dashboard_grafana
-last_modified_at: 2024-10-06
+last_modified_at: 2026-12-29
 ---
 
 # Home Assistant dashboard: Grafana integration
 
-<a href="index"><img src="images/home_assistant_logo.png" style="float: right;" alt="Home Assistant logo" height="100px"></a>
+<a href="/homeassistant/"><img src="images/home_assistant_logo.png" style="float: right;" alt="Home Assistant logo" height="100px"></a>
 <img style="float: right;margin-left:10px;margin-bottom:10px" src="images_grafana/grafana_logo.svg" height="100px" alt="Grafana logo">
 
 Here you can find how you can integrate Grafana graphs into your Home Assistant dashboard.
@@ -204,8 +204,8 @@ Any questions or still unclear? Please let me know where I can improve it.
 ## Related articles
 
 <div class="hp-tiles hp-options hp-full">
-<a class="hp-card hp-tile" href="index">
+<a class="hp-card hp-tile" href="/homeassistant/">
 <img src="/homeassistant/images/ha_banner.png" alt="Home Assistant dashboards" loading="lazy">
-<div class="hp-tile-body"><span class="hp-chip">Home Assistant</span><strong>Home Assistant dashboards</strong><p>See also my other Home Assistant tips and tricks.</p></div>
+<div class="hp-tile-body"><span class="hp-chip">Home Assistant</span><strong>Home Assistant dashboard examples</strong><p>See also my other Home Assistant tips and tricks.</p></div>
 </a>
 </div>

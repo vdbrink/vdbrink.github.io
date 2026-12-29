@@ -4,12 +4,12 @@ description: "Scrape the latest news headline and show it on your Home Assistant
 category: Home Assistant
 tags: [Home Assistant, dashboard]
 permalink: /homeassistant/homeassistant_dashboard_latest_news
-last_modified_at: 2026-11-03
+last_modified_at: 2026-12-29
 ---
 
 # Home Assistant dashboard: Latest news
 
-<a href="index"><img src="images/home_assistant_logo.png" style="float: right;padding-left:20px" alt="Home Assistant logo" height="100px"></a>
+<a href="/homeassistant/"><img src="images/home_assistant_logo.png" style="float: right;padding-left:20px" alt="Home Assistant logo" height="100px"></a>
 
 Here you find a Home Assistant dashboard example showing how you can scrape and show the latest news on your dashboard.
 <br>
@@ -73,4 +73,4 @@ Now every 15 minutes you see the latest news refreshing on your dashboard!
 
 ---
 
-[<< See also my other Home Assistant tips and tricks](index)
+[<< See also my other Home Assistant dashboard examples](/homeassistant/)

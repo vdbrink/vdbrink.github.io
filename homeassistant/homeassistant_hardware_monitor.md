@@ -5,12 +5,12 @@ category: Home Assistant
 tags: [HACS, Home Assistant, dashboard, sensor, temperature, hardware, HA Marketplace]
 image: /homeassistant/images/system_monitor.png
 permalink: /homeassistant/homeassistant_hardware_monitor
-last_modified_at: 2026-05-08
+last_modified_at: 2026-12-29
 ---
 
 # Home Assistant: Hardware monitor
 
-<a href="index"><img src="images/home_assistant_logo.png" style="float: right;" alt="Home Assistant logo" height="100px"></a>
+<a href="/homeassistant/"><img src="images/home_assistant_logo.png" style="float: right;" alt="Home Assistant logo" height="100px"></a>
 
 Here you find a Home Assistant (lovelace) dashboard to monitor your server hardware.
 
@@ -194,4 +194,4 @@ enjoy!
 
 ---
 
-[<< See also my other Home Assistant tips and tricks](index)
+[<< See also my other Home Assistant dashboard examples](/homeassistant/)

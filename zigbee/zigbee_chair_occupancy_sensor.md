@@ -5,7 +5,7 @@ category: Zigbee
 tags: [Zigbee, hardware, sensor, DIY, presence detection, soldering, contact sensor, desk]
 image: /zigbee/images_chair/pillow_with_sensor_og.jpg
 permalink: /zigbee/zigbee_chair_occupancy_sensor
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-29
 ---
 {% capture imgBasket %}<img src="/buy/images/basket.png" alt="" style="margin-right:5px;margin-top:4px;padding-right:2px;float:left"/>{% endcapture %}
 
@@ -461,5 +461,9 @@ That's it: for me it's a very useful and reliable DIY chair occupancy sensor.
 <a class="hp-card hp-tile" href="/desk/desk_setup_hardware">
 <img src="/desk/images/desk_t1.jpg" alt="Home office: Desk setup hardware" loading="lazy">
 <div class="hp-tile-body"><span class="hp-chip">Home office</span><strong>Home office: Desk setup hardware</strong><p>I use this on a daily base in my home office chair. Check my home office desk setup.</p><span class="hp-more">Read the article &rarr;</span></div>
+</a>
+<a class="hp-card hp-tile" href="/ideas/home_automation_ideas">
+<img src="/ideas/images/idea.png" alt="Home automation ideas" loading="lazy">
+<div class="hp-tile-body"><span class="hp-chip">Ideas</span><strong>Home automation ideas</strong><p>Ideas for the home office and every other room in your house.</p><span class="hp-more">Read the article &rarr;</span></div>
 </a>
 </div>

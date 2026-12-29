@@ -5,12 +5,12 @@ category: Home Assistant
 tags: [Home Assistant, dashboard, temperature, humidity, Dutch, garden]
 image: /homeassistant/images_pientere_tuinen/pt-logo.webp
 permalink: /homeassistant/homeassistant_dashboard_pientere_tuinen
-last_modified_at: 2026-03-15
+last_modified_at: 2026-12-29
 ---
 
 # Home Assistant dashboard: Pientere tuinen
 
-<a href="index"><img src="images/home_assistant_logo.png" style="float: right;" alt="Home Assistant logo" height="100px"></a>
+<a href="/homeassistant/"><img src="images/home_assistant_logo.png" style="float: right;" alt="Home Assistant logo" height="100px"></a>
 
 <img src="images_pientere_tuinen/pt-logo.webp" alt="Pientere tuinen banner" height="100px">
 
@@ -223,4 +223,4 @@ In this graph, you can see that each type of soil has its own levels when it's g
 
 ---
 
-[<< See also my other Home Assistant tips and tricks](index)
+[<< See also my other Home Assistant dashboard examples](/homeassistant/)

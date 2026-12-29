@@ -4,7 +4,7 @@ description: "Handle Home Assistant rain forecast data (Neerslag App) in a Node-
 category: Node-RED
 tags: [Node-RED, Home Assistant, rain, weather, Dutch]
 permalink: /node-red/node-red_home-assistant_buienalarm_rain_expected
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-29
 ---
 
 {% capture imgHeight %}50{% endcapture %}
@@ -72,5 +72,9 @@ levels:
 <a class="hp-card hp-tile" href="/node-red/node-red_home-assistant">
 <img src="/node-red/images/node-red_logo.png" alt="Node-RED logo" loading="lazy">
 <div class="hp-tile-body"><span class="hp-chip">Node-RED</span><strong>Node-RED and Home Assistant</strong><p>Combine Node-RED and Home Assistant: required nodes and examples to let both work together.</p></div>
+</a>
+<a class="hp-card hp-tile" href="/ideas/home_automation_ideas">
+<img src="/ideas/images/idea.png" alt="Home automation ideas" loading="lazy">
+<div class="hp-tile-body"><span class="hp-chip">Ideas</span><strong>Home automation ideas</strong><p>More ideas, like a notification to close the window when rain is expected.</p></div>
 </a>
 </div>

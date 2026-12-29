@@ -5,13 +5,13 @@ category: Home Assistant
 tags: [HACS, Home Assistant, hardware, dashboard, Android, weather, tablet, kiosk, HA Marketplace, smart socket, desk]
 image: /homeassistant/images_tablet_in_kiosk_mode/ha_on_tablet_in_kiosk_mode1.png
 permalink: /homeassistant/homeassistant_dashboard_tablet_in_kiosk_mode
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Home Assistant dashboard:<br>on a tablet in Kiosk mode
 *With Fully Kiosk Browser*
 
-<a href="index"><img src="images/home_assistant_logo.png" style="float: right;" alt="Home Assistant logo" height="100px"></a>
+<a href="/homeassistant/"><img src="images/home_assistant_logo.png" style="float: right;" alt="Home Assistant logo" height="100px"></a>
 Home Assistant has multiple ways to show you the dashboard.
 It has an Android native app which can be used on an Android tablet or phone, or you can browse to the frontend on any device with a browser.
 In all these scenarios, you see all Home Assistant side and top menu items, can edit all screens, and can see the browser with its URL.
@@ -293,7 +293,7 @@ Before you start with your dashboard ask yourself the following questions:
   * Calendar: Trash, birthdays, appointments
   * Latest news
 <br>
-Check the [dashboard examples overview](/homeassistant/homeassistant_dashboard_examples_overview) or the [stretch layout dashboard elements](/homeassistant/homeassistant_dashboard_stretch_layout#dashboard-elements)
+Check my [Home Assistant dashboard examples](/homeassistant/), the [visual overview of dashboard cards](/homeassistant/homeassistant_dashboard_examples_overview) or the [stretch layout dashboard elements](/homeassistant/homeassistant_dashboard_stretch_layout#dashboard-elements)
 for copy-paste examples in these categories.
 <br>
 Or continue reading to see more examples.
@@ -539,7 +539,7 @@ If you want to show a fullscreen overlay popup when a person is detected by a ca
 <div class="hp-tiles hp-options">
 <a class="hp-card hp-tile" href="/homeassistant/homeassistant_dashboard_examples_overview">
 <img src="/homeassistant/images_layout/ha_layout_banner.png" alt="Home Assistant dashboard: Examples overview" loading="lazy">
-<div class="hp-tile-body"><span class="hp-chip">Dashboard</span><strong>Examples overview</strong><p>Visual overview of dashboard examples, from weather and pollen to date and time.</p></div>
+<div class="hp-tile-body"><span class="hp-chip">Dashboard</span><strong>Visual overview of dashboard cards</strong><p>Visual overview of dashboard examples, from weather and pollen to date and time.</p></div>
 </a>
 <a class="hp-card hp-tile" href="/homeassistant/homeassistant_dashboard_stretch_layout">
 <img src="/projects/images_stretch_display/office_display_closeup.jpg" alt="Home Assistant dashboard: Stretch Display Layout" loading="lazy">

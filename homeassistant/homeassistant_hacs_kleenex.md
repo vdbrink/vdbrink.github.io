@@ -5,7 +5,7 @@ category: Home Assistant
 tags: [HACS, Home Assistant, air quality, dashboard, Mushroom, pollen, allergies, HA Marketplace]
 image: /homeassistant/images_kleenex/kleenex_advanced_presentation.png
 permalink: /homeassistant/homeassistant_hacs_kleenex
-last_modified_at: 2026-10-24
+last_modified_at: 2026-12-29
 ---
 
 # Home Assistant -<br>HACS Kleenex Pollen Radar
@@ -13,7 +13,7 @@ last_modified_at: 2026-10-24
 <a href="images_kleenex/kleenex_advanced_presentation.png">
 <img src="images_kleenex/kleenex_advanced_presentation.png" width="50%" alt="advanced Kleenex pollen presentation">
 </a>
-<a href="index"><img src="images/home_assistant_logo.png" style="float: right;margin-left:20px" alt="Home Assistant logo" height="100px"></a>
+<a href="/homeassistant/"><img src="images/home_assistant_logo.png" style="float: right;margin-left:20px" alt="Home Assistant logo" height="100px"></a>
 
 Here you can find Home Assistant (Lovelace) dashboard examples related to the custom Marketplace (HACS) integration **Kleenex Pollen Radar**, which you can easily add to your own dashboard.
 
@@ -897,7 +897,7 @@ If you have any questions, you can also ask them here.
 
 ---
 
-[<< See also my other Home Assistant tips and tricks](index)
+[<< See also my other Home Assistant dashboard examples](/homeassistant/)
 
 [Home Assistant integration: Afvalbeheer >>](homeassistant_hacs_afvalbeheer)
 

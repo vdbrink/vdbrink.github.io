@@ -6,12 +6,12 @@ category: Home Assistant
 tags: [Home Assistant, dashboard, lamps, automation]
 image: /homeassistant/images_wake-up/ledstrip_bedroom.png
 permalink: /homeassistant/homeassistant_dashboard_wake-up-alarm-light
-last_modified_at: 2026-10-24
+last_modified_at: 2026-12-29
 ---
 
 # Home Assistant dashboard:<br>Wake-up alarm light
 
-<a href="index"><img src="images/home_assistant_logo.png" style="float: right;margin-left:20px" alt="Home Assistant logo" height="100px"></a>
+<a href="/homeassistant/"><img src="images/home_assistant_logo.png" style="float: right;margin-left:20px" alt="Home Assistant logo" height="100px"></a>
 
 Here you find an explanation of a Home Assistant dashboard with an alarm timer on it which can be changed via the dashboard itself.
 This way dashboard users can make modifications to the ON and OFF time of an entity.
@@ -178,4 +178,4 @@ The corresponding Node-RED JSON code:
 
 ---
 
-[<< See also my other Home Assistant tips and tricks](index)
+[<< See also my other Home Assistant dashboard examples](/homeassistant/)

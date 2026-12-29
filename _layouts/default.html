@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
     <title>{% if page.title %}{{ page.title | strip_html | strip | escape_once }} | {{ site.title_suffix }}{% else %}{{ site.title | escape_once }}{% endif %}</title>
+    <meta name="robots" content="max-image-preview:large">
     {% seo title=false %}
 
     <link rel="alternate" type="application/atom+xml" title="{{ site.title }}" href="/feed.xml">

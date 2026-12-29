@@ -5,7 +5,7 @@ category: Home Assistant
 tags: [Home Assistant, dashboard]
 image: /homeassistant/images_tips/dialog_enlarge.png
 permalink: /homeassistant/homeassistant_tips_tricks
-last_modified_at: 2026-11-14
+last_modified_at: 2026-12-29
 ---
 
 # Home Assistant - Tips & Tricks
@@ -50,5 +50,9 @@ Click on the `done` button to confirm.
 <a class="hp-card hp-tile" href="/homeassistant/">
 <img src="/homeassistant/images/ha_banner.png" alt="Home Assistant dashboard examples" loading="lazy">
 <div class="hp-tile-body"><span class="hp-chip">Home Assistant</span><strong>Home Assistant - Many dashboard examples</strong><p>All Home Assistant pages with copy-paste code.</p></div>
+</a>
+<a class="hp-card hp-tile" href="/ideas/home_automation_ideas">
+<img src="/ideas/images/idea.png" alt="Home automation ideas" loading="lazy">
+<div class="hp-tile-body"><span class="hp-chip">Ideas</span><strong>Home automation ideas</strong><p>Ideas for automations in every room in and around your house.</p></div>
 </a>
 </div>

@@ -5,7 +5,7 @@ category: Buy tips
 tags: [best buy tips, lamps, Zigbee, Home Assistant, outdoor]
 image: /buy/images_outdoor/zigbee_spotlight.avif
 permalink: /buy/zigbee_outdoor_lights
-last_modified_at: 2026-10-04
+last_modified_at: 2026-12-29
 ---
 {% capture imgBasket %}<img src="/buy/images/basket.png" alt="" style="margin-right:5px;margin-top:4px;padding-right:2px;float:left"/>{% endcapture %}
 
@@ -81,6 +81,10 @@ This LED strip is available in different versions:
 <a class="hp-card hp-tile" href="/projects/bin_day_led_strip_reminder">
 <img src="/projects/images_bin_day/bin_day_ledstrip_reminder_banner.png" alt="Bin day - LED strip reminder" loading="lazy">
 <div class="hp-tile-body"><span class="hp-chip">Project</span><strong>Bin day - LED strip reminder</strong><p>How to create a LED strip bin day reminder</p></div>
+</a>
+<a class="hp-card hp-tile" href="/ideas/home_automation_ideas">
+<img src="/ideas/images/idea.png" alt="Home automation ideas" loading="lazy">
+<div class="hp-tile-body"><span class="hp-chip">Ideas</span><strong>Home automation ideas</strong><p>Ideas for in and around your house, like lights that turn on when you come home.</p></div>
 </a>
 </div>
 
