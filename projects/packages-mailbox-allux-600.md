@@ -5,6 +5,7 @@ category: Projects
 tags: [mailbox, Home Assistant, Node-RED, DIY, automation, Zigbee, outdoor]
 image: /projects/images_allux-600/allux_result.jpg
 permalink: /projects/packages-mailbox-allux-600
+last_modified_at: 2026-11-18
 ---
 
 # Packages mailbox - Allux 600

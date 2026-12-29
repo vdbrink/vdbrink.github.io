@@ -5,6 +5,7 @@ category: Buy tips
 tags: [best buy tips, battery, Christmas, DIY]
 image: /buy/images_batteries/battery_banner2.jpg
 permalink: /buy/batteries
+last_modified_at: 2026-12-06
 ---
 
 {% capture imgBasket %}<img src="/buy/images/basket.png" alt="" style="margin-right:5px;margin-top:4px;padding-right:2px;float:left"/>{% endcapture %}

@@ -4,6 +4,7 @@ description: "Node-RED flow to compare two temperature sensors and act on the di
 category: Node-RED
 tags: [Node-RED, temperature, sensor, Zigbee, MQTT]
 permalink: /node-red/node-red_diff_different_sensors
+last_modified_at: 2025-01-24
 ---
 
 {% capture imgHeight %}50{% endcapture %}

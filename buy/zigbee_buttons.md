@@ -5,10 +5,11 @@ category: Buy tips
 tags: [best buy tips, buttons, Zigbee, lamps, Aqara]
 image: /buy/images_zigbee/zigbee_moes_wall_switch.webp
 permalink: /buy/zigbee_buttons
+last_modified_at: 2026-12-29
 ---
 {% capture imgBasket %}<img src="/buy/images/basket.png" alt="" style="margin-right:5px;margin-top:4px;padding-right:2px;float:left"/>{% endcapture %}
 
-{% capture imgZ2M %} | <img src="/zigbee/images/zigbee2mqtt.png" alt="" style="margin-right:5px;margin-top:4px;padding-right:2px;height:15px"/>{% endcapture %}
+{% capture imgZ2M %} | <img src="/zigbee/images/zigbee2mqtt.png" alt="Zigbee2MQTT" style="margin-right:5px;margin-top:4px;padding-right:2px;height:15px"/>{% endcapture %}
 
 # Buttons
 
@@ -24,6 +25,7 @@ Below are the wall switches, wall dimmers and portable buttons I use.
 <div class="hp-card hp-tile">
 <a href="https://s.click.aliexpress.com/e/_c3RiOyRP" target="_blank"><img src="/buy/images_zigbee/z2m/QBKG41LM.jpg" alt="Zigbee wall switch - Aqara" loading="lazy"></a>
 <div class="hp-tile-body"><strong>Zigbee wall switch - Aqara</strong>
+<p>Double switch, left and right can be controlled separately. Requires a neutral wire.</p>
 <p class="hp-store-links"><img src="/buy/images/basket.png" alt=""><a href="https://s.click.aliexpress.com/e/_c3RiOyRP" target="_blank">AliExpress</a> | <a href="https://amzn.to/4cgAL6f#ad" target="_blank">Amazon</a></p>
 <p class="hp-store-links"><img src="/zigbee/images/zigbee2mqtt.png" alt="Zigbee2MQTT"><a href="https://www.zigbee2mqtt.io/devices/QBKG41LM.html" target="_blank">QBKG41LM</a></p>
 </div>
@@ -31,6 +33,7 @@ Below are the wall switches, wall dimmers and portable buttons I use.
 <div class="hp-card hp-tile">
 <a href="https://s.click.aliexpress.com/e/_c4pcVDnh" target="_blank"><img src="images_zigbee/zigbee_moes_wall_switch.webp" alt="Zigbee wall switch - Moes" loading="lazy"></a>
 <div class="hp-tile-body"><strong>Zigbee wall switch - Moes</strong>
+<p>Double switch with adjustable backlight. A neutral wire is optional.</p>
 <p class="hp-store-links"><img src="/buy/images/basket.png" alt=""><a href="https://s.click.aliexpress.com/e/_c4pcVDnh" target="_blank">AliExpress</a> | <a href="https://amzn.to/4uotc5i#ad" target="_blank">Amazon US</a> | <a href="https://amzn.to/3GF13nC#ad" target="_blank">Amazon</a></p>
 <p class="hp-store-links"><img src="/zigbee/images/zigbee2mqtt.png" alt="Zigbee2MQTT"><a href="https://www.zigbee2mqtt.io/devices/ZS-EUB_2gang.html" target="_blank">ZS-EUB</a></p>
 </div>
@@ -47,6 +50,7 @@ An easy way to make a dimmable group of GU10 lights smart.
 <span class="hp-pick" tabindex="0" role="img" aria-label="I use this myself." data-tip="I use this myself.">&#10003;</span>
 <a href="https://www.ecodim.nl/nl/eco-dim07-zigbee-basic.html" target="_blank"><img src="/buy/images_zigbee/z2m/Eco-Dim.07_Eco-Dim.10.png" alt="ECO-DIM.07 LED dimmer press/turn 0-200W - EcoDim (manufacturer site with links to different shops)" loading="lazy"></a>
 <div class="hp-tile-body"><strong>ECO-DIM.07 LED dimmer press/turn 0-200W - EcoDim</strong>
+<p>Replaces an existing wall dimmer. Useful to make a group of dimmable GU10 spots smart.</p>
 <p class="hp-store-links"><img src="/buy/images/basket.png" alt=""><a href="https://www.ecodim.nl/nl/eco-dim07-zigbee-basic.html" target="_blank">EcoDim site (links to different shops)</a></p>
 <p class="hp-store-links"><img src="/zigbee/images/zigbee2mqtt.png" alt="Zigbee2MQTT"><a href="https://www.zigbee2mqtt.io/devices/Eco-Dim.07_Eco-Dim.10.html" target="_blank">Eco-Dim.07</a></p>
 </div>
@@ -62,12 +66,14 @@ An easy way to make a dimmable group of GU10 lights smart.
 <div class="hp-card hp-tile">
 <a href="https://amzn.to/4108Zri#ad" target="_blank"><img src="/buy/images_zigbee/ecodim07.webp" alt="ECO-DIM.01 LED dimmer press/turn 0-300W - EcoDim" loading="lazy"></a>
 <div class="hp-tile-body"><strong>ECO-DIM.01 LED dimmer press/turn 0-300W - EcoDim</strong>
+<p>Press and turn dimmer for dimmable LED lights, up to 300 W.</p>
 <p class="hp-store-links"><img src="/buy/images/basket.png" alt=""><a href="https://amzn.to/4108Zri#ad" target="_blank">Amazon</a></p>
 </div>
 </div>
 <div class="hp-card hp-tile">
 <a href="https://www.ecodim.nl/nl/smart-led-dimmers-en-schakelaars/zigbee/" target="_blank"><img src="/buy/images_zigbee/ecodim07.webp" alt="Other EcoDim Zigbee devices - EcoDim" loading="lazy"></a>
 <div class="hp-tile-body"><strong>Other EcoDim Zigbee devices - EcoDim</strong>
+<p>Overview of all smart Zigbee dimmers and switches from EcoDim.</p>
 <p class="hp-store-links"><img src="/buy/images/basket.png" alt=""><a href="https://www.ecodim.nl/nl/smart-led-dimmers-en-schakelaars/zigbee/" target="_blank">EcoDim site (links to different shops)</a></p>
 </div>
 </div>
@@ -84,6 +90,7 @@ These buttons can trigger multiple scenarios because they support three press ty
 <span class="hp-pick" tabindex="0" role="img" aria-label="I use this myself." data-tip="I use this myself.">&#10003;</span>
 <a href="https://s.click.aliexpress.com/e/_DF2oxu7" target="_blank"><img src="/buy/images_zigbee/z2m/WXKG11LM.jpg" alt="Zigbee button - Aqara" loading="lazy"></a>
 <div class="hp-tile-body"><span class="hp-chip">Best option</span><strong>Zigbee button - Aqara</strong>
+<p>Supports single, double and long press.</p>
 <p class="hp-store-links"><img src="/buy/images/basket.png" alt=""><a href="https://s.click.aliexpress.com/e/_DF2oxu7" target="_blank">AliExpress</a> | <a href="https://amzn.to/4droHj8#ad" target="_blank">Amazon</a></p>
 <p class="hp-store-links"><img src="/zigbee/images/zigbee2mqtt.png" alt="Zigbee2MQTT"><a href="https://www.zigbee2mqtt.io/devices/WXKG11LM.html" target="_blank">WXKG11LM</a></p>
 </div>
@@ -91,6 +98,7 @@ These buttons can trigger multiple scenarios because they support three press ty
 <div class="hp-card hp-tile">
 <a href="https://s.click.aliexpress.com/e/_on6fohX" target="_blank"><img src="/buy/images_zigbee/z2m/ZG-101ZL.jpg" alt="Small Zigbee button - Tuya / Loginovo" loading="lazy"></a>
 <div class="hp-tile-body"><span class="hp-chip">Cheaper option</span><strong>Small Zigbee button - Tuya / Loginovo</strong>
+<p>Small and cheaper. Supports single, double and long press.</p>
 <p class="hp-store-links"><img src="/buy/images/basket.png" alt=""><a href="https://s.click.aliexpress.com/e/_on6fohX" target="_blank">AliExpress</a> | <a href="https://amzn.to/4l6OrUs#ad" target="_blank">Amazon</a></p>
 <p class="hp-store-links"><img src="/zigbee/images/zigbee2mqtt.png" alt="Zigbee2MQTT"><a href="https://www.zigbee2mqtt.io/devices/ZG-101ZL.html" target="_blank">ZG-101ZL</a></p>
 </div>

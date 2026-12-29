@@ -1,10 +1,11 @@
 ---
-title: "Home Assistant dashboard custom element: Auto-entities"
-description: "Use the HACS auto-entities card (auto entities) in Home Assistant to build dynamic lists that filter and sort entities, with copy-paste YAML dashboard examples."
+title: "Auto-entities card for Home Assistant: YAML examples"
+description: "Build lists that update themselves with the auto-entities card: lights that are on, open windows, missing devices and sorted temperatures. YAML included."
 category: Home Assistant
 tags: [HACS, Home Assistant, auto-entities, dashboard, HA Marketplace]
 image: /homeassistant/images_autoentities/temp_round_sorted_color-autoentities.png
 permalink: /homeassistant/homeassistant_dashboard_card_auto-entities
+last_modified_at: 2026-11-03
 ---
 
 # Home Assistant dashboard custom element: Auto-entities

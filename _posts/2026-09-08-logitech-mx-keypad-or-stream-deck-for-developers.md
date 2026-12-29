@@ -6,6 +6,7 @@ date: 2026-09-08
 tags: [Stream Deck, productivity, AI, desk]
 permalink: /logitech-mx-keypad-or-elgato-stream-deck-for-developers
 image: /elgato_stream_deck/images/products/logi_mx_keypad.webp
+last_modified_at: 2026-09-27
 ---
 
 # Feed: Logitech MX Keypad for developers, or a Stream Deck?

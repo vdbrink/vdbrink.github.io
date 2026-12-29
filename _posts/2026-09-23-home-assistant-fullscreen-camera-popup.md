@@ -6,6 +6,7 @@ date: 2026-09-23
 tags: [Home Assistant, dashboard, camera, Frigate, tablet, kiosk]
 permalink: /home-assistant-fullscreen-camera-popup
 image: /homeassistant/images_camera_stream/ha_camera_popup.gif
+last_modified_at: 2026-09-23
 ---
 
 # Feed: Home Assistant fullscreen camera popup

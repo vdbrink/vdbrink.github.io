@@ -1,10 +1,11 @@
 ---
-title: "Home Assistant interactive floor plan dashboard"
-description: "Create an interactive floor plan dashboard in Home Assistant with icons and sensor values on top of your own floor plan image."
+title: "Home Assistant floor plan dashboard: step by step"
+description: "Turn your own floor plan image into an interactive Home Assistant dashboard: draw the plan, add icons and sensor values, and set click actions."
 category: Home Assistant
 tags: [HACS, Home Assistant, dashboard, floor plan, HA Marketplace]
 image: /homeassistant/images_floorplan/banner2.png
 permalink: /homeassistant/homeassistant_dashboard_floorplan
+last_modified_at: 2026-03-15
 ---
 
 # Home Assistant dashboard: Floor plan

@@ -4,6 +4,7 @@ description: "Let Node-RED check product prices on websites daily and notify you
 category: Node-RED
 tags: [Node-RED]
 permalink: /node-red/node-red_pricewatch
+last_modified_at: 2025-07-07
 ---
 
 # Node-RED Pricewatch

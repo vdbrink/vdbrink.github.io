@@ -5,10 +5,11 @@ category: Zigbee
 tags: [Zigbee, hardware, infrared, Home Assistant, Stream Deck, Christmas, AC]
 image: /zigbee/images_infrared/ir_buttons_ha.png
 permalink: /zigbee/smart_infrared_transmitter_receiver
+last_modified_at: 2026-11-22
 ---
 
 {% capture imgBasket %}<img src="/buy/images/basket.png" alt="" style="margin-right:5px;margin-top:4px;padding-right:2px;float:left"/>{% endcapture %}
-{% capture imgZ2M %} | <img src="/zigbee/images/zigbee2mqtt.png" alt="" style="margin-right:5px;margin-top:4px;padding-right:2px;height:15px"/>{% endcapture %}
+{% capture imgZ2M %} | <img src="/zigbee/images/zigbee2mqtt.png" alt="Zigbee2MQTT" style="margin-right:5px;margin-top:4px;padding-right:2px;height:15px"/>{% endcapture %}
 
 # Automate infrared devices
 *In Home Assistant*

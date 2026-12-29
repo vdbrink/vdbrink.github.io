@@ -4,6 +4,7 @@ description: "Import and export Elgato Stream Deck actions, profiles and icons, 
 category: Projects
 tags: [Stream Deck, buttons]
 permalink: /elgato_stream_deck/stream_deck_import_export
+last_modified_at: 2026-10-12
 ---
 
 # Elgato Stream Deck - Import and Export data

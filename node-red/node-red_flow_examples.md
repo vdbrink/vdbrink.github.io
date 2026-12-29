@@ -4,6 +4,7 @@ description: "Node-RED automation examples you can import and reuse: motion ligh
 category: Node-RED
 tags: [Node-RED]
 permalink: /node-red/node-red_flow_examples
+last_modified_at: 2026-11-18
 ---
 
 # Node-RED Flow Examples

@@ -6,6 +6,7 @@ date: 2026-10-05
 tags: [mossarium, plants, terrarium, DIY, home office, accessories, desk]
 permalink: /mossarium-small-living-ecosystem-on-my-desk
 image: /projects/images_mossarium/post_banner.jpg
+last_modified_at: 2026-10-28
 ---
 
 # Feed: Mossarium, a small living ecosystem on my desk

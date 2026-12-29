@@ -6,6 +6,7 @@ date: 2026-04-22
 tags: [Home Assistant, ideas, videos, smart home]
 image: /ideas/images/video.png
 permalink: /home-tour-videos
+last_modified_at: 2026-04-22
 ---
 
 # Feed: Home Tour Videos

@@ -6,6 +6,7 @@ date: 2026-04-29
 tags: [mailbox, Zigbee, contact sensor, Home Assistant, DIY]
 image: /projects/images_mailbox/mailbox_contact_sensor.jpg
 permalink: /smart-traditional-mail-and-package-box
+last_modified_at: 2026-04-29
 ---
 
 # Feed: Smart traditional mail- and package box

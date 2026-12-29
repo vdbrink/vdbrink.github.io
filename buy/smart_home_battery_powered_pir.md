@@ -5,10 +5,11 @@ category: Buy tips
 tags: [best buy tips, battery, motion sensor]
 image: /buy/images_diy/battery_powered_pir_lights.avif
 permalink: /buy/smart_home_battery_powered_pir
+last_modified_at: 2026-10-04
 ---
 {% capture imgBasket %}<img src="/buy/images/basket.png" alt="" style="margin-right:5px;margin-top:4px;padding-right:2px;float:left"/>{% endcapture %}
 
-{% capture imgZ2M %} | <img src="/zigbee/images/zigbee2mqtt.png" alt="" style="margin-right:5px;margin-top:4px;padding-right:2px;height:15px"/>{% endcapture %}
+{% capture imgZ2M %} | <img src="/zigbee/images/zigbee2mqtt.png" alt="Zigbee2MQTT" style="margin-right:5px;margin-top:4px;padding-right:2px;height:15px"/>{% endcapture %}
 
 # Battery powered with PIR
 

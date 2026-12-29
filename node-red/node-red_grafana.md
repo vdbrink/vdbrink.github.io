@@ -4,6 +4,7 @@ description: "Push every sensor message into InfluxDB with Node-RED and visualiz
 category: Node-RED
 tags: [Node-RED, Grafana]
 permalink: /node-red/node-red_grafana
+last_modified_at: 2026-03-21
 ---
 {% capture imgHeightSmall %}35{% endcapture %}
 # Node-RED Cheat Sheet - Grafana

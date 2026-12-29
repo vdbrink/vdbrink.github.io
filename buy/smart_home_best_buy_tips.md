@@ -5,16 +5,22 @@ category: Buy tips
 tags: [best buy tips, Zigbee, DIY, Christmas, hardware,sensor, outdoor, smart home, garden]
 image: /buy/images_zigbee/zigbee_banner.png
 permalink: /buy/smart_home_best_buy_tips
+translations:
+  en: /buy/smart_home_best_buy_tips
+  nl: /buy/smart_home_best_buy_tips_nl
+last_modified_at: 2026-12-29
 ---
 {% capture imgBasket %}<img src="/buy/images/basket.png" alt="" style="margin-right:5px;margin-top:4px;padding-right:2px;float:left"/>{% endcapture %}
 
-{% capture imgZ2M %} | <img src="/zigbee/images/zigbee2mqtt.png" alt="" style="margin-right:5px;margin-top:4px;padding-right:2px;height:15px"/>{% endcapture %}
+{% capture imgZ2M %} | <img src="/zigbee/images/zigbee2mqtt.png" alt="Zigbee2MQTT" style="margin-right:5px;margin-top:4px;padding-right:2px;height:15px"/>{% endcapture %}
 
 # Smart home - Best Buy Tips
 
 <a href="/buy">
 <img src="images_zigbee/zigbee_banner.png" alt="Smart Home Best Buy Tips banner"/>
 </a>
+
+<a href="/buy/smart_home_best_buy_tips_nl" hreflang="nl" lang="nl">Nederlandse versie van deze pagina.</a>
 
 What is a smart home without digital ears and eyes? Sensors are the digital version of those.\
 With the sensor data, you can make conditions, act on it and control other devices.
@@ -287,9 +293,5 @@ Most Zigbee devices run on batteries for years, but sometimes you need other way
 <a class="hp-card hp-tile" href="/projects">
 <img src="/projects/images_allux-600/sticker_package_box.jpg" alt="Projects" loading="lazy">
 <div class="hp-tile-body"><span class="hp-chip">Projects</span><strong>All my projects</strong><p>Bigger home automation projects I've built, with the hardware I used in each.</p></div>
-</a>
-<a class="hp-card hp-tile" href="/garden-gate-waterproof-contact-sensor">
-<img src="/zigbee/images_waterproof_contact/contact_sensor_closeup.jpg" alt="Waterproof contact sensor on the garden gate" loading="lazy">
-<div class="hp-tile-body"><span class="hp-chip">Zigbee</span><strong>Garden gate with waterproof contact sensor</strong><p>Know when the garden gate is open, with an outdoor Zigbee contact sensor.</p></div>
 </a>
 </div>

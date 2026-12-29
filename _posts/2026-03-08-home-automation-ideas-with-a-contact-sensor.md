@@ -6,6 +6,7 @@ date: 2026-03-08
 tags: [contact sensor, ideas, Zigbee, Home Assistant, automation]
 permalink: /home-automation-ideas-with-a-contact-sensor
 image: /ideas/images/idea.png
+last_modified_at: 2026-03-19
 ---
 
 # Feed: Home automation ideas with a contact sensor

@@ -3,6 +3,7 @@ title: Best Buy Tips
 description: "Best buy tips for your smart home: the Zigbee sensors, lights, sockets and ESP parts I actually use and tested at home, with links to buy them."
 tags: [best buy tips, sensor, Zigbee, DIY]
 category: Best Buy Tips
+last_modified_at: 2026-12-03
 ---
 # Best Buy Tips
 

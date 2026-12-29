@@ -4,6 +4,7 @@ description: "How to choose a smart home system without getting lost in terms li
 category: Smart Home system
 tags: [server, smart home, Home Assistant, Zigbee]
 permalink: /smarthomeserver/choose_smart_home_system
+last_modified_at: 2026-03-15
 ---
 
 #  How to choose your smart home system?

@@ -5,6 +5,7 @@ date: 2024-05-01
 tags: [best buy tips]
 category: Buy tips
 permalink: /buy/house_hold
+last_modified_at: 2026-11-02
 ---
 {% capture imgBasket %}<img src="/buy/images/basket.png" alt="" style="margin-right:5px;margin-top:4px;padding-right:2px;float:left"/>{% endcapture %}
 

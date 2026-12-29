@@ -6,6 +6,7 @@ date: 2026-10-25
 tags: [Home Assistant, Stream Deck, lamps, sensor, smart socket, CO2, desk]
 permalink: /home-assistant-elgato-stream-deck-integration
 image: /elgato_stream_deck/home_assistant/images/home-assistant_stream_deck_integration.gif
+last_modified_at: 2026-10-25
 ---
 
 # Feed: Control and show your Home Assistant entities on an Elgato Stream Deck

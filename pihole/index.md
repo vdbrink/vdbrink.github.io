@@ -4,6 +4,7 @@ description: "Block advertisements and tracking on your whole network with Pi-ho
 category: Pi-hole
 tags: [Pi-hole, Docker, ad blocker, DNS]
 image: /pihole/images/pi-hole_logo.svg
+last_modified_at: 2026-12-07
 ---
 
 # Pi-hole

@@ -4,6 +4,7 @@ description: Node-RED is a graphical programming tool based on blocks (nodes) wh
 tags: [Node-RED, Home Assistant, automation]
 category: Node-RED
 image: /node-red/images/banner.png
+last_modified_at: 2025-06-18
 ---
 # Node-RED
 

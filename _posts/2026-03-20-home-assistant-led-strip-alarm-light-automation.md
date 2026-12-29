@@ -6,6 +6,7 @@ date: 2026-03-20
 tags: [Home Assistant, lamps, alarm, automation, Node-RED]
 permalink: /home-assistant-led-strip-alarm-light-automation
 image: /homeassistant/images_wake-up/ledstrip_bedroom.png
+last_modified_at: 2026-03-20
 ---
 
 # Feed: Home Assistant - LED strip alarm light automation

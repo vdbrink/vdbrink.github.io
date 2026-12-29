@@ -4,6 +4,7 @@ description: "Zigbee smart home guide: device highlights, DIY projects, why I ch
 category: Zigbee
 tags: [Zigbee, DIY, best buy tips]
 image: /zigbee/images/zigbee.jpg
+last_modified_at: 2026-12-21
 ---
 
 # Zigbee

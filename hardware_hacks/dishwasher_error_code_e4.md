@@ -4,6 +4,7 @@ description: "How I fixed my dishwasher that beeped and showed error code E4 mys
 category: Hardware hacks
 tags: [hardware hacks]
 permalink: /hardware_hacks/dishwasher_error_code_e4
+last_modified_at: 2025-06-07
 ---
 
 # Dishwasher with error code E4

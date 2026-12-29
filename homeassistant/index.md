@@ -4,6 +4,7 @@ description: "Home Assistant dashboard examples with copy-paste code: templates,
 tags: [Home Assistant, dashboard, HACS, templates, HA Marketplace]
 category: Home Assistant
 image: /homeassistant/images/ha_banner.png
+last_modified_at: 2026-12-27
 ---
 # Home Assistant
 

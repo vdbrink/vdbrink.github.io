@@ -6,6 +6,7 @@ date: 2026-11-14
 tags: [Home Assistant, HACS, HA Marketplace]
 permalink: /home-assistant-marketplace-hacs-in-sidebar
 image: /homeassistant/images_hacs/ha_marketplace_in_sidebar.png
+last_modified_at: 2026-11-15
 ---
 
 # Feed: Home Assistant Marketplace link in the sidebar

@@ -5,6 +5,7 @@ category: Home Assistant
 tags: [Home Assistant, dashboard]
 image: /homeassistant/images/ha_banner.png
 permalink: /homeassistant/homeassistant_automations_without_devices
+last_modified_at: 2026-12-27
 ---
 
 # Home Assistant automations without devices

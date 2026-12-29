@@ -5,6 +5,7 @@ category: Projects
 tags: [Stream Deck]
 #image:
 permalink: /elgato_stream_deck/stream_deck_icon_gallery
+last_modified_at: 2026-10-07
 ---
 
 # Stream Deck icon gallery

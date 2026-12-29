@@ -4,6 +4,7 @@ description: "Handle Home Assistant rain forecast data (Neerslag App) in a Node-
 category: Node-RED
 tags: [Node-RED, Home Assistant, rain, weather, Dutch]
 permalink: /node-red/node-red_home-assistant_buienalarm_rain_expected
+last_modified_at: 2026-12-26
 ---
 
 {% capture imgHeight %}50{% endcapture %}

@@ -5,6 +5,7 @@ category: Home Assistant
 tags: [Home Assistant, dashboard, temperature, humidity, Dutch, garden]
 image: /homeassistant/images_pientere_tuinen/pt-logo.webp
 permalink: /homeassistant/homeassistant_dashboard_pientere_tuinen
+last_modified_at: 2026-03-15
 ---
 
 # Home Assistant dashboard: Pientere tuinen

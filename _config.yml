@@ -1,6 +1,7 @@
 # Site settings
 lang: "en"
 title: vd Brink Home Automations
+title_suffix: vd Brink
 description: "Home automations with Home Assistant, ESPHome, Node-RED and more tech"
 url: "https://vdbrink.github.io"
 author_image: /images/avatar_square.jpg

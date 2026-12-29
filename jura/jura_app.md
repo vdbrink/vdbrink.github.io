@@ -5,6 +5,7 @@ category: Jura
 tags: [Jura]
 image: /jura/images/jura_logo.png
 permalink: /jura/jura_app
+last_modified_at: 2025-10-06
 ---
 
 # Jura App

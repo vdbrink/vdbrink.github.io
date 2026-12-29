@@ -88,7 +88,7 @@
   "headline": {{ page.title | strip_html | strip | jsonify }},
   "description": {{ page.description | default: site.description | strip_html | strip | jsonify }},
   "image": {{ page.image | default: site.image | absolute_url | jsonify }},
-  "inLanguage": "{{ site.lang }}",
+  "inLanguage": {{ page.lang | default: site.lang | jsonify }},
   {%- if page.date %}
   "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
   {%- endif %}

@@ -5,6 +5,7 @@ category: "Projects"
 tags: [aquarium, hardware, temperature, Home Assistant, Zigbee, automation, smart socket, dashboard]
 image: /ideas/images/aquarium.jpg
 permalink: /projects/aquarium
+last_modified_at: 2026-12-03
 ---
 
 # Smart Aquarium

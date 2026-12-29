@@ -5,6 +5,7 @@ category: Home Assistant
 tags: [HACS, Home Assistant, weather, dashboard, Dutch, rain, HA Marketplace]
 image: /homeassistant/images/rain_radar_animated.png
 permalink: /homeassistant/homeassistant_dashboard_weather_nl
+last_modified_at: 2026-12-26
 ---
 # Home Assistant dashboard: Weather in The Netherlands
 

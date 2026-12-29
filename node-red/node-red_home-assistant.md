@@ -4,6 +4,7 @@ description: "Combine Node-RED and Home Assistant: required nodes and examples t
 category: Node-RED
 tags: [Node-RED, Home Assistant]
 permalink: /node-red/node-red_home-assistant
+last_modified_at: 2024-07-28
 ---
 
 # Node-RED + Home Assistant: team work

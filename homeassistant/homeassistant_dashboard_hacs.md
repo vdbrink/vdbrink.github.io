@@ -5,6 +5,7 @@ category: Home Assistant
 tags: [HACS, Home Assistant, dashboard, Mushroom, auto-entities, templates, HA Marketplace]
 image: /homeassistant/images/home_assistant_logo.png
 permalink: /homeassistant/homeassistant_dashboard_hacs
+last_modified_at: 2026-11-14
 ---
 # Home Assistant dashboard: Awesome Marketplace custom elements
 

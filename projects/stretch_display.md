@@ -5,6 +5,7 @@ category: Projects
 tags: [hardware, Home Assistant, dashboard, tablet, temperature, air quality, CO2, Raspberry Pi, desk]
 image: /projects/images_stretch_display/office_display_next2monitor.jpg
 permalink: /projects/stretch_display
+last_modified_at: 2026-11-18
 ---
 
 # Stretch display

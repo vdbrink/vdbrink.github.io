@@ -4,6 +4,7 @@ description: "Node-RED flow to calculate how much a temperature or humidity chan
 category: Node-RED
 tags: [Node-RED, temperature, humidity]
 permalink: /node-red/node-red_diff_in_time
+last_modified_at: 2025-01-25
 ---
 
 {% capture imgHeight %}50{% endcapture %}

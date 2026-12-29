@@ -4,6 +4,7 @@ description: "The Elgato Stream Deck button actions I use as a developer, from h
 category: Projects
 tags: [Stream Deck, buttons, hardware, Claude, Mac, Home Assistant, desk, home office]
 permalink: /elgato_stream_deck/stream_deck_button_actions
+last_modified_at: 2026-10-25
 ---
 
 # Elgato Stream Deck - button action examples

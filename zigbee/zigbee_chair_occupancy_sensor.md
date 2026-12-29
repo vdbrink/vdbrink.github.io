@@ -5,6 +5,7 @@ category: Zigbee
 tags: [Zigbee, hardware, sensor, DIY, presence detection, soldering, contact sensor, desk]
 image: /zigbee/images_chair/pillow_with_sensor_og.jpg
 permalink: /zigbee/zigbee_chair_occupancy_sensor
+last_modified_at: 2026-12-13
 ---
 {% capture imgBasket %}<img src="/buy/images/basket.png" alt="" style="margin-right:5px;margin-top:4px;padding-right:2px;float:left"/>{% endcapture %}
 

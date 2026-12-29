@@ -5,6 +5,7 @@ category: AI
 tags: [AI, lamps, notifications, Node-RED, Home Assistant, home office, Claude, desk]
 image: /projects/images_noti_light/banner_noti_light.png
 permalink: /ai/ai-user-input-needed-notification-light
+last_modified_at: 2026-12-29
 ---
 
 # AI user input notification light
@@ -26,8 +27,10 @@ An automation to trigger the light was already in place, so this is only a small
 The missing link was sending an MQTT message to a specific topic from the AI client through a hook whenever it needs user input.
 Node-RED listens to that topic and turns the smart notification light blue for 5 seconds when an AI client needs attention.
 
-<img src="/projects/images_noti_light/smart_noti_light_ani.gif" alt="Smart notification light changing colors" width="50%">\
+<p>
+<video autoplay loop muted playsinline width="640" height="542" poster="/projects/images_noti_light/smart_noti_light_ani_poster.jpg" aria-label="Smart notification light changing colors" style="width:50%; height:auto"><source src="/projects/images_noti_light/smart_noti_light_ani.mp4" type="video/mp4"></video><br>
 <em>The same smart notification light can be reused for Claude Code and Codex alerts.</em>
+</p>
 
 ---
 ## Table of Contents

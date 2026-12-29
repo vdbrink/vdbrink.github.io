@@ -6,6 +6,7 @@ date: 28-09-2025
 tags: [HACS, Home Assistant, Mealie, kitchen, dashboard, Docker, Node-RED, HA Marketplace]
 image: /homeassistant/images_mealie/mealie1_ha_integration.png
 permalink: /homeassistant/homeassistant_dashboard_mealie
+last_modified_at: 2026-11-15
 ---
 # Home Assistant dashboard: Mealie Recipe Manager
 

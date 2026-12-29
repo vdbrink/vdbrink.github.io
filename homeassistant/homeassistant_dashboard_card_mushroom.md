@@ -1,10 +1,11 @@
 ---
-title: "Mushroom cards for Home Assistant: dashboard examples with YAML"
-description: "Home Assistant dashboard examples with Mushroom cards, with copy-paste YAML code for your own dashboard."
+title: "Mushroom cards in Home Assistant: YAML examples"
+description: "Mushroom card many examples with YAML to copy: colored CO2 and weather alarm icons, temperature, person status and door open."
 category: Home Assistant
 tags: [HACS, Home Assistant, Mushroom, dashboard, HA Marketplace]
 image: /homeassistant/images_mushroom/mushroom_examples.png
 permalink: /homeassistant/homeassistant_dashboard_card_mushroom
+last_modified_at: 2026-03-31
 ---
 
 # Home Assistant dashboard card: Mushroom

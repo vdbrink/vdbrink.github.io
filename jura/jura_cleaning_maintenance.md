@@ -5,6 +5,7 @@ category: Jura
 tags: [Jura]
 image: /jura/images/jura_logo.png
 permalink: /jura/jura_cleaning_maintenance
+last_modified_at: 2026-07-30
 ---
 {% capture imgBasket %}<img src="/buy/images/basket.png" alt="" style="margin-right:5px;margin-top:4px;padding-right:2px;float:left"/>{% endcapture %}
 

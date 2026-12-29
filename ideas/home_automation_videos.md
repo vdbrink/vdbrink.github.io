@@ -5,6 +5,7 @@ category: Ideas
 tags: [automation, smart home, Home Assistant, videos]
 image: /ideas/images/video.png
 permalink: /ideas/home_automation_videos
+last_modified_at: 2026-11-14
 ---
 
 # Home Automation Videos

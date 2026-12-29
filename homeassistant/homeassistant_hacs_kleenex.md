@@ -5,6 +5,7 @@ category: Home Assistant
 tags: [HACS, Home Assistant, air quality, dashboard, Mushroom, pollen, allergies, HA Marketplace]
 image: /homeassistant/images_kleenex/kleenex_advanced_presentation.png
 permalink: /homeassistant/homeassistant_hacs_kleenex
+last_modified_at: 2026-10-24
 ---
 
 # Home Assistant -<br>HACS Kleenex Pollen Radar

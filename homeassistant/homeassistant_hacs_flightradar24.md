@@ -5,6 +5,7 @@ category: Home Assistant
 tags: [HACS, Home Assistant, dashboard, HA Marketplace]
 image: /homeassistant/images_flightradar24/flightradar24_card.png
 permalink: /homeassistant/homeassistant_hacs_flightradar24
+last_modified_at: 2026-12-27
 ---
 
 # Home Assistant - Flightradar24

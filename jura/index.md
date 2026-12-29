@@ -4,6 +4,7 @@ description: "Tips and tricks for the Jura Z10 coffee machine: cleaning, mainten
 category: Jura
 tags: [Jura]
 image: /jura/images/jura_logo.png
+last_modified_at: 2025-11-22
 ---
 
 # Jura Tips & Tricks

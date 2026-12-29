@@ -4,6 +4,7 @@ description: "Show Frigate camera snapshots and video clips of detected people a
 categories: [Home Assistant, Frigate]
 tags: [HACS, Home Assistant, Frigate, camera, dashboard, MQTT, HA Marketplace]
 permalink: /homeassistant/homeassistant_dashboard_frigate
+last_modified_at: 2026-10-24
 ---
 
 # Home Assistant dashboard: Frigate

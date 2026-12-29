@@ -4,6 +4,7 @@ description: "Home Assistant dashboard formatting tips: round temperatures and o
 category: Home Assistant
 tags: [Home Assistant, dashboard, temperature]
 permalink: /homeassistant/homeassistant_dashboard_formatting
+last_modified_at: 2024-03-19
 ---
 
 # Home Assistant dashboard: Formatting

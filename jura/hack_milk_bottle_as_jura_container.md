@@ -5,6 +5,7 @@ category: Jura
 tags: [Jura, hack, DIY]
 image: /jura/images_bottle_hack/new_diy_bottle_top.jpg
 permalink: /jura/hack_milk_bottle_as_jura_container
+last_modified_at: 2025-11-25
 ---
 
 {% capture imgBasket %}<img src="/buy/images/basket.png" alt="" style="margin-right:5px;margin-top:4px;padding-right:2px;float:left"/>{% endcapture %}

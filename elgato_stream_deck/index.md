@@ -4,6 +4,7 @@ description: "How I use an Elgato Stream Deck as a software developer: programma
 category: Projects
 tags: [Stream Deck, hardware, buttons, Home Assistant, productivity, AI, desk]
 image: /elgato_stream_deck/images/actions_sd_app.png
+last_modified_at: 2026-10-28
 ---
 {% capture imgBasket %}<img src="/buy/images/basket.png" alt="" style="margin-right:5px;margin-top:4px;padding-right:2px;float:left"/>{% endcapture %}
 

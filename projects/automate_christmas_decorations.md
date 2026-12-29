@@ -5,13 +5,14 @@ category: Projects
 tags: [hardware, lamps, Christmas, automation, Home Assistant, Zigbee, smart socket, battery, garden, outdoor]
 image: /projects/images_christmas_decorations/banner_christmas.png
 permalink: /projects/automate_christmas_decorations
+last_modified_at: 2026-12-06
 ---
 # Automate Christmas lights and decorations
 
 *Updated December 2026*
 
 {% capture imgBasket %}<img src="/buy/images/basket.png" alt="" style="margin-right:5px;margin-top:4px;padding-right:2px;float:left"/>{% endcapture %}
-{% capture imgZ2M %} | <img src="/zigbee/images/zigbee2mqtt.png" alt="" style="margin-right:5px;margin-top:4px;padding-right:2px;height:15px"/>{% endcapture %}
+{% capture imgZ2M %} | <img src="/zigbee/images/zigbee2mqtt.png" alt="Zigbee2MQTT" style="margin-right:5px;margin-top:4px;padding-right:2px;height:15px"/>{% endcapture %}
 
 <img src="/projects/images_christmas_decorations/banner_christmas.png" alt="Christmas banner" width="450px" />
 

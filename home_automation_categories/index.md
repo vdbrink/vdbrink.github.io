@@ -4,6 +4,7 @@ description: "Explore what you can automate at home: comfort, energy savings, sa
 category: Home-Automation
 tags: [automation, smart home]
 #image: 
+last_modified_at: 2026-05-25
 ---
 
 # Home Automation categories

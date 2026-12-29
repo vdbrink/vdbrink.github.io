@@ -5,6 +5,7 @@ category: "Projects"
 tags: [curtains, Home Assistant, automation, API]
 image: /projects/images_slide_curtain/slide_module.webp
 permalink: /projects/slide_smart_curtains
+last_modified_at: 2026-03-15
 ---
 
 # Slide - Smart Curtains

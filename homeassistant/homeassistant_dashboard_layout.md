@@ -5,6 +5,7 @@ category: Home Assistant
 tags: [HACS, Home Assistant, dashboard, HA Marketplace]
 image: /homeassistant/images_layout/ha_layout_banner.png
 permalink: /homeassistant/homeassistant_dashboard_layout
+last_modified_at: 2026-05-10
 ---
 # Home Assistant dashboard: Layout
 

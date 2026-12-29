@@ -6,6 +6,7 @@ category: Home Assistant
 tags: [Home Assistant, dashboard, lamps, automation]
 image: /homeassistant/images_wake-up/ledstrip_bedroom.png
 permalink: /homeassistant/homeassistant_dashboard_wake-up-alarm-light
+last_modified_at: 2026-10-24
 ---
 
 # Home Assistant dashboard:<br>Wake-up alarm light

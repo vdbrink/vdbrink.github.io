@@ -6,6 +6,7 @@ category: Home Assistant
 tags: [HACS, Home Assistant, Dutch, dashboard, HA Marketplace]
 image: /homeassistant/images/home_assistant_logo.png
 permalink: /homeassistant/homeassistant_dashboard_date_time
+last_modified_at: 2026-07-14
 ---
 
 # Home Assistant dashboard: Date & Time

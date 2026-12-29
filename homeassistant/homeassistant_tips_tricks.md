@@ -5,6 +5,7 @@ category: Home Assistant
 tags: [Home Assistant, dashboard]
 image: /homeassistant/images_tips/dialog_enlarge.png
 permalink: /homeassistant/homeassistant_tips_tricks
+last_modified_at: 2026-11-14
 ---
 
 # Home Assistant - Tips & Tricks

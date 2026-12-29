@@ -5,6 +5,7 @@ category: Home Assistant
 tags: [HACS, Home Assistant, dashboard, temperature, CO2, tablet, theme, stretch display, HA Marketplace]
 #image: /homeassistant/images_layout_stretch/ha_layout_stretch_banner.png
 permalink: /homeassistant/homeassistant_dashboard_stretch_layout
+last_modified_at: 2026-10-24
 ---
 
 # Home Assistant dashboard:<br>Stretch Display Layout

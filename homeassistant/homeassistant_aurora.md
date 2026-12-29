@@ -5,6 +5,7 @@ category: Home Assistant
 tags: [Home Assistant, weather, sensor]
 image: /homeassistant/images_aurora/northernlight.jpg
 permalink: /homeassistant/homeassistant_aurora
+last_modified_at: 2026-12-26
 ---
 
 # Home Assistant: Aurora Borealis integration

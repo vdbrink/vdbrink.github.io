@@ -3,6 +3,7 @@ title: Home Assistant, ESPHome & Zigbee Projects and Tutorials
 description: "Home Assistant tutorials, ESPHome DIY sensors, Zigbee projects and Node-RED automations. Smart home examples, YAML configurations and hardware."
 tags: [Home Assistant, ESPHome, Zigbee, Node-RED, home office, DIY]
 image: /images/banner.jpg
+last_modified_at: 2026-12-20
 ---
 
 <p class="hp-lead" style="margin:24px 0 44px;">Welcome to my blog about smart home automations and other tech projects like Home Assistant, ESPHome, Zigbee and my home office.</p>

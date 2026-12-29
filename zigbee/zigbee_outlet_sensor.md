@@ -4,6 +4,7 @@ description: "Create a DIY Zigbee sensor without batteries by powering a contact
 category: Zigbee
 tags: [Zigbee, hardware, sensor, smart socket, DIY, motion sensor, CR2032, Aqara, Christmas]
 permalink: /zigbee/zigbee_outlet_sensor
+last_modified_at: 2026-07-22
 ---
 
 # DIY Zigbee outlet sensor

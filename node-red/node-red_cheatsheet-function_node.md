@@ -4,6 +4,7 @@ description: "Node-RED cheat sheet with JavaScript examples for the function nod
 category: Node-RED
 tags: [Node-RED]
 permalink: /node-red/node-red_cheatsheet-function_node
+last_modified_at: 2024-10-20
 ---
 {% capture imgHeight %}50{% endcapture %}
 # Node-RED Cheat Sheet - Function Node

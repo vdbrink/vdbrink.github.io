@@ -1,10 +1,11 @@
 ---
-title: "Home Assistant templates: examples for sensors and helpers"
-description: "Home Assistant template sensor examples and a guide to create your own helper templates, custom sensors and conditions for dashboards and automations."
+title: "Home Assistant template sensor examples to copy"
+description: "Copy-paste Home Assistant templates: count lights and open windows, find low batteries, count down to trash day, check for rain and more."
 category: Home Assistant
 tags: [HACS, Home Assistant, templates, sensor, lamps, HA Marketplace]
 image: /homeassistant/images_templates/ha_templates_banner.png
 permalink: /homeassistant/homeassistant_templates
+last_modified_at: 2026-11-14
 ---
 
 # Home Assistant: Templates

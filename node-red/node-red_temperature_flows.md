@@ -4,6 +4,7 @@ description: "Node-RED temperature flows: compare indoor and outdoor temperature
 category: Node-RED
 tags: [Node-RED, temperature]
 permalink: /node-red/node-red_temperature_flows
+last_modified_at: 2025-01-24
 ---
 
 # Node-RED Temperature flows

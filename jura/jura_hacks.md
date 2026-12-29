@@ -5,6 +5,7 @@ category: Jura
 tags: [Jura, hardware hacks]
 image: /jura/images/jura_logo.png
 permalink: /jura/jura_hacks
+last_modified_at: 2025-11-18
 ---
 
 # Jura Hacks

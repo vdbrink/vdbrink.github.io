@@ -4,6 +4,7 @@ description: "Node-RED cheat sheet with examples of basic nodes to convert, roun
 category: Node-RED
 tags: [Node-RED]
 permalink: /node-red/node-red_cheatsheet-basic_nodes
+last_modified_at: 2025-01-28
 ---
 {% capture imgHeight %}50{% endcapture %}
 # Node-RED Cheat Sheet - Basic Nodes

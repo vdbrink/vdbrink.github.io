@@ -5,15 +5,19 @@ description: "My Home Automation LED strip reminds me which trash bin needs to b
 date: 2026-07-30
 tags: [Home Assistant, bin day, lamps, Node-RED, Zigbee, automation]
 permalink: /home-assistant-bin-day-led-strip-reminder
-image: /projects/images_bin_day/bin_day_ledstrip_animation.gif
-#image: /projects/images_bin_day/bin_day_ledstrip_reminder_banner.png
+image: /projects/images_bin_day/bin_day_ledstrip_reminder_banner.png
+last_modified_at: 2026-12-29
 ---
 
 # Feed: My Home Automation bin-day LED strip reminder
 
+<div>
 <a href="/projects/bin_day_led_strip_reminder">
-<img src="/projects/images_bin_day/bin_day_ledstrip_animation.gif" alt="LED strip changing to the colors of the different bins" width="100%" />
+<video autoplay loop muted playsinline width="1200" height="738" poster="/projects/images_bin_day/bin_day_ledstrip_animation_poster.jpg" aria-label="LED strip changing to the colors of the different bins" style="width:100%; height:auto">
+<source src="/projects/images_bin_day/bin_day_ledstrip_animation.mp4" type="video/mp4">
+</video>
 </a>
+</div>
 
 Do you ever remember that it was bin day only after the collection truck has already passed and your bin is still full?
 
@@ -33,8 +37,10 @@ I can also send the same reminder from Node-RED to Home Assistant as a [notifica
 
 For a smaller visual reminder, I also built a [smart notification light](/projects/smart_notification_light) with a smart GU10 light which can be used for this purpose as well.
 
+<p>
 <a href="/projects/smart_notification_light">
-<img src="/projects/images_noti_light/smart_noti_light_ani.gif" alt="smart notification light for bin day based on a GU10" width="50%" />
+<video autoplay loop muted playsinline width="640" height="542" poster="/projects/images_noti_light/smart_noti_light_ani_poster.jpg" aria-label="smart notification light for bin day based on a GU10" style="width:50%; height:auto"><source src="/projects/images_noti_light/smart_noti_light_ani.mp4" type="video/mp4"></video>
 </a>
+</p>
 
 Read the full LED strip setup, including the Home Assistant and Node-RED flow, on the [Bin day LED strip reminder](/projects/bin_day_led_strip_reminder) page.

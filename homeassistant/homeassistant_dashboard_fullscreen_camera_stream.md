@@ -4,6 +4,7 @@ description: "Guide how to show your camera stream, when a person is detected, a
 category: Home Assistant
 tags: [HACS, Home Assistant, camera, dashboard, automation, tablet, HA Marketplace]
 permalink: /homeassistant/homeassistant_dashboard_fullscreen_camera_stream
+last_modified_at: 2026-10-24
 ---
 
 # Home Assistant dashboard:<br>Fullscreen camera stream

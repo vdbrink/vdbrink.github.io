@@ -5,6 +5,7 @@ category: Home Assistant
 tags: [HACS, Home Assistant, bin day, auto-entities, Mushroom, dashboard, Dutch, HA Marketplace]
 image: /homeassistant/images_afvalbeheer/pres_list_icon_date.png
 permalink: /homeassistant/homeassistant_hacs_afvalbeheer
+last_modified_at: 2026-12-29
 ---
 
 # Home Assistant - Afvalbeheer
@@ -472,9 +473,13 @@ chips:
 
 I created a [separate page](../projects/bin_day_led_strip_reminder) showing how I set up an LED strip under my dresser to light up the evening before trash bin day.
 
+<div>
 <a href="../projects/bin_day_led_strip_reminder">
-<img src="../projects/images_bin_day/bin_day_ledstrip_animation.gif" alt="Bin day - LED strip reminder animation">
+<video autoplay loop muted playsinline width="1200" height="738" poster="/projects/images_bin_day/bin_day_ledstrip_animation_poster.jpg" aria-label="Bin day - LED strip reminder animation" style="width:100%; height:auto">
+<source src="/projects/images_bin_day/bin_day_ledstrip_animation.mp4" type="video/mp4">
+</video>
 </a>
+</div>
 
 ---
 

@@ -4,6 +4,7 @@ description: "Home Assistant dashboard styling examples: change icon, status and
 category: Home Assistant
 tags: [HACS, Home Assistant, dashboard, HA Marketplace]
 permalink: /homeassistant/homeassistant_dashboard_styling
+last_modified_at: 2026-11-01
 ---
 # Home Assistant dashboard: Styling
 

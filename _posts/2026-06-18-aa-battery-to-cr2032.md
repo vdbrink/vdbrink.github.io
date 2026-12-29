@@ -6,6 +6,7 @@ date: 2026-06-18
 tags: [battery, CR2032, DIY, sensor]
 permalink: /aa-battery-holder-to-cr2032-adapter
 image: /buy/images_batteries/cr2032_to_aa_banner.jpg
+last_modified_at: 2026-06-18
 ---
 
 # Feed: AA battery holder to CR2032 adapter

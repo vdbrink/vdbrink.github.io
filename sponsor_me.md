@@ -4,6 +4,7 @@ description: "Support this home automation blog with a donation via PayPal, Buy 
 sitemap: false
 
 permalink: /sponsor_me
+last_modified_at: 2026-11-09
 ---
 # Sponsor me
 

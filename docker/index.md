@@ -3,6 +3,7 @@ title: Docker compose examples
 description: "Docker and Docker Compose examples to run home automation applications with a few lines, including updates, rollbacks and backups."
 category: Docker
 tags: [Docker, Zigbee, Node-RED, Home Assistant, Pi-hole, MQTT, Grafana]
+last_modified_at: 2024-12-24
 ---
 
 # Docker compose examples

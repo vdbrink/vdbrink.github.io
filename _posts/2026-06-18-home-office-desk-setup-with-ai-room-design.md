@@ -6,6 +6,7 @@ date: 2026-06-18
 tags: [home office, WFH, AI, standing desk, accessories]
 permalink: /home-office-desk-setup-with-ai-room-design
 image: /desk/images/home_office_desk_result3.jpg
+last_modified_at: 2026-06-18
 ---
 
 # Feed: Home office desk setup with AI room design

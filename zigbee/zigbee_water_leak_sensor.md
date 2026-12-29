@@ -5,6 +5,7 @@ category: Zigbee
 tags: [Zigbee, leak sensor, sensor, DIY]
 image: /zigbee/images_leak/leak_sensor_in_action.jpg
 permalink: /zigbee/zigbee_water_leak_sensor
+last_modified_at: 2024-12-24
 ---
 
 # DIY Zigbee leak sensor

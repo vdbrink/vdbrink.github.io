@@ -4,6 +4,7 @@ description: "How to start with home automation and Home Assistant: my personal 
 category: Smart Home Server
 tags: [smart home, automation, Home Assistant]
 permalink: /smarthomeserver/home_automations_how_to_start
+last_modified_at: 2025-01-28
 ---
 
 # Home automations: How to start?

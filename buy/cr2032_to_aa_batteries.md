@@ -5,6 +5,7 @@ category: Buy
 tags: [best buy tips, CR2032, battery]
 image: /buy/images_batteries/cr2032_to_aa_banner.jpg
 permalink: /buy/cr2032_to_aa_batteries
+last_modified_at: 2026-11-26
 ---
 {% capture imgBasket %}<img src="/buy/images/basket.png" alt="" style="margin-right:5px;margin-top:4px;padding-right:2px;float:left"/>{% endcapture %}
 

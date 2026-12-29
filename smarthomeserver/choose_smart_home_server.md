@@ -4,6 +4,7 @@ description: "Compare smart home server options, like a Raspberry Pi, NUC or Pro
 category: Smart Home Server
 tags: [server, smart home, Home Assistant, Proxmox]
 permalink: /smarthomeserver/choose_smart_home_server
+last_modified_at: 2024-12-10
 ---
 
 #  How to choose your smart home server?

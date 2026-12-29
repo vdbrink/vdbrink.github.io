@@ -5,10 +5,11 @@ category: Zigbee
 tags: [Zigbee, hardware, sensor, soil sensor, temperature, humidity, Home Assistant, plants]
 image: /zigbee/images_soil_sensor/NAS-STH02B2.png
 permalink: /zigbee/zigbee_soil_sensor
+last_modified_at: 2026-09-07
 ---
 {% capture imgBasket %}<img src="/buy/images/basket.png" alt="" style="margin-right:5px;margin-top:4px;padding-right:2px;float:left"/>{% endcapture %}
 
-{% capture imgZ2M %} | <img src="/zigbee/images/zigbee2mqtt.png" alt="" style="margin-right:5px;margin-top:4px;padding-right:2px;height:15px"/>{% endcapture %}
+{% capture imgZ2M %} | <img src="/zigbee/images/zigbee2mqtt.png" alt="Zigbee2MQTT" style="margin-right:5px;margin-top:4px;padding-right:2px;height:15px"/>{% endcapture %}
 
 # Zigbee soil sensor
 *measure ground moisture and temperature*

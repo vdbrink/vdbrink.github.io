@@ -4,6 +4,7 @@ description: "How I used AI to create a virtual mockup of my new home office des
 category: Office
 tags: [home office, AI, desk]
 permalink: /desk/office_virtual_design_with_ai
+last_modified_at: 2026-10-06
 ---
 
 # Home office: Virtual room design with AI

@@ -6,6 +6,7 @@ date: 2026-03-22
 tags: [Home Assistant, dashboard]
 permalink: /home-assistant-many-dashboard-examples
 image: /homeassistant/images/home_assistant_logo.png
+last_modified_at: 2026-11-09
 ---
 
 # Feed: Home Assistant - Many dashboard card examples

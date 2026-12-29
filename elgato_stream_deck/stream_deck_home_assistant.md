@@ -5,6 +5,7 @@ category: Projects
 tags: [Stream Deck, Home Assistant, lamps, sensor, CO2, desk, AC, hardware]
 image: /elgato_stream_deck/home_assistant/images/home-assistant_stream_deck_integration.png
 permalink: /elgato_stream_deck/stream_deck_home_assistant
+last_modified_at: 2026-10-21
 ---
 
 # Elgato Stream Deck - Home Assistant integration

@@ -4,6 +4,7 @@ description: "ESPHome let you create your own custom home automation sensors and
 category: ESPHome
 tags: [ESP, ESPHome, sensor, DIY]
 image: /esphome/images/esphome.png
+last_modified_at: 2026-08-27
 ---
 {% capture imgBasket %}<img src="/buy/images/basket.png" alt="" style="margin-right:5px;margin-top:4px;padding-right:2px;float:left"/>{% endcapture %}
 

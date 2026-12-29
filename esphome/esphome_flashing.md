@@ -5,6 +5,7 @@ category: ESPHome
 tags: [ESP, ESPHome, DIY]
 image: esphome/images/esphome.png
 permalink: /esphome/esphome_flashing
+last_modified_at: 2024-08-25
 ---
 
 # ESPHome: Flash the config to the ESP

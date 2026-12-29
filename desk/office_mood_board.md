@@ -5,6 +5,7 @@ category: Office
 tags: [home office, mossarium, Pinterest, desk]
 image: /desk/images/home_office_desk_result3.jpg
 permalink: /desk/office_mood_board
+last_modified_at: 2026-10-06
 ---
 
 # Home office: Mood board

@@ -6,6 +6,7 @@ date: 2026-05-08
 tags: [ESPHome, ESP, CO2, air quality, sensor, DIY, soldering, home office]
 permalink: /diy-your-own-senseair-s8-co2-monitoring-sensor
 image: /esphome/images_co2/senseair_s8.jpg
+last_modified_at: 2026-05-08
 ---
 
 # Feed: DIY your own CO2 monitoring sensor

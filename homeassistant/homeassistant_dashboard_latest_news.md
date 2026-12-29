@@ -4,6 +4,7 @@ description: "Scrape the latest news headline and show it on your Home Assistant
 category: Home Assistant
 tags: [Home Assistant, dashboard]
 permalink: /homeassistant/homeassistant_dashboard_latest_news
+last_modified_at: 2026-11-03
 ---
 
 # Home Assistant dashboard: Latest news

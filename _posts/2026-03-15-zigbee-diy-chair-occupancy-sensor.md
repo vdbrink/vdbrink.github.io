@@ -6,6 +6,7 @@ date: 2026-03-15
 tags: [Zigbee, sensor, presence detection, DIY, soldering, home office]
 permalink: /zigbee-diy-chair-occupancy-sensor
 image: /zigbee/images_chair/pillow_with_sensor.jpg
+last_modified_at: 2026-03-19
 ---
 
 # Feed: Zigbee DIY chair occupancy sensor

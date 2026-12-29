@@ -5,6 +5,7 @@ category: Jura
 tags: [Jura]
 image: /jura/images/jura_logo.png
 permalink: /jura/jura_products
+last_modified_at: 2026-07-22
 ---
 
 # Jura Products

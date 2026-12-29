@@ -6,6 +6,7 @@ date: 2026-02-19
 tags: [Home Assistant, floor plan, dashboard]
 permalink: /home-assistant-floor-plan
 image: /homeassistant/images_floorplan/banner.png
+last_modified_at: 2026-02-20
 ---
 
 # Feed: Home Assistant floor plan

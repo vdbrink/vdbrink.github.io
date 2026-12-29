@@ -5,6 +5,7 @@ category: Home Assistant
 tags: [Home Assistant, weather, dashboard, air quality, Dutch, bin day, security]
 image: /homeassistant/images_layout/ha_layout_banner.png
 permalink: /homeassistant/homeassistant_dashboard_examples_overview
+last_modified_at: 2026-12-26
 ---
 # Home Assistant dashboard: Examples overview
 

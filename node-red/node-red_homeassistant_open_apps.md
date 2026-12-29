@@ -4,6 +4,7 @@ description: "Open any app on your Android phone from Node-RED via the Home Assi
 category: Node-RED
 tags: [Node-RED, Android, Home Assistant]
 permalink: /node-red/node-red_homeassistant_open_apps
+last_modified_at: 2024-05-19
 ---
 
 {% capture imgHeight %}50{% endcapture %}

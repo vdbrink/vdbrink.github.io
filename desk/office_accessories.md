@@ -4,6 +4,7 @@ description: "Home office accessories I use: cable management, monitor light, de
 category: Office
 tags: [hardware, home office, lamps, accessories, desk]
 permalink: /desk/office_accessories
+last_modified_at: 2026-12-29
 ---
 {% capture imgBasket %}<img src="/buy/images/basket.png" alt="" style="margin-right:5px;margin-top:4px;padding-right:2px;float:left"/>{% endcapture %}
 
@@ -439,7 +440,7 @@ A good webcam makes you look sharper and clearer, even with a basic setup.</p>
 <div class="hp-tiles hp-options hp-full hp-img-narrow">
 <a class="hp-card hp-tile hp-preferred" href="/projects/smart_notification_light">
 <span class="hp-pick" tabindex="0" role="img" aria-label="I use this myself." data-tip="I use this myself.">&#10003;</span>
-<img src="/projects/images_noti_light/smart_noti_light_ani.gif" alt="Smart notification light" loading="lazy">
+<video autoplay loop muted playsinline width="640" height="542" poster="/projects/images_noti_light/smart_noti_light_ani_poster.jpg" aria-label="Smart notification light"><source src="/projects/images_noti_light/smart_noti_light_ani.mp4" type="video/mp4"></video>
 <div class="hp-tile-body"><span class="hp-chip">Project</span><strong>Smart notification light</strong>
 <p>A walnut pencil holder with a GU10 full-color smart light hidden inside. It looks like a random walnut accessory when it is off. I use it as a CO2 warning light in my office, but it can also show focus time, calendar reminders, required AI user input, or anything else that works well as a color signal.</p>
 <span class="hp-more">Read the article &rarr;</span></div>

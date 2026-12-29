@@ -5,6 +5,7 @@ category: Projects
 tags: [lamps, bin day, Node-RED, Home Assistant]
 image: /projects/images_bin_day/bin_day_ledstrip_reminder_banner.png
 permalink: /projects/bin_day_led_strip_reminder
+last_modified_at: 2026-12-29
 ---
 
 # Bin day - LED strip reminder
@@ -19,7 +20,9 @@ A single notification was not enough, it can easily be swiped away. So I was loo
 
 I came up with a RBG LED strip under my French antique dresser which indicates which trash bin must be put outside.
 
-<img src="images_bin_day/bin_day_ledstrip_animation.gif" alt="Bin day - LED strip reminder animation">
+<video autoplay loop muted playsinline width="1200" height="738" poster="/projects/images_bin_day/bin_day_ledstrip_animation_poster.jpg" aria-label="Bin day - LED strip reminder animation" style="width:100%; height:auto">
+<source src="/projects/images_bin_day/bin_day_ledstrip_animation.mp4" type="video/mp4">
+</video>
 
 An animation with the four different bin type colors.
 

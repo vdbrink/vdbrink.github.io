@@ -4,6 +4,7 @@ description: "Migrate Node-RED to a new version or server while keeping your flo
 category: Node-RED
 tags: [Node-RED]
 permalink: /node-red/node-red_server_migration
+last_modified_at: 2026-03-22
 ---
 
 # Node-RED Server migration

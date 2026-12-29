@@ -5,6 +5,7 @@ category: Home Assistant
 tags: [hardware, lamps, notifications, CO2, automation, AI, bin day, mailbox, Claude, Node-RED, DIY, ESPHome]
 image: /projects/images_noti_light/banner_noti_light.png
 permalink: /projects/smart_notification_light
+last_modified_at: 2026-12-29
 ---
 {% capture imgBasket %}<img src="/buy/images/basket.png" alt="" style="margin-right:5px;margin-top:4px;padding-right:2px;float:left"/>{% endcapture %}
 
@@ -24,8 +25,10 @@ For now, I use it as a warning system when the CO2 level isn't good in my office
 
 I placed the pencil holder on its side so that the light reflects off the wall.
 
-<img src="images_noti_light/smart_noti_light_ani.gif" alt="Smart and stylish notification light animation" width="50%">\
+<p>
+<video autoplay loop muted playsinline width="640" height="542" poster="/projects/images_noti_light/smart_noti_light_ani_poster.jpg" aria-label="Smart and stylish notification light animation" style="width:50%; height:auto"><source src="/projects/images_noti_light/smart_noti_light_ani.mp4" type="video/mp4"></video><br>
 <em>Changing colors based on the current CO2 level.</em>
+</p>
 
 ---
 ## Table of Contents
@@ -189,7 +192,9 @@ You can download this [flow](images_noti_light/co2_noti_light.json).
 
 _Do you know of any other automations that can be used with a light like this? Let me know!_
 
-<img src="images_noti_light/smart_noti_light_ani.gif" alt="Smart and stylish notification light animation" width="50%">\
+<p>
+<video autoplay loop muted playsinline width="640" height="542" poster="/projects/images_noti_light/smart_noti_light_ani_poster.jpg" aria-label="Smart and stylish notification light animation" style="width:50%; height:auto"><source src="/projects/images_noti_light/smart_noti_light_ani.mp4" type="video/mp4"></video><br>
 <em>Switching colors from yellow (warning) to red (alert), back to green (okay again), then off.</em>
+</p>
 
 _I'd like to see your version of the "Smart and stylish notification light". Please share it!_

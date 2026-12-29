@@ -4,6 +4,7 @@ description: "Design your home office with AI: from a Pinterest mood board to a 
 category: Office
 tags: [home office, AI, desk]
 image: /desk/images/home_office_desk_result3.jpg
+last_modified_at: 2026-10-17
 ---
 
 {% capture imgBasket %}<img src="/buy/images/basket.png" alt="" style="margin-right:5px;margin-top:4px;padding-right:2px;float:left"/>{% endcapture %}

@@ -5,6 +5,7 @@ category: Home Assistant
 tags: [Home Assistant, Grafana, dashboard, sensor]
 image: /homeassistant/images_grafana/grafana_integration_dashboard.png
 permalink: /homeassistant/homeassistant_dashboard_grafana
+last_modified_at: 2024-10-06
 ---
 
 # Home Assistant dashboard: Grafana integration

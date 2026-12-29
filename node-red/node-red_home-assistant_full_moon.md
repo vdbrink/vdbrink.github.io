@@ -4,6 +4,7 @@ description: "Trigger a Node-RED flow when Home Assistant reports a full moon, u
 category: Node-RED
 tags: [Node-RED, Home Assistant]
 permalink: /node-red/node-red_home-assistant_full_moon
+last_modified_at: 2024-04-06
 ---
 
 {% capture imgHeight %}50{% endcapture %}

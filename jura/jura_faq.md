@@ -5,6 +5,7 @@ category: Jura
 tags: [Jura]
 image: /jura/images/jura_logo.png
 permalink: /jura/jura_faq
+last_modified_at: 2025-11-22
 ---
 
 # Jura FAQ

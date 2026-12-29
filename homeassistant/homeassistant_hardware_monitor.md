@@ -5,6 +5,7 @@ category: Home Assistant
 tags: [HACS, Home Assistant, dashboard, sensor, temperature, hardware, HA Marketplace]
 image: /homeassistant/images/system_monitor.png
 permalink: /homeassistant/homeassistant_hardware_monitor
+last_modified_at: 2026-05-08
 ---
 
 # Home Assistant: Hardware monitor

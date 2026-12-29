@@ -5,6 +5,7 @@ category: Home Assistant
 tags: [HACS, Home Assistant, weather, dashboard, HA Marketplace]
 image: /homeassistant/images_hacs/hacs_weather-chart-card.png
 permalink: /homeassistant/homeassistant_dashboard_weather
+last_modified_at: 2026-12-26
 ---
 
 # Home Assistant dashboard: Weather

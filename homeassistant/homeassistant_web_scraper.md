@@ -5,6 +5,7 @@ category: Home Assistant
 tags: [Home Assistant, sensor, DIY, dashboard]
 image: /homeassistant/images_web_scraper/ha_webscraper.png
 permalink: /homeassistant/homeassistant_web_scraper
+last_modified_at: 2026-09-19
 ---
 
 # Home Assistant: Web Scraper

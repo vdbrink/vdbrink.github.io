@@ -4,6 +4,7 @@ description: "Home automation ideas in and around your house, plus videos of oth
 tags: [automation, smart home, ideas]
 category: Ideas
 image: /ideas/images/idea.png
+last_modified_at: 2025-03-15
 ---
 # Home Automation Ideas 
 

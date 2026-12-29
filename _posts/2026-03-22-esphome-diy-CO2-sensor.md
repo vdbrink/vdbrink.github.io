@@ -6,6 +6,7 @@ date: 2026-03-22
 tags: [ESPHome, ESP, CO2, air quality, sensor, DIY, soldering, home office]
 permalink: /esphome-DIY-CO2-sensor
 image: /esphome/images_scd40/hardware.jpg
+last_modified_at: 2026-05-08
 ---
 
 # Feed: ESPHome - DIY CO2 sensor

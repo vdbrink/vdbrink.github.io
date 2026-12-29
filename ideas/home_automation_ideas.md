@@ -5,6 +5,7 @@ category: Ideas
 tags: [automation, contact sensor, humidity, ideas]
 image: /ideas/images/idea.png
 permalink: /ideas/home_automation_ideas
+last_modified_at: 2026-10-25
 ---
 
 # Home Automation Ideas

@@ -4,6 +4,7 @@ description: "Redecorating my home office with a green wall, acoustic sound pane
 category: Office
 tags: [home office, lamps, desk]
 permalink: /desk/office_room_decoration
+last_modified_at: 2026-10-06
 ---
 
 # Home office: Room decoration

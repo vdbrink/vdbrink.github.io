@@ -5,6 +5,7 @@ category: Projects
 tags: [mossarium, plants, terrarium, DIY, WFH, standing desk]
 image: /projects/images_mossarium/mossarium.jpg
 permalink: /projects/mossarium
+last_modified_at: 2026-10-18
 ---
 {% capture imgBasket %}<img src="/buy/images/basket.png" alt="" style="margin-right:5px;margin-top:4px;padding-right:2px;float:left"/>{% endcapture %}
 

@@ -7,6 +7,10 @@ image: /buy/images_zigbee/zigbee_banner.png
 lang: nl
 locale: nl_NL
 permalink: /buy/smart_home_best_buy_tips_nl
+translations:
+  en: /buy/smart_home_best_buy_tips
+  nl: /buy/smart_home_best_buy_tips_nl
+last_modified_at: 2026-12-29
 ---
 
 # Smart home kooptips: sensoren en actuatoren
@@ -48,7 +52,6 @@ Bij de meeste Zigbee producten staat ook een link naar de Zigbee2MQTT-pagina, wa
 * [Buiten](#buiten)
   * [Waterdichte contactsensoren](#waterdichte-contactsensoren)
   * [Waterdichte temperatuursensoren](#waterdichte-temperatuursensoren)
-  * [Regensensoren](#regensensoren)
   * [Weerstations](#weerstations)
   * [Buitenstekkers](#buitenstekkers)
   * [Bodemsensoren voor de tuin](#bodemsensoren-voor-de-tuin)
@@ -593,6 +596,15 @@ Alleen de kamers verwarmen waar het nodig is, met een weekschema.
 <p class="hp-store-links"><img src="/zigbee/images/zigbee2mqtt.png" alt="Zigbee2MQTT"><a href="https://www.zigbee2mqtt.io/devices/WT-A03E.html" target="_blank">Aqara WT-A03E</a></p>
 </div>
 </div>
+
+<div class="hp-card hp-tile">
+<a href="https://s.click.aliexpress.com/e/_c32EXGBI" target="_blank"><img src="/buy/images_zigbee/z2m/TRV-ZBT.png" alt="Slimme Zigbee radiatorthermostaat TRV Gen2 - Sonoff" loading="lazy"></a>
+<div class="hp-tile-body"><strong>Slimme Zigbee radiator&shy;thermostaat TRV Gen2 - Sonoff</strong>
+<p>Compact, met kleurendisplay, weekschema, openraamdetectie, vorstbeveiliging en kinderslot.</p>
+<p class="hp-store-links"><img src="/buy/images/basket.png" alt=""><a href="https://s.click.aliexpress.com/e/_c32EXGBI" target="_blank">AliExpress</a></p>
+<p class="hp-store-links"><img src="/zigbee/images/zigbee2mqtt.png" alt="Zigbee2MQTT"><a href="https://www.zigbee2mqtt.io/devices/TRV-ZBT.html" target="_blank">TRV-ZBT</a></p>
+</div>
+</div>
 </div>
 
 ### Slimme gordijnen
@@ -647,21 +659,6 @@ De temperatuur en luchtvochtigheid buiten meten.
 <div class="hp-tile-body"><strong>Waterdichte Zigbee temperatuur- en luchtvochtigheids&shy;sensor</strong>
 <p>Handig om planten en pompen tegen vorst te beschermen, of om een terrasverwarmer of zwembad aan te sturen.</p>
 <p class="hp-store-links"><img src="/buy/images/basket.png" alt=""><a href="https://s.click.aliexpress.com/e/_c3nLEH8P" target="_blank">AliExpress</a> | <a href="https://link.amazon/B05vCSYgk#ads" target="_blank">Amazon</a></p>
-</div>
-</div>
-</div>
-
-### Regensensoren
-
-Een melding zodra het begint te regenen.
-
-<div class="hp-tiles hp-options">
-<div class="hp-card hp-tile">
-<a href="https://s.click.aliexpress.com/e/_c3gPaSSF" target="_blank"><img src="/buy/images_outdoor/rain_sensor.avif" alt="Zigbee regensensor" loading="lazy"></a>
-<div class="hp-tile-body"><strong>Zigbee regensensor</strong>
-<p>Reageert al op één druppel. Werkt op 2x AAA.</p>
-<p class="hp-store-links"><img src="/buy/images/basket.png" alt=""><a href="https://s.click.aliexpress.com/e/_c3gPaSSF" target="_blank">AliExpress</a> | <a href="https://amzn.to/3JuOP1K#ad" target="_blank">Amazon</a></p>
-<p class="hp-store-links"><img src="/zigbee/images/zigbee2mqtt.png" alt="Zigbee2MQTT"><a href="https://www.zigbee2mqtt.io/devices/SNZB-05.html" target="_blank">SNZB-05 (werkt prima, maar het model ziet er anders uit)</a></p>
 </div>
 </div>
 </div>

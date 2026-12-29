@@ -4,6 +4,7 @@ description: "Send notifications from Node-RED to the Home Assistant companion a
 category: Node-RED
 tags: [Node-RED, notifications, Home Assistant]
 permalink: /node-red/node-red_home-assistant_notifications
+last_modified_at: 2026-03-21
 ---
 
 # Node-RED send notifications to the Home Assistant app

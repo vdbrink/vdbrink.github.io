@@ -2,6 +2,7 @@
 title: "Shop"
 description: "Quote shirts and other quote merchandise store with the best geek T-shirt, mug, sticker etc."
 tags: [Dutch]
+last_modified_at: 2024-01-03
 ---
 <div id="myShop">
     <a href="https://quote-shirt-shop.myspreadshop.nl">quote-shirt-shop</a>

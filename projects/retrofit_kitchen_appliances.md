@@ -5,6 +5,7 @@ category: Projects
 tags: [kitchen, automation, hardware hacks, notifications, DIY, smart socket]
 image: /projects/images_kitchen_appliances/kitchen_banner.png
 permalink: /projects/retrofit_kitchen_appliances
+last_modified_at: 2025-09-29
 ---
 
 {% capture margin %}style="margin-left:15px;float:right"{% endcapture %}

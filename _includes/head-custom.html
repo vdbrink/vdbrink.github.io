@@ -1,4 +1,11 @@
 <link rel="shortcut icon" type="image/x-icon" href="/favicon.ico">
+{%- comment -%}Translated pages: every version lists all versions (itself included) in `translations:` front matter.{%- endcomment -%}
+{%- for t in page.translations %}
+<link rel="alternate" hreflang="{{ t[0] }}" href="{{ t[1] | absolute_url }}">
+{%- endfor -%}
+{%- if page.translations[site.lang] %}
+<link rel="alternate" hreflang="x-default" href="{{ page.translations[site.lang] | absolute_url }}">
+{%- endif %}
 
 {%- include google-analytics.html -%}
 {%- include jsonld.html -%}

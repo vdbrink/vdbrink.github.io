@@ -5,6 +5,7 @@ category: Home Assistant
 tags: [Home Assistant, hardware, server, Beelink, Raspberry Pi, desk]
 image: /homeassistant/images_hardware/ha_hardware_banner.png
 permalink: /homeassistant/homeassistant_hardware
+last_modified_at: 2026-11-09
 ---
 
 {% capture style_img_right %}style="float:right;margin-left:15px"{% endcapture %}

@@ -4,6 +4,7 @@ description: "Send a Frigate camera snapshot as a notification to Telegram or th
 category: Node-RED
 tags: [Node-RED, Frigate, notifications, camera]
 permalink: /node-red/node-red_frigate_image_notification
+last_modified_at: 2025-06-08
 ---
 
 # Node-RED Frigate image notification
