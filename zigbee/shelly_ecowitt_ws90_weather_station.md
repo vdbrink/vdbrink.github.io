@@ -5,6 +5,7 @@ category: Zigbee
 tags: [weather, temperature, Home Assistant, humidity, Zigbee, garden, waterproof, local]
 image: /zigbee/images_weather_station/shelly_ecowitt_ws90_weather_station.jpg
 permalink: /zigbee/shelly_ecowitt_ws90_weather_station
+last_modified_at: 2026-12-29
 ---
 
 # Shelly WS90 weather station
@@ -136,6 +137,10 @@ Don't interrupt the update. If it fails, the station [stays in bootloader mode](
 ## Related articles
 
 <div class="hp-tiles hp-options hp-full">
+<a class="hp-card hp-tile" href="/zigbee/shelly_ecowitt_ws90_faq">
+<img src="/zigbee/images_weather_station/shelly_ecowitt_ws90_weather_station.jpg" alt="Shelly Ecowitt WS90 weather station FAQ" loading="lazy">
+<div class="hp-tile-body"><span class="hp-chip">FAQ</span><strong>Shelly Ecowitt WS90 FAQ</strong><p>Short answers about Home Assistant, pairing, batteries, winter use, mounting and firmware.</p></div>
+</a>
 <a class="hp-card hp-tile" href="/buy/zigbee_weather_station">
 <img src="/buy/images_weather/ecowitt_display.avif" alt="Ecowitt weather station with display" loading="lazy">
 <div class="hp-tile-body"><span class="hp-chip">Best buy tips</span><strong>Weather stations - Best Buy Tips</strong><p>Comparison of all WS90 models, with Zigbee or with an Ecowitt gateway or display, and where to buy them.</p></div>

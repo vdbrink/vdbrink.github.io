@@ -418,7 +418,7 @@ As you can see, the chair sensor is much more reliable if you sit still!
 # Dashboard history graph card code with the total time in a bar
 type: history-graph
 entities:
-  - entity: binary_sensor.chair_occupancy
+  - entity: binary_sensor.chair
   - entity: binary_sensor.motion_occupancy
 hours_to_show: 24
 
@@ -435,7 +435,7 @@ Indicate if someone is sitting on the chair.
 # Dashboard entities card code with the occupied state
 type: entities
 entities:
-  - entity: binary_sensor.chair_occupancy
+  - entity: binary_sensor.chair
 {% endraw %}
 ```
 
@@ -458,6 +458,10 @@ That's it: for me it's a very useful and reliable DIY chair occupancy sensor.
 </div>
 
 <div class="hp-tiles hp-options hp-full">
+<a class="hp-card hp-tile" href="/zigbee/zigbee_chair_occupancy_sensor_faq">
+<img src="/zigbee/images_chair/pillow_with_sensor_og.jpg" alt="DIY Zigbee chair occupancy sensor FAQ" loading="lazy">
+<div class="hp-tile-body"><span class="hp-chip">FAQ</span><strong>Chair occupancy sensor FAQ</strong><p>Short answers about the parts, wiring, placement, Home Assistant and automations.</p><span class="hp-more">Read the article &rarr;</span></div>
+</a>
 <a class="hp-card hp-tile" href="/desk/desk_setup_hardware">
 <img src="/desk/images/desk_t1.jpg" alt="Home office: Desk setup hardware" loading="lazy">
 <div class="hp-tile-body"><span class="hp-chip">Home office</span><strong>Home office: Desk setup hardware</strong><p>I use this on a daily base in my home office chair. Check my home office desk setup.</p><span class="hp-more">Read the article &rarr;</span></div>

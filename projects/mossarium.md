@@ -5,7 +5,7 @@ category: Projects
 tags: [mossarium, plants, terrarium, DIY, WFH, standing desk]
 image: /projects/images_mossarium/mossarium.jpg
 permalink: /projects/mossarium
-last_modified_at: 2026-10-18
+last_modified_at: 2026-12-29
 ---
 {% capture imgBasket %}<img src="/buy/images/basket.png" alt="" style="margin-right:5px;margin-top:4px;padding-right:2px;float:left"/>{% endcapture %}
 
@@ -388,6 +388,10 @@ Complete mossariums and terrariums are now also sold in a wide range at this Dut
 ## Related articles
 
 <div class="hp-tiles hp-options hp-full">
+<a class="hp-card hp-tile" href="/projects/mossarium_faq">
+<img src="/projects/images_mossarium/mossarium.jpg" alt="Mossarium FAQ" loading="lazy">
+<div class="hp-tile-body"><span class="hp-chip">FAQ</span><strong>Mossarium FAQ</strong><p>Short answers about making a mossarium, plants, moss, light, water and mold.</p></div>
+</a>
 <a class="hp-card hp-tile" href="/desk/office_mood_board">
 <img src="/desk/images/mood_board_pinterest.png" alt="Home office: Mood board" loading="lazy">
 <div class="hp-tile-body"><span class="hp-chip">Home office</span><strong>Home office: Mood board</strong><p>Where I found the inspiration for my mossarium.</p></div>

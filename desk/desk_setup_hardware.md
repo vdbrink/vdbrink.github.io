@@ -2,7 +2,7 @@
 title: "Home office: Desk setup hardware"
 description: "The hardware of my home office desk setup: desk, monitor and arm, laptop, keyboard, chair, mouse and accessories, with an Amazon shop list."
 category: Office
-tags: [hardware, home office, standing desk, accessories]
+tags: [hardware, home office, standing desk, accessories, WFH]
 image: /desk/images/youp02_desk.jpg
 permalink: /desk/desk_setup_hardware
 last_modified_at: 2026-11-24

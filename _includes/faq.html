@@ -1,0 +1,9 @@
+{%- comment -%}Visible questions and answers from the page's `faq:` front matter. jsonld.html outputs the same data as FAQPage.{%- endcomment -%}
+{%- for group in page.faq %}
+<hr>
+<h2 id="{{ group.group | slugify }}">{{ group.group }}</h2>
+{%- for item in group.items %}
+<p id="{{ item.q | slugify }}"><strong>{{ item.q }}</strong></p>
+{{ item.a | markdownify | strip }}
+{%- endfor %}
+{%- endfor %}

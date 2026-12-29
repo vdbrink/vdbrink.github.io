@@ -2,7 +2,7 @@
 title: "Shelly Ecowitt WS90 weather station FAQ"
 description: "Short answers about the Shelly Ecowitt WS90 Zigbee weather station: models, price, Home Assistant, Zigbee2MQTT, pairing, batteries, mounting and firmware."
 category: Zigbee
-tags: [weather, local, outdoor, FAQ]
+tags: [weather, FAQ]
 image: /zigbee/images_weather_station/shelly_ecowitt_ws90_weather_station.jpg
 permalink: /zigbee/shelly_ecowitt_ws90_faq
 last_modified_at: 2026-12-29

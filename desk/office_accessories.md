@@ -2,7 +2,7 @@
 title: "Home office: Accessories"
 description: "Home office accessories I use: cable management, monitor light, desk mat, headset, laptop stand, desk clock and phone chargers, with buy links."
 category: Office
-tags: [hardware, home office, lamps, accessories, desk]
+tags: [hardware, home office, lamps, accessories, desk, WFH]
 permalink: /desk/office_accessories
 last_modified_at: 2026-12-29
 ---

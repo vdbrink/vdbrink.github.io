@@ -3,10 +3,10 @@ title: Control an Orcon mechanic ventilation system from Home Assistant
 description: "Control an Orcon mechanical ventilation unit from Home Assistant with ESPHome, step by step."
 date: 2022-06-24
 category: ESPHome
-tags: [ESP, ESPHome, hardware, DIY, ventilation, Home Assistant, sensor, CO2]
+tags: [Orcon, ESP, ESPHome, hardware, DIY, ventilation, Home Assistant, sensor, CO2]
 image: /esphome/orcon_images/wires_connected.jpg
 permalink: /esphome/orcon_mechanic_ventilation
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-29
 ---
 {% capture imgBasket %}<img src="/buy/images/basket.png" alt="" style="margin-right:5px;margin-top:4px;padding-right:2px;float:left"/>{% endcapture %}
 
@@ -59,6 +59,7 @@ I can also automatically trigger it, via MQTT, from Node-RED based on different 
 * [Other approaches to control it](#other-approaches-to-control-it)
 * [References](#references)
 * [Credits](#credits)
+* [Related articles](#related-articles)
 <!-- TOC -->
 
 ---
@@ -201,8 +202,9 @@ For more information about installing and flashing your ESP with ESPHome see the
 # Source code by vdbrink.github.io
 # ESPHome configuration for the Orcon ventilation controller
 esphome:
-  name: orcon_mcu
-  platform: ESP8266
+  name: orcon-mcu
+
+esp8266:
   board: nodemcuv2
 
 wifi:
@@ -213,7 +215,9 @@ wifi:
 # Enable logging
 logger:
 
+# Update the ESP over WiFi
 ota:
+  - platform: esphome
 
 # Home Assistant integration
 api:
@@ -370,7 +374,7 @@ To get feedback on the currently active mode, you also need to read the power co
 
 ### Background
 
-To get the current mode of the ventilation system, you can read the last triggered button from the ESP. The downside is, this will not pick up the signal when another remote is used manually. For that purpose, I use a [BlitzWolf EU SHP-15](../buy/zigbee_smart_socket) Zigbee smart power socket with power measurement for the MVS-15. This will only work if your system uses a normal 240V power adapter and not a Periflex adapter.
+To get the current mode of the ventilation system, you can read the last triggered button from the ESP. The downside is, this will not pick up the signal when another remote is used manually. For that purpose, I use a [BlitzWolf EU SHP-15](../buy/zigbee_smart_socket) Zigbee smart power socket with power measurement for the MVS-15. This will only work if your system uses a normal 240V power adapter and not a Perilex adapter.
 Based on the used power, I can determine the current mode, and present that in Home Assistant via MQTT.
 
 | Mode | Power consumption | 
@@ -399,7 +403,7 @@ This is my flow.
 Explanation of each node:
 
 * **[mqtt in node]** The incoming power socket measurement via MQTT
-* **[switch node]** Convert the power to a mode. See the corresponding [table](#Background).
+* **[switch node]** Convert the power to a mode. See the corresponding [table](#background).
 * **[4 change nodes]** Set the value to present in Home Assistant.
 * **[mqtt in node]** Also read the pressed button directly in Home Assistant via the triggered MQTT topic.
 * **[switch node]** Is the current mode different than the current one, continue, otherwise stop. To avoid unneeded message when nothing is changed.
@@ -455,19 +459,19 @@ Now create a new sensor.\
 Go to Home Assistant -> Devices & services -> Helpers -> Create Helper -> Template -> Template a sensor
 
 In State Template, you can use the following code.
-I was not able to distinguish between SPEED 1, 2 and AWAY.
+The power consumption of SPEED 1, SPEED 2 and AWAY is close together, so this simple template does not distinguish between them. See the [power table](#background) for the values I measured per mode.
 
-Only SPEED 3 uses more power.
+Only SPEED 3 uses clearly more power.
 
 ```yaml
 {% raw %}
 # Source code by vdbrink.github.io
 # Template sensor with the current ventilation mode based on power usage
-{% set p = states('sensor.xxxx_power) | float(0) %}
-{% if 0 <= p <= 45 %}
-OFF
-{% elif 45 <= p %}
+{% set p = states('sensor.xxxx_power') | float(-1) %}
+{% if p >= 30 %}
 SPEED 3
+{% elif p >= 0 %}
+LOW
 {% else %}
 UNKNOWN
 {% endif %}
@@ -1089,11 +1093,23 @@ This info helped me to eventually realize my implementation.
 
 
 ---
+## Related articles
 
-My other ESPHome projects:
-
-* [Motion and Presence sensor based on the RCWL-0516 sensor](microwave_radar_sensor_rcwl-0516)
-* [CO2 sensor based on a SCD40 sensor](co2_scd40)
-* [CO2 sensor based on a SenseAir S8 sensor](co2_senseair_s8_sensor)
-
-[ESPHome DIY sensors - Best Buy links](../buy/esphome_diy)
+<div class="hp-tiles hp-options hp-full">
+<a class="hp-card hp-tile" href="/esphome/orcon_mechanic_ventilation_faq">
+<img src="/esphome/orcon_images/orcon_15rf_remote.jpg" alt="Orcon 15RF remote" loading="lazy">
+<div class="hp-tile-body"><span class="hp-chip">FAQ</span><strong>Orcon ventilation with Home Assistant FAQ</strong><p>Short answers to common questions about compatible models, hardware, pairing and automations.</p></div>
+</a>
+<a class="hp-card hp-tile" href="/buy/zigbee_presence_sensor">
+<img src="/buy/images_zigbee/aqara_fp300.avif" alt="Aqara FP300 Zigbee presence sensor" loading="lazy">
+<div class="hp-tile-body"><span class="hp-chip">Best Buy Tips</span><strong>Zigbee presence sensors</strong><p>Detect if someone is in the room, even when they sit still.</p></div>
+</a>
+<a class="hp-card hp-tile" href="/esphome/co2_scd40">
+<img src="/esphome/images_scd40/SCD40_co2_with_cable.webp" alt="SCD40 CO2 sensor with cable" loading="lazy">
+<div class="hp-tile-body"><span class="hp-chip">ESPHome</span><strong>SCD40 CO2 sensor</strong><p>Build your own CO2 sensor, based on the SCD40 sensor.</p></div>
+</a>
+<a class="hp-card hp-tile" href="/buy/esphome_diy">
+<img src="/esphome/images/esphome.png" alt="ESPHome logo" loading="lazy">
+<div class="hp-tile-body"><span class="hp-chip">Best Buy Tips</span><strong>ESPHome DIY sensors</strong><p>Where to buy the sensors and tools to build your own ESPHome sensors.</p></div>
+</a>
+</div>
