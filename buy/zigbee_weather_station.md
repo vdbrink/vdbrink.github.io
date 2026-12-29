@@ -167,6 +167,10 @@ Video with the Ecowitt Wittboy review:
 ## Related articles
 
 <div class="hp-tiles hp-options hp-full">
+<a class="hp-card hp-tile" href="/zigbee/shelly_ecowitt_ws90_faq">
+<img src="/zigbee/images_weather_station/shelly_ecowitt_ws90_weather_station.jpg" alt="Shelly Ecowitt WS90 weather station FAQ" loading="lazy">
+<div class="hp-tile-body"><span class="hp-chip">FAQ</span><strong>Shelly Ecowitt WS90 FAQ</strong><p>Short answers about the models, Home Assistant, batteries, mounting and firmware.</p></div>
+</a>
 <a class="hp-card hp-tile" href="/homeassistant/homeassistant_dashboard_tablet_in_kiosk_mode">
 <img src="/homeassistant/images_tablet_in_kiosk_mode/ha_on_tablet_in_kiosk_mode1.png" alt="Home Assistant dashboard: on a tablet in Kiosk mode" loading="lazy">
 <div class="hp-tile-body"><span class="hp-chip">Home Assistant</span><strong>Home Assistant dashboard: on a tablet in Kiosk mode</strong><p>Guide on how to show your Home Assistant dashboard on a tablet in kiosk mode with Fully Kiosk Browser</p></div>

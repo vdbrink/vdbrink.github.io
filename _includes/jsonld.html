@@ -104,3 +104,21 @@
 </script>
 {%- endif -%}
 {%- endif -%}
+{%- if page.faq -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "url": {{ page.url | absolute_url | jsonify }},
+  "inLanguage": {{ page.lang | default: site.lang | jsonify }},
+  "mainEntity": [
+    {%- for group in page.faq -%}
+    {%- assign last_group = forloop.last -%}
+    {%- for item in group.items %}
+    {"@type": "Question", "name": {{ item.q | jsonify }}, "acceptedAnswer": {"@type": "Answer", "text": {{ item.a | markdownify | strip_html | strip | jsonify }}}}{% unless last_group and forloop.last %},{% endunless %}
+    {%- endfor -%}
+    {%- endfor %}
+  ]
+}
+</script>
+{%- endif -%}
