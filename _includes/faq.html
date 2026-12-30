@@ -1,9 +1,19 @@
-{%- comment -%}Visible questions and answers from the page's `faq:` front matter. jsonld.html outputs the same data as FAQPage.{%- endcomment -%}
+{%- comment -%}Visible questions and answers from the page's `faq:` front matter. jsonld.html outputs the same data as FAQPage. An item can have an optional `image` with `image_alt` and `image_caption`, shown on the page only.{%- endcomment -%}
 {%- for group in page.faq %}
 <hr>
 <h2 id="{{ group.group | slugify }}">{{ group.group }}</h2>
 {%- for item in group.items %}
 <h3 id="{{ item.q | slugify }}">{{ item.q }}</h3>
+{%- if item.image %}
+<div style="float:right; margin-left:20px; max-width:180px">
+<a href="{{ item.image }}">
+<img src="{{ item.image }}" width="100%" alt="{{ item.image_alt | escape }}" loading="lazy">
+</a>
+{%- if item.image_caption %}
+<em style="display:block; text-align:center">{{ item.image_caption }}</em>
+{%- endif %}
+</div>
+{%- endif %}
 {{ item.a | markdownify | strip }}
 {%- endfor %}
 {%- endfor %}
