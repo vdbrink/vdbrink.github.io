@@ -41,7 +41,7 @@ Useful to enable the lights when it becomes dark outside.
 <div class="hp-card hp-tile hp-tile-stretch">
 <a href="https://s.click.aliexpress.com/e/_c3GjkDEG" target="_blank"><img src="/buy/images_zigbee/zigbee_lux_sensor_round.jpg" alt="Round Zigbee light intensity / lux sensor on a stand" loading="lazy"></a>
 <div class="hp-tile-body"><span class="hp-chip">Cheaper option 2</span><strong>Zigbee lux sensor, round model</strong>
-<p>Cheaper alternative available, not tested myself yet. Sold with or without a stand. Choose the Z2M version, TYPE 1 or 3, for Zigbee2MQTT support.</p>
+<p>New and cheaper alternative available, not tested myself yet. Sold with or without a stand. Choose the Z2M version, TYPE 1 or 3, for Zigbee2MQTT support.</p>
 <p class="hp-store-links"><img src="/buy/images/basket.png" alt=""><a class="hp-stretch-link" href="https://s.click.aliexpress.com/e/_c3GjkDEG" target="_blank">AliExpress</a></p>
 </div>
 </div>
