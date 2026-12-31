@@ -16,7 +16,7 @@ last_modified_at: 2026-12-31
 [<< Best Buy Tips overview](smart_home_best_buy_tips#3-sensors-and-actuators)
 
 A light intensity sensor (lux sensor) measures the amount of light.\
-Useful to enable the lights when it becomes dark outside.
+Useful to enable the lights when it becomes dark inside a room or when you place it to a window to detect darkness outside as well.
 
 <div class="hp-tiles hp-options">
 <div class="hp-card hp-tile">
