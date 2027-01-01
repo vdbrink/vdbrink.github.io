@@ -2,10 +2,10 @@
 title: "Stretch display"
 description: "A widescreen stretched monitor showing Home Assistant weather, CO2 and temperature data on my desk."
 category: Projects
-tags: [hardware, Home Assistant, dashboard, tablet, temperature, air quality, CO2, Raspberry Pi, desk]
+tags: [hardware, Home Assistant, dashboard, tablet, Raspberry Pi, desk, stretch display, kiosk]
 image: /projects/images_stretch_display/office_display_next2monitor.jpg
 permalink: /projects/stretch_display
-last_modified_at: 2026-11-18
+last_modified_at: 2027-01-01
 ---
 
 # Stretch display
@@ -16,6 +16,10 @@ last_modified_at: 2026-11-18
 
 <a href="index"><img src="images_stretch_display/basic_weather_station.jpg" style="float: right;margin-left:15px" alt="Old weather station" height="150px"></a>
 For years I had a basic weather station with a radio receiver to see the indoor and outdoor weather data (temperature, humidity and pressure). Now with Home Assistant and my local weather station, I have so much more weather data available that I want to replace my old weather station display with something new, based on the data in Home Assistant.
+
+<a href="images_stretch_display/colors_display.jpg">
+<img src="images_stretch_display/colors_display.jpg" alt="stretch display in action" height="200px">
+</a>
 
 I was also looking for a small monitor to show the current CO2 and temperature data in my home office.
 I found that when the CO2 is too high and/or the temperature is above 23 degrees, my concentration drops.

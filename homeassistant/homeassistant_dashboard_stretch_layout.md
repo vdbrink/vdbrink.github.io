@@ -2,10 +2,10 @@
 title: "Home Assistant dashboard: Stretch Display Layout"
 description: "Home Assistant dashboard layout for a long, portable stretched widescreen display: big readable text for room and house status that you can see from a distance."
 category: Home Assistant
-tags: [HACS, Home Assistant, dashboard, temperature, CO2, tablet, theme, stretch display, HA Marketplace]
+tags: [HACS, Home Assistant, dashboard, temperature, CO2, tablet, theme, stretch display, HA Marketplace, kiosk]
 #image: /homeassistant/images_layout_stretch/ha_layout_stretch_banner.png
 permalink: /homeassistant/homeassistant_dashboard_stretch_layout
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-01
 ---
 
 # Home Assistant dashboard:<br>Stretch Display Layout
@@ -28,10 +28,12 @@ This is what the dashboard looks like on the display:
 <img src="/projects/images_stretch_display/office_display_closeup.jpg" alt="stretch display close-up" height="400px" />
 </a>
 
-<br>
-<br>
-
-Check [here for the hardware section](/projects/stretch_display) where I describe how I set up the hardware.
+<div class="hp-tiles hp-options hp-full">
+<a class="hp-card hp-tile" href="/projects/stretch_display">
+<img src="/projects/images_stretch_display/stretch_display.webp" alt="8.8 inch stretch display" loading="lazy">
+<div class="hp-tile-body"><span class="hp-chip">Hardware Setup</span><strong>Stretch display hardware</strong><p>See here how I set up the hardware for this display.</p></div>
+</a>
+</div>
 
 ---
 ## Table of Contents
@@ -47,6 +49,7 @@ Check [here for the hardware section](/projects/stretch_display) where I describ
     * [News headline](#news-headline)
     * [Conditional elements](#conditional-elements)
     * [Gauge](#gauge)
+  * [Related articles](#related-articles)
 <!-- TOC -->
 
 ---
@@ -614,11 +617,23 @@ This card needs extended settings.
 See the repo page [https://github.com/AmoebeLabs/flex-horseshoe-card](https://github.com/AmoebeLabs/flex-horseshoe-card?tab=readme-ov-file#a-basic-example) for all possible details.
 
 ---
+## Related articles
 
-See also my [other examples of dashboard elements](/homeassistant/homeassistant_dashboard_examples_overview).
-
-I also have a page with more details about how to set up [kiosk mode](/homeassistant/homeassistant_dashboard_tablet_in_kiosk_mode) on a tablet.
-
----
-
-[<< See also my other Home Assistant dashboard examples](/homeassistant/)
+<div class="hp-tiles hp-options">
+<a class="hp-card hp-tile" href="/projects/stretch_display">
+<img src="/projects/images_stretch_display/office_display_next2monitor.jpg" alt="Stretch display next to a monitor" loading="lazy">
+<div class="hp-tile-body"><span class="hp-chip">Project</span><strong>Stretch display</strong><p>The hardware I use for this display and how I set it up.</p></div>
+</a>
+<a class="hp-card hp-tile" href="/homeassistant/homeassistant_dashboard_examples_overview">
+<img src="/homeassistant/images_layout/ha_layout_banner.png" alt="Visual overview of dashboard cards" loading="lazy">
+<div class="hp-tile-body"><span class="hp-chip">Dashboard</span><strong>Visual overview of dashboard cards</strong><p>Other examples of dashboard elements, from weather and pollen to date and time.</p></div>
+</a>
+<a class="hp-card hp-tile" href="/homeassistant/homeassistant_dashboard_tablet_in_kiosk_mode">
+<img src="/homeassistant/images_tablet_in_kiosk_mode/ha_on_tablet_in_kiosk_mode1.png" alt="Home Assistant dashboard on a tablet in kiosk mode" loading="lazy">
+<div class="hp-tile-body"><span class="hp-chip">Dashboard</span><strong>Tablet in kiosk mode</strong><p>How to set up kiosk mode to show your dashboard fullscreen on a tablet.</p></div>
+</a>
+<a class="hp-card hp-tile" href="/homeassistant/">
+<img src="/homeassistant/images/ha_banner.png" alt="Home Assistant dashboard examples" loading="lazy">
+<div class="hp-tile-body"><span class="hp-chip">Home Assistant</span><strong>Home Assistant dashboard examples</strong><p>All my other Home Assistant dashboard examples.</p></div>
+</a>
+</div>

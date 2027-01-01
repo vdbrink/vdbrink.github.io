@@ -2,7 +2,7 @@
 title: "Home Assistant kiosk mode: wall tablet setup guide"
 description: "Hide the Home Assistant sidebar and header, and run your dashboard fullscreen on a wall tablet. With Fully Kiosk Browser settings for Android."
 category: Home Assistant
-tags: [HACS, Home Assistant, hardware, dashboard, Android, weather, tablet, kiosk, HA Marketplace, smart socket, desk]
+tags: [HACS, Home Assistant, hardware, dashboard, Android, weather, tablet, kiosk, HA Marketplace, smart socket, desk, stretch display]
 image: /homeassistant/images_tablet_in_kiosk_mode/ha_on_tablet_in_kiosk_mode1.png
 permalink: /homeassistant/homeassistant_dashboard_tablet_in_kiosk_mode
 last_modified_at: 2026-12-29
