@@ -46,6 +46,7 @@ I describe for each one whether extra steps are needed first.
 
 > **_NOTE:_** All actions on this page are specific to **macOS**.
 > The same solutions are probably also available on Windows, but sometimes you need different plugins for it.
+> For example, on Windows you can assign the built-in Multimedia action to Play/Pause without installing a plugin. To see the current artwork on the same key, [Playback for Windows](https://streamdeck.sh/plugins/playback-windows) is a paid option.
 
 > **_NOTE:_** This page is constantly updated with new plugins and integrations.\
 > I've added placeholders for features I already have running and will describe in the coming months.
